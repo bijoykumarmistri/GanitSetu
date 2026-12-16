@@ -1,7 +1,7 @@
 # GanitSetu ProGuard / R8 Rules
 
 # Keep Kotlin Serialization runtime metadata
--keepattributes *Annotation*, InnerClasses
+-keepattributes *Annotation*, InnerClasses, Signature
 -dontnote kotlinx.serialization.AnnotationsKt
 
 -keepclassmembers class kotlinx.serialization.json.** {
@@ -28,8 +28,9 @@
 -keepclasseswithmembers class com.ganitsetu.app.data.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
+-keep enum com.ganitsetu.app.data.model.AcademicTier { *; }
 
-# Keep Sankhya Pop Navigation serializers
+# Keep Sankhya Pop Navigation routes & serialized enums
 -keep,includedescriptorclasses class com.ganitsetu.app.game.ui.**$$serializer { *; }
 -keepclassmembers class com.ganitsetu.app.game.ui.** {
     *** Companion;
@@ -37,3 +38,12 @@
 -keepclasseswithmembers class com.ganitsetu.app.game.ui.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
+-keep enum com.ganitsetu.app.game.engine.AcademicTier { *; }
+-keep enum com.ganitsetu.app.game.engine.GameMode { *; }
+-keep enum com.ganitsetu.app.game.engine.Difficulty { *; }
+-keep enum com.ganitsetu.app.game.engine.PowerUpType { *; }
+
+# Keep Room Database, generated Impl, Entities & DAOs across migrations
+-keep class * extends androidx.room.RoomDatabase { *; }
+-keep @androidx.room.Entity class * { *; }
+-keep @androidx.room.Dao interface * { *; }
