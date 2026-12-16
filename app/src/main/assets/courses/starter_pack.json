@@ -1,0 +1,1191 @@
+{
+  "packId": "ganitsetu_starter_pack_v2_bilingual",
+  "schemaVersion": 2,
+  "updatedEpochMs": 1765820000000,
+  "courses": [
+    {
+      "id": "course_foundational_arithmetic",
+      "title": {
+        "en": "Number Sense & Fraction Intuition",
+        "bn": "সংখ্যার ধারণা ও ভগ্নাংশের সহজবোধ্য জ্ঞান"
+      },
+      "subtitle": {
+        "en": "Build visual intuition for balancing equations and equivalent fractions without rote rules.",
+        "bn": "মুখস্থ নিয়ম ছাড়াই সমীকরণের ভারসাম্য এবং সমতুল্য ভগ্নাংশ ছবি দেখে সহজে বুঝে নিন।"
+      },
+      "tier": "FOUNDATIONAL",
+      "domain": {
+        "en": "Arithmetic",
+        "bn": "পাটিগণিত"
+      },
+      "accentTag": "amber_math",
+      "estimatedMinutes": 25,
+      "modules": [
+        {
+          "id": "mod_arith_balance",
+          "courseId": "course_foundational_arithmetic",
+          "title": {
+            "en": "Equality as a Balance Scale",
+            "bn": "দাঁড়িপাল্লার ভারসাম্য ও সমীকরণ"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_arith_balance_1",
+              "moduleId": "mod_arith_balance",
+              "title": {
+                "en": "Keeping Both Sides Level",
+                "bn": "দুই পাল্লা সমান রাখা"
+              },
+              "conceptSummary": {
+                "en": "An equation is a balanced scale: any addition or subtraction done to one side must be mirrored on the other.",
+                "bn": "সমীকরণ হলো একটি সমান দাঁড়িপাল্লা—এক পাশে কিছু যোগ বা বিয়োগ করলে অন্য পাশেও ঠিক একই কাজ করতে হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_arith_1_1",
+                  "title": {
+                    "en": "The Golden Rule of Balance",
+                    "bn": "ভারসাম্যের মূল নিয়ম"
+                  },
+                  "text": {
+                    "en": "Think of the equals sign as the pivot of a weighing scale. If the left pan holds a mystery box x plus 4 weights and the right pan holds 11 weights, removing 4 weights from both pans keeps the scale level.",
+                    "bn": "সমান চিহ্নকে (=) একটি দাঁড়িপাল্লার কাঁটা হিসেবে ভাবো। বাম পাল্লায় যদি অজানা বাক্স x এবং ৪টি বাটখারা থাকে আর ডান পাল্লায় ১১টি বাটখারা থাকে, তবে দুই পাল্লা থেকেই ৪টি করে বাটখারা সরালে পাল্লাটি সমানই থাকবে।"
+                  },
+                  "latexFormula": "x + 4 = 11 \\implies x = 11 - 4 = 7",
+                  "widgetConfig": {
+                    "widgetType": "balance_scale",
+                    "initialParams": {
+                      "leftConstant": 4.0,
+                      "rightTotal": 11.0,
+                      "unknownX": 7.0
+                    },
+                    "caption": {
+                      "en": "Remove equal weights from both pans to isolate x.",
+                      "bn": "x-এর মান আলাদা করতে দুই পাল্লা থেকেই সমান বাটখারা সরাও।"
+                    }
+                  }
+                },
+                {
+                  "type": "interactive_widget",
+                  "id": "step_arith_1_2",
+                  "prompt": {
+                    "en": "Adjust the slider for x until the left pan (x + 5) balances the right pan (13).",
+                    "bn": "x-এর স্লাইডারটি এমনভাবে সরাও যেন বাম পাল্লা (x + ৫) এবং ডান পাল্লা (১৩) সমান হয়।"
+                  },
+                  "widgetType": "balance_scale",
+                  "initialParams": {
+                    "leftConstant": 5.0,
+                    "rightTotal": 13.0,
+                    "x": 3.0
+                  },
+                  "targetCondition": {
+                    "parameter": "x",
+                    "operator": "EQUALS",
+                    "targetValue": 8.0,
+                    "tolerance": 0.01,
+                    "description": {
+                      "en": "Balance the scale so x + 5 = 13.",
+                      "bn": "পাল্লা সমান করতে x + ৫ = ১৩ মেলাও (x = ৮)।"
+                    }
+                  }
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_arith_1_3",
+                  "question": {
+                    "en": "A balance scale shows 3x + 2 = 14. What is the cleanest first move to isolate the x-boxes?",
+                    "bn": "একটি দাঁড়িপাল্লায় 3x + 2 = 14 দেখানো আছে। x-এর বাক্সগুলো আলাদা করতে প্রথম সবচেয়ে সহজ ধাপ কোনটি?"
+                  },
+                  "latexPrompt": "3x + 2 = 14",
+                  "options": [
+                    {
+                      "id": "opt_sub_both",
+                      "text": {
+                        "en": "Remove 2 from both sides to get 3x = 12",
+                        "bn": "দুই পাশ থেকেই ২ বিয়োগ করে 3x = 12 পাওয়া"
+                      },
+                      "latex": "3x = 12"
+                    },
+                    {
+                      "id": "opt_add_right",
+                      "text": {
+                        "en": "Add 2 to the right side to get 3x = 16",
+                        "bn": "ডান পাশে ২ যোগ করে 3x = 16 লেখা"
+                      },
+                      "latex": "3x = 16",
+                      "misconceptionTag": "arith_sign_flip_error"
+                    },
+                    {
+                      "id": "opt_div_partial",
+                      "text": {
+                        "en": "Divide only 3x and 14 by 3, keeping +2 unchanged",
+                        "bn": "শুধু 3x ও 14-কে ৩ দিয়ে ভাগ করা, আর +2 একই রাখা"
+                      },
+                      "latex": "x + 2 = \\frac{14}{3}",
+                      "misconceptionTag": "arith_partial_division"
+                    }
+                  ],
+                  "correctOptionId": "opt_sub_both",
+                  "misconceptionExplanations": {
+                    "arith_sign_flip_error": {
+                      "title": {
+                        "en": "Adding 2 makes the imbalance worse",
+                        "bn": "২ যোগ করলে ভারসাম্য আরও নষ্ট হয়ে যাবে"
+                      },
+                      "explanation": {
+                        "en": "To undo +2 on the left pan, you must subtract 2 from both pans—not add 2 to the right.",
+                        "bn": "বাম পাল্লার +২ সরাতে হলে দুই পাল্লা থেকেই ২ বিয়োগ করতে হবে—ডান পাশে ২ যোগ করলে চলবে না।"
+                      },
+                      "visualCue": {
+                        "en": "Imagine lifting 2 blocks off both sides simultaneously.",
+                        "bn": "একসঙ্গে দুই পাল্লা থেকে ২টি করে বাটখারা তুলে নেওয়ার কথা ভাবো।"
+                      },
+                      "latexBreakdown": "3x + 2 - 2 = 14 - 2 \\implies 3x = 12"
+                    },
+                    "arith_partial_division": {
+                      "title": {
+                        "en": "Division must act on the entire pan",
+                        "bn": "ভাগ করতে হলে পুরো পাল্লাকেই ভাগ করতে হয়"
+                      },
+                      "explanation": {
+                        "en": "If you split the left pan into 3 equal groups, the +2 weights must also be split by 3. Subtracting 2 first avoids fractions.",
+                        "bn": "বাম পাল্লাকে ৩টি সমান ভাগে ভাগ করলে +২ বাটখারাগুলোকেও ৩ দিয়ে ভাগ করতে হবে। তাই আগে ২ বিয়োগ করলে ভগ্নাংশ এড়ানো যায়।"
+                      },
+                      "visualCue": {
+                        "en": "Every object on the pan gets divided when you split by 3.",
+                        "bn": "৩ দিয়ে ভাগ করলে পাল্লার প্রতিটি জিনিসই ভাগ হয়ে যায়।"
+                      },
+                      "latexBreakdown": "\\frac{3x + 2}{3} = x + \\frac{2}{3} \\neq x + 2"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Subtracting 2 from both sides removes the loose weights cleanly, leaving 3x = 12 so x = 4.",
+                    "bn": "দুই পাশ থেকে ২ বিয়োগ করলে আলগা বাটখারাগুলো সরে গিয়ে 3x = 12 থাকে, যেখান থেকে সহজেই x = 4 পাওয়া যায়।"
+                  }
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "step_arith_1_4",
+                  "triggerMisconceptionTag": "arith_sign_flip_error",
+                  "question": {
+                    "en": "Fresh check: If 2x + 7 = 19, what value of x keeps the scale balanced?",
+                    "bn": "নতুন যাচাই: যদি 2x + 7 = 19 হয়, তবে x-এর মান কত হলে পাল্লা সমান থাকবে?"
+                  },
+                  "latexPrompt": "2x + 7 = 19",
+                  "options": [
+                    {
+                      "id": "mc_6",
+                      "text": {
+                        "en": "x = 6",
+                        "bn": "x = ৬"
+                      },
+                      "latex": "x = 6"
+                    },
+                    {
+                      "id": "mc_13",
+                      "text": {
+                        "en": "x = 13",
+                        "bn": "x = ১৩"
+                      },
+                      "latex": "x = 13",
+                      "misconceptionTag": "arith_sign_flip_error"
+                    },
+                    {
+                      "id": "mc_12",
+                      "text": {
+                        "en": "x = 12",
+                        "bn": "x = ১২"
+                      },
+                      "latex": "x = 12"
+                    }
+                  ],
+                  "correctOptionId": "mc_6",
+                  "explanation": {
+                    "en": "Subtract 7 from both sides to get 2x = 12, then divide both sides by 2 to get x = 6.",
+                    "bn": "দুই পাশ থেকে ৭ বিয়োগ করলে 2x = 12 হয়; এরপর ২ দিয়ে ভাগ করলে x = 6 পাওয়া যায়।"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_arith_fractions",
+          "courseId": "course_foundational_arithmetic",
+          "title": {
+            "en": "Fractions as Scaled Tiles",
+            "bn": "সমান টুকরো হিসেবে ভগ্নাংশ"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_arith_fractions_1",
+              "moduleId": "mod_arith_fractions",
+              "title": {
+                "en": "Adding Unlike Fractions Visually",
+                "bn": "ভিন্ন হরের ভগ্নাংশ চোখে দেখে যোগ করা"
+              },
+              "conceptSummary": {
+                "en": "Fractions can only be added directly when their tiles are cut to the same size (a common denominator).",
+                "bn": "ভগ্নাংশ সরাসরি যোগ করতে হলে সব টুকরোর মাপ আগে সমান (সাধারণ হর) করে নিতে হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_arith_2_1",
+                  "title": {
+                    "en": "Why Tile Sizes Must Match",
+                    "bn": "টুকরোর মাপ সমান হওয়া জরুরি কেন"
+                  },
+                  "text": {
+                    "en": "Adding 1/2 and 1/4 is like combining a half-bar and a quarter-bar. Cut the half-bar into two quarters first so all pieces share the same size.",
+                    "bn": "১/২ আর ১/৪ যোগ করা মানে একটি অর্ধেক টুকরো ও একটি এক-চতুর্থাংশ টুকরো মেলানো। প্রথমে অর্ধেক টুকরোটিকে দুটি ১/৪ ভাগে কাটলে সব টুকরোর মাপ সমান হয়ে যায়।"
+                  },
+                  "latexFormula": "\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "step_arith_2_2",
+                  "question": {
+                    "en": "Compute 1/2 + 3/4 and enter the result as a decimal.",
+                    "bn": "১/২ + ৩/৪-এর মান বের করে দশমিকে লেখো।"
+                  },
+                  "latexPrompt": "\\frac{1}{2} + \\frac{3}{4} = ?",
+                  "expectedValue": 1.25,
+                  "tolerance": 0.005,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Rewrite 1/2 with denominator 4: 1/2 = 2/4.",
+                      "bn": "১/২-কে ৪ হরে রূপান্তর করো: ১/২ = ২/৪।"
+                    },
+                    {
+                      "en": "Add the numerators: 2/4 + 3/4 = 5/4.",
+                      "bn": "লবগুলো যোগ করো: ২/৪ + ৩/৪ = ৫/৪।"
+                    },
+                    {
+                      "en": "Convert 5/4 to a decimal: 1.25.",
+                      "bn": "৫/৪-কে দশমিকে নিলে হয় ১.২৫ (বা 1.25)।"
+                    }
+                  ]
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_arith_2_3",
+                  "question": {
+                    "en": "Which sum equals 1/3 + 1/6?",
+                    "bn": "১/৩ + ১/৬-এর যোগফল কত?"
+                  },
+                  "latexPrompt": "\\frac{1}{3} + \\frac{1}{6}",
+                  "options": [
+                    {
+                      "id": "opt_half",
+                      "text": {
+                        "en": "3/6 (which simplifies to 1/2)",
+                        "bn": "৩/৬ (লঘিষ্ঠ আকারে ১/২)"
+                      },
+                      "latex": "\\frac{1}{2}"
+                    },
+                    {
+                      "id": "opt_add_straight",
+                      "text": {
+                        "en": "2/9 (adding tops and bottoms separately)",
+                        "bn": "২/৯ (লব আর হর আলাদাভাবে যোগ করে)"
+                      },
+                      "latex": "\\frac{2}{9}",
+                      "misconceptionTag": "frac_add_denominators"
+                    },
+                    {
+                      "id": "opt_two_sixths",
+                      "text": {
+                        "en": "2/6",
+                        "bn": "২/৬"
+                      },
+                      "latex": "\\frac{2}{6}"
+                    }
+                  ],
+                  "correctOptionId": "opt_half",
+                  "misconceptionExplanations": {
+                    "frac_add_denominators": {
+                      "title": {
+                        "en": "2/9 is actually smaller than 1/3!",
+                        "bn": "২/৯ তো ১/৩-এর চেয়েও ছোট!"
+                      },
+                      "explanation": {
+                        "en": "Adding two positive fractions must produce a larger amount. Adding denominators shrinks the tile size instead of combining areas.",
+                        "bn": "দুটি ধনাত্মক ভগ্নাংশ যোগ করলে ফল অবশ্যই বড় হবে। হর যোগ করে দিলে প্রতিটি টুকরোর মাপ ছোট হয়ে যায়।"
+                      },
+                      "visualCue": {
+                        "en": "1/3 = 2/6 of a bar; adding 1/6 gives 3/6 = 1/2 of the bar.",
+                        "bn": "একটি দণ্ডের ১/৩ মানে ২/৬; তার সঙ্গে আরও ১/৬ জুড়লে হয় ৩/৬ বা অর্ধেক (১/২)।"
+                      },
+                      "latexBreakdown": "\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Converting 1/3 to 2/6 aligns both tile sizes, giving 2/6 + 1/6 = 3/6 = 1/2.",
+                    "bn": "১/৩-কে ২/৬-এ রূপান্তর করলে দুই টুকরোর মাপ সমান হয়, তাই ২/৬ + ১/৬ = ৩/৬ = ১/২।"
+                  }
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "step_arith_2_4",
+                  "triggerMisconceptionTag": "frac_add_denominators",
+                  "question": {
+                    "en": "Fresh check: What is 1/4 + 1/8?",
+                    "bn": "নতুন যাচাই: ১/৪ + ১/৮ কত হবে?"
+                  },
+                  "latexPrompt": "\\frac{1}{4} + \\frac{1}{8}",
+                  "options": [
+                    {
+                      "id": "mc_3_8",
+                      "text": {
+                        "en": "3/8",
+                        "bn": "৩/৮"
+                      },
+                      "latex": "\\frac{3}{8}"
+                    },
+                    {
+                      "id": "mc_2_12",
+                      "text": {
+                        "en": "2/12",
+                        "bn": "২/১২"
+                      },
+                      "latex": "\\frac{2}{12}",
+                      "misconceptionTag": "frac_add_denominators"
+                    },
+                    {
+                      "id": "mc_2_8",
+                      "text": {
+                        "en": "2/8",
+                        "bn": "২/৮"
+                      },
+                      "latex": "\\frac{2}{8}"
+                    }
+                  ],
+                  "correctOptionId": "mc_3_8",
+                  "explanation": {
+                    "en": "Rewrite 1/4 as 2/8, then add 2/8 + 1/8 = 3/8.",
+                    "bn": "১/৪-কে ২/৮ লিখে যোগ করলে পাওয়া যায় ২/৮ + ১/৮ = ৩/৮।"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_hs_calculus",
+      "title": {
+        "en": "Visual Calculus & Tangent Slopes",
+        "bn": "দৃশ্যমান ক্যালকুলাস ও স্পর্শকের নতি"
+      },
+      "subtitle": {
+        "en": "Explore derivatives as instantaneous slope and see how wave parameters reshape graphs live.",
+        "bn": "অন্তরকলজকে (Derivative) তাৎক্ষণিক নতি হিসেবে বুঝুন এবং প্যারামিটার বদলে গ্রাফের পরিবর্তন সরাসরি দেখুন।"
+      },
+      "tier": "HIGH_SCHOOL",
+      "domain": {
+        "en": "Calculus",
+        "bn": "ক্যালকুলাস"
+      },
+      "accentTag": "teal_calc",
+      "estimatedMinutes": 30,
+      "modules": [
+        {
+          "id": "mod_hs_derivatives",
+          "courseId": "course_hs_calculus",
+          "title": {
+            "en": "Derivatives as Local Slope",
+            "bn": "তাৎক্ষণিক নতি হিসেবে অন্তরকলজ"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_hs_tangent_1",
+              "moduleId": "mod_hs_derivatives",
+              "title": {
+                "en": "Morphing Waves & Live Tangents",
+                "bn": "তরঙ্গের পরিবর্তন ও স্পর্শকের নতি"
+              },
+              "conceptSummary": {
+                "en": "Zooming in on any smooth curve makes it look like a straight line whose slope is f'(x_0).",
+                "bn": "যেকোনো মসৃণ বক্ররেখাকে খুব কাছ থেকে দেখলে সেটি একটি সরলরেখার মতো মনে হয়, যার নতি হলো f'(x_0)।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_hs_1_1",
+                  "title": {
+                    "en": "Slope of a Sine Wave",
+                    "bn": "সাইন তরঙ্গের নতি"
+                  },
+                  "text": {
+                    "en": "For f(x) = a sin(bx) + c, the amplitude a scales the height and frequency b stretches how rapidly the slope oscillates.",
+                    "bn": "f(x) = a sin(bx) + c ফাংশনে বিস্তার (Amplitude) a উচ্চতা নিয়ন্ত্রণ করে, আর কম্পাঙ্ক (Frequency) b নির্ধারণ করে নতি কত দ্রুত বদলাবে।"
+                  },
+                  "latexFormula": "\\frac{d}{dx}\\bigl(a\\sin(bx) + c\\bigr) = ab\\cos(bx)"
+                },
+                {
+                  "type": "interactive_widget",
+                  "id": "step_hs_1_2",
+                  "prompt": {
+                    "en": "Adjust amplitude a of f(x) = a sin(x) until the wave reaches peak height a = 2.0.",
+                    "bn": "f(x) = a sin(x) গ্রাফে বিস্তার a এমনভাবে বদলান যেন তরঙ্গের সর্বোচ্চ উচ্চতা a = 2.0 হয়।"
+                  },
+                  "widgetType": "function_graph",
+                  "initialParams": {
+                    "a": 1.0,
+                    "b": 1.0,
+                    "c": 0.0
+                  },
+                  "targetCondition": {
+                    "parameter": "a",
+                    "operator": "APPROX_EQUALS",
+                    "targetValue": 2.0,
+                    "tolerance": 0.1,
+                    "description": {
+                      "en": "Set amplitude a = 2.0 on the Function Graph Explorer.",
+                      "bn": "ফাংশন গ্রাফে বিস্তার a = 2.0 নির্ধারণ করুন।"
+                    }
+                  }
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_hs_1_3",
+                  "question": {
+                    "en": "What happens to the derivative f'(x) if you add a constant +5 to f(x)?",
+                    "bn": "কোনো ফাংশন f(x)-এর সাথে ধ্রুবক +5 যোগ করলে তার অন্তরকলজ (Derivative) f'(x)-এর কী পরিবর্তন হয়?"
+                  },
+                  "latexPrompt": "g(x) = f(x) + 5 \\implies g'(x) = ?",
+                  "options": [
+                    {
+                      "id": "opt_unchanged",
+                      "text": {
+                        "en": "It stays identical: g'(x) = f'(x)",
+                        "bn": "কোনো পরিবর্তন হয় না: g'(x) = f'(x)"
+                      },
+                      "latex": "g'(x) = f'(x)"
+                    },
+                    {
+                      "id": "opt_plus_5",
+                      "text": {
+                        "en": "It increases by 5: g'(x) = f'(x) + 5",
+                        "bn": "৫ বেড়ে যায়: g'(x) = f'(x) + 5"
+                      },
+                      "latex": "g'(x) = f'(x) + 5",
+                      "misconceptionTag": "calc_constant_derivative"
+                    }
+                  ],
+                  "correctOptionId": "opt_unchanged",
+                  "misconceptionExplanations": {
+                    "calc_constant_derivative": {
+                      "title": {
+                        "en": "Vertical shifts don't tilt the curve",
+                        "bn": "গ্রাফ উপরে তুললে ঢাল বদলায় না"
+                      },
+                      "explanation": {
+                        "en": "Adding +5 lifts every point equally upward without changing how steep the tangent line is.",
+                        "bn": "+5 যোগ করলে পুরো গ্রাফটি সমানভাবে ৫ একক উপরে উঠে যায়, কিন্তু বক্ররেখার ঢাল বা নতি একই থাকে।"
+                      },
+                      "latexBreakdown": "\\frac{d}{dx}(f(x) + 5) = f'(x) + 0 = f'(x)"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "A vertical translation preserves every tangent slope, so the derivative of a constant is 0.",
+                    "bn": "উল্লম্ব সরণে প্রতিটি বিন্দুর স্পর্শকের নতি অপরিবর্তিত থাকে, তাই ধ্রুবকের অন্তরকলজ সর্বদা 0।"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_ug_linear_algebra",
+      "title": {
+        "en": "Matrices as Geometric Transformations",
+        "bn": "জ্যামিতিক রূপান্তর হিসেবে ম্যাট্রিক্স"
+      },
+      "subtitle": {
+        "en": "See determinants as area scaling and eigenvectors as invariant axes of space.",
+        "bn": "ডিটারমিন্যান্টকে (Determinant) ক্ষেত্রফলের স্কেলিং এবং আইগেনভেক্টরকে (Eigenvector) অপরিবর্তিত দিক হিসেবে দেখুন।"
+      },
+      "tier": "UNDERGRADUATE",
+      "domain": {
+        "en": "Linear Algebra",
+        "bn": "লিনিয়ার অ্যালজেব্রা"
+      },
+      "accentTag": "indigo_vector",
+      "estimatedMinutes": 40,
+      "modules": [
+        {
+          "id": "mod_linalg_det",
+          "courseId": "course_ug_linear_algebra",
+          "title": {
+            "en": "Linear Maps & Determinants",
+            "bn": "লিনিয়ার ম্যাপ ও ডিটারমিন্যান্ট"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_linalg_det_1",
+              "moduleId": "mod_linalg_det",
+              "title": {
+                "en": "Determinant as Signed Area Scaling",
+                "bn": "চিহ্নযুক্ত ক্ষেত্রফল স্কেলিং হিসেবে ডিটারমিন্যান্ট"
+              },
+              "conceptSummary": {
+                "en": "The columns of a 2x2 matrix tell you where the basis vectors i-hat and j-hat land, and det(A) measures the signed area factor of the unit square.",
+                "bn": "একটি 2x2 ম্যাট্রিক্সের কলামগুলো বলে দেয় বেসিস ভেক্টর î ও ĵ কোথায় যাবে, আর det(A) একক বর্গক্ষেত্রের চিহ্নযুক্ত ক্ষেত্রফলের পরিবর্তন মাপে।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_la_1_1",
+                  "title": {
+                    "en": "Columns Track the Basis Vectors",
+                    "bn": "কলামগুলো বেসিস ভেক্টরের অবস্থান দেখায়"
+                  },
+                  "text": {
+                    "en": "Every 2x2 linear transformation maps the unit square spanned by e_1 and e_2 into a parallelogram. Its signed area is the determinant ad - bc.",
+                    "bn": "প্রতিটি 2x2 লিনিয়ার ট্রান্সফর্মেশন একক বর্গক্ষেত্রকে একটি সামান্তরিকের আকারে রূপান্তরিত করে। সেই সামান্তরিকের চিহ্নযুক্ত ক্ষেত্রফলই হলো ডিটারমিন্যান্ট ad - bc।"
+                  },
+                  "latexFormula": "\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc",
+                  "widgetConfig": {
+                    "widgetType": "matrix_2d_transform",
+                    "initialParams": {
+                      "a": 2.0,
+                      "b": 1.0,
+                      "c": 0.0,
+                      "d": 1.5
+                    },
+                    "caption": {
+                      "en": "Observe how the unit square shears and scales under A.",
+                      "bn": "লক্ষ্য করুন ম্যাট্রিক্স A-এর প্রভাবে একক বর্গক্ষেত্র কীভাবে বাঁকে ও প্রসারিত হয়।"
+                    }
+                  }
+                },
+                {
+                  "type": "interactive_widget",
+                  "id": "step_la_1_2",
+                  "prompt": {
+                    "en": "Adjust the diagonal entry d of [[2, 0], [0, d]] until the transformed unit square has area 6.",
+                    "bn": "[[2, 0], [0, d]] ম্যাট্রিক্সে কর্ণের উপাদান d এমনভাবে পরিবর্তন করুন যেন রূপান্তরিত বর্গক্ষেত্রের ক্ষেত্রফল 6 হয়।"
+                  },
+                  "widgetType": "matrix_2d_transform",
+                  "initialParams": {
+                    "a": 2.0,
+                    "b": 0.0,
+                    "c": 0.0,
+                    "d": 1.0
+                  },
+                  "targetCondition": {
+                    "parameter": "d",
+                    "operator": "APPROX_EQUALS",
+                    "targetValue": 3.0,
+                    "tolerance": 0.05,
+                    "description": {
+                      "en": "Scale vertical stretch d so det(A) = 2 * d = 6.",
+                      "bn": "উল্লম্ব প্রসারণ d এমনভাবে সেট করুন যেন det(A) = 2 * d = 6 হয়।"
+                    }
+                  }
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "step_la_1_3",
+                  "question": {
+                    "en": "Compute the determinant of A = [[3, 2], [1, 4]].",
+                    "bn": "A = [[3, 2], [1, 4]] ম্যাট্রিক্সের ডিটারমিন্যান্ট (Determinant) নির্ণয় করুন।"
+                  },
+                  "latexPrompt": "\\det\\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}",
+                  "expectedValue": 10.0,
+                  "tolerance": 0.001,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Multiply the main diagonal: 3 * 4 = 12.",
+                      "bn": "মুখ্য কর্ণের গুণফল বের করুন: 3 × 4 = 12।"
+                    },
+                    {
+                      "en": "Multiply the off-diagonal: 2 * 1 = 2.",
+                      "bn": "অন্য কর্ণের গুণফল বের করুন: 2 × 1 = 2।"
+                    },
+                    {
+                      "en": "Subtract: 12 - 2 = 10.",
+                      "bn": "বিয়োগ করুন: 12 - 2 = 10।"
+                    }
+                  ]
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_la_1_4",
+                  "question": {
+                    "en": "What does det(A) = 0 tell you geometrically about a 2x2 matrix A?",
+                    "bn": "কোনো 2x2 ম্যাট্রিক্স A-এর জন্য det(A) = 0 হলে জ্যামিতিকভাবে এর অর্থ কী?"
+                  },
+                  "latexPrompt": "\\det(A) = 0",
+                  "options": [
+                    {
+                      "id": "opt_collapse",
+                      "text": {
+                        "en": "Space collapses onto a lower-dimensional line or point, so A is non-invertible",
+                        "bn": "দ্বিমাত্রিক তল একটি সরলরেখা বা বিন্দুতে সংকুচিত হয়ে যায়, তাই A-এর ইনভার্স (Inverse) নেই"
+                      },
+                      "latex": "\\text{rank}(A) < 2"
+                    },
+                    {
+                      "id": "opt_zero_matrix",
+                      "text": {
+                        "en": "Every entry of A must be zero",
+                        "bn": "ম্যাট্রিক্স A-এর প্রতিটি উপাদান অবশ্যই শূন্য হতে হবে"
+                      },
+                      "latex": "A = 0",
+                      "misconceptionTag": "la_det_zero_implies_zero_matrix"
+                    },
+                    {
+                      "id": "opt_rotation",
+                      "text": {
+                        "en": "A is a pure 90-degree rotation",
+                        "bn": "A একটি বিশুদ্ধ ৯০-ডিগ্রি ঘূর্ণন (Rotation)"
+                      },
+                      "misconceptionTag": "la_det_rotation_confusion"
+                    }
+                  ],
+                  "correctOptionId": "opt_collapse",
+                  "misconceptionExplanations": {
+                    "la_det_zero_implies_zero_matrix": {
+                      "title": {
+                        "en": "Non-zero matrices can still have zero area",
+                        "bn": "অশূন্য ম্যাট্রিক্সেরও ডিটারমিন্যান্ট শূন্য হতে পারে"
+                      },
+                      "explanation": {
+                        "en": "If the two columns point along the same line, the parallelogram flattens to zero area even though the entries are non-zero.",
+                        "bn": "দুটি কলাম ভেক্টর একই সরলরেখা বরাবর থাকলে উপাদান অশূন্য হওয়া সত্ত্বেও সামান্তরিকের ক্ষেত্রফল শূন্য হয়ে যায়।"
+                      },
+                      "visualCue": {
+                        "en": "Example: [[1, 2], [2, 4]] maps all of R^2 onto the line y = 2x.",
+                        "bn": "উদাহরণ: [[1, 2], [2, 4]] পুরো R^2 তলকে y = 2x রেখার ওপর চ্যাপ্টা করে দেয়।"
+                      },
+                      "latexBreakdown": "\\det\\begin{pmatrix} 1 & 2 \\\\ 2 & 4 \\end{pmatrix} = 4 - 4 = 0"
+                    },
+                    "la_det_rotation_confusion": {
+                      "title": {
+                        "en": "Rotations preserve area",
+                        "bn": "ঘূর্ণনে ক্ষেত্রফল অপরিবর্তিত থাকে"
+                      },
+                      "explanation": {
+                        "en": "A rigid rotation never squishes the unit square; its determinant is always +1.",
+                        "bn": "বিশুদ্ধ ঘূর্ণন (Rotation) কখনোই বর্গক্ষেত্রের ক্ষেত্রফল কমায় না; এর ডিটারমিন্যান্ট সর্বদা +1।"
+                      },
+                      "latexBreakdown": "\\det(R_\\theta) = \\cos^2\\theta + \\sin^2\\theta = 1"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Zero determinant means the columns are linearly dependent, collapsing 2D area to zero so no inverse exists.",
+                    "bn": "ডিটারমিন্যান্ট শূন্য মানে কলাম ভেক্টরগুলো রৈখিকভাবে নির্ভরশীল (Linearly dependent), ফলে ক্ষেত্রফল শূন্য হয়ে যায় এবং ইনভার্স থাকে না।"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_linalg_eigen",
+          "courseId": "course_ug_linear_algebra",
+          "title": {
+            "en": "Eigenvalues & Invariant Directions",
+            "bn": "আইগেনভ্যালু (Eigenvalue) ও অপরিবর্তিত দিক"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_linalg_eigen_1",
+              "moduleId": "mod_linalg_eigen",
+              "title": {
+                "en": "Vectors That Stay on Their Span",
+                "bn": "যে ভেক্টর নিজের স্প্যানেই স্থির থাকে"
+              },
+              "conceptSummary": {
+                "en": "An eigenvector of A is a non-zero vector whose direction is unchanged by A; its eigenvalue is the scaling factor along that line.",
+                "bn": "ম্যাট্রিক্স A-এর আইগেনভেক্টর (Eigenvector) হলো এমন অশূন্য ভেক্টর যার দিক রূপান্তরের পরও বদলায় না, আর আইগেনভ্যালু হলো তার স্কেলিং গুণক।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_la_2_1",
+                  "title": {
+                    "en": "The Eigenvalue Equation",
+                    "bn": "আইগেনভ্যালু সমীকরণ"
+                  },
+                  "text": {
+                    "en": "Most vectors get knocked off their span when transformed by A. Eigenvectors are the special non-zero directions that are only stretched or flipped.",
+                    "bn": "ম্যাট্রিক্স A প্রয়োগ করলে বেশিরভাগ ভেক্টরই তাদের মূল রেখা থেকে সরে যায়। কেবল আইগেনভেক্টরগুলোই নিজের রেখায় থেকে শুধু বড়, ছোট বা বিপরীতমুখী হয়।"
+                  },
+                  "latexFormula": "A\\mathbf{v} = \\lambda\\mathbf{v} \\iff \\det(A - \\lambda I) = 0"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_la_2_2",
+                  "question": {
+                    "en": "Why is the zero vector v = 0 excluded from the definition of an eigenvector?",
+                    "bn": "আইগেনভেক্টরের সংজ্ঞায় শূন্য ভেক্টর v = 0-কে কেন বাদ দেওয়া হয়?"
+                  },
+                  "latexPrompt": "A\\mathbf{0} = \\lambda\\mathbf{0}",
+                  "options": [
+                    {
+                      "id": "opt_trivial",
+                      "text": {
+                        "en": "Because A(0) = lambda(0) holds trivially for every scalar lambda, giving no unique eigenvalue",
+                        "bn": "কারণ যেকোনো স্কেলার lambda-র জন্যই A(0) = lambda(0) সত্য, তাই কোনো নির্দিষ্ট আইগেনভ্যালু পাওয়া যায় না"
+                      },
+                      "latex": "\\forall \\lambda \\in \\mathbb{C},\\; A\\mathbf{0} = \\lambda\\mathbf{0}"
+                    },
+                    {
+                      "id": "opt_no_zero_eigenvalue",
+                      "text": {
+                        "en": "Because 0 can never be an eigenvalue of any matrix",
+                        "bn": "কারণ 0 কখনোই কোনো ম্যাট্রিক্সের আইগেনভ্যালু হতে পারে না"
+                      },
+                      "misconceptionTag": "la_zero_eigenvalue_confusion"
+                    }
+                  ],
+                  "correctOptionId": "opt_trivial",
+                  "misconceptionExplanations": {
+                    "la_zero_eigenvalue_confusion": {
+                      "title": {
+                        "en": "Zero CAN be an eigenvalue!",
+                        "bn": "শূন্য (0) অবশ্যই আইগেনভ্যালু হতে পারে!"
+                      },
+                      "explanation": {
+                        "en": "Whenever a matrix is singular (det(A) = 0), any non-zero vector in its null space is an eigenvector with eigenvalue lambda = 0.",
+                        "bn": "যেকোনো সিঙ্গুলার ম্যাট্রিক্সের (det(A) = 0) নাল স্পেসের (Null space) প্রতিটি অশূন্য ভেক্টরের আইগেনভ্যালু হলো lambda = 0।"
+                      },
+                      "latexBreakdown": "A\\mathbf{v} = 0\\cdot\\mathbf{v} = \\mathbf{0},\\; \\mathbf{v} \\neq \\mathbf{0}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "The zero vector has no direction and satisfies Av = lambda v for every lambda, whereas non-zero eigenvectors define invariant lines.",
+                    "bn": "শূন্য ভেক্টরের কোনো নির্দিষ্ট দিক নেই এবং এটি সব lambda-র জন্যই সমীকরণটি সিদ্ধ করে; তাই অশূন্য ভেক্টরই অপরিবর্তিত দিক নির্ধারণ করে।"
+                  }
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "step_la_2_3",
+                  "question": {
+                    "en": "For the upper-triangular matrix A = [[5, 3], [0, 2]], what is the sum of its eigenvalues (the trace)?",
+                    "bn": "আপার-ট্রায়াঙ্গুলার ম্যাট্রিক্স A = [[5, 3], [0, 2]]-এর আইগেনভ্যালুগুলোর যোগফল (Trace) কত?"
+                  },
+                  "latexPrompt": "\\text{tr}\\begin{pmatrix} 5 & 3 \\\\ 0 & 2 \\end{pmatrix} = \\lambda_1 + \\lambda_2",
+                  "expectedValue": 7.0,
+                  "tolerance": 0.001,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "The eigenvalues of any triangular matrix lie directly on its main diagonal.",
+                      "bn": "যেকোনো ত্রিভুজাকার ম্যাট্রিক্সের আইগেনভ্যালুগুলো তার মুখ্য কর্ণেই থাকে।"
+                    },
+                    {
+                      "en": "Here lambda_1 = 5 and lambda_2 = 2.",
+                      "bn": "এখানে lambda_1 = 5 এবং lambda_2 = 2।"
+                    },
+                    {
+                      "en": "Their sum is 5 + 2 = 7.",
+                      "bn": "তাদের যোগফল হলো 5 + 2 = 7।"
+                    }
+                  ]
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "step_la_2_4",
+                  "triggerMisconceptionTag": "la_zero_eigenvalue_confusion",
+                  "question": {
+                    "en": "Fresh check: If A = [[1, 1], [1, 1]], is lambda = 0 an eigenvalue of A?",
+                    "bn": "নতুন যাচাই: যদি A = [[1, 1], [1, 1]] হয়, তবে lambda = 0 কি A-এর একটি আইগেনভ্যালু?"
+                  },
+                  "latexPrompt": "A = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}",
+                  "options": [
+                    {
+                      "id": "mc_yes",
+                      "text": {
+                        "en": "Yes, with non-zero eigenvector (1, -1)^T",
+                        "bn": "হ্যাঁ, এর অশূন্য আইগেনভেক্টর হলো (1, -1)^T"
+                      },
+                      "latex": "A\\begin{pmatrix}1\\\\-1\\end{pmatrix} = \\begin{pmatrix}0\\\\0\\end{pmatrix}"
+                    },
+                    {
+                      "id": "mc_no",
+                      "text": {
+                        "en": "No, eigenvalues must always be non-zero",
+                        "bn": "না, আইগেনভ্যালু সবসময় অশূন্য হতে হয়"
+                      },
+                      "misconceptionTag": "la_zero_eigenvalue_confusion"
+                    }
+                  ],
+                  "correctOptionId": "mc_yes",
+                  "explanation": {
+                    "en": "Since v = (1, -1)^T is non-zero and Av = 0 = 0*v, lambda = 0 is indeed a valid eigenvalue.",
+                    "bn": "যেহেতু v = (1, -1)^T একটি অশূন্য ভেক্টর এবং Av = 0 = 0*v, তাই lambda = 0 অবশ্যই একটি বৈধ আইগেনভ্যালু।"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_phd_quantum_operators",
+      "title": {
+        "en": "Hilbert Spaces & Non-Commuting Observables",
+        "bn": "হিলবার্ট স্পেস ও নন-কমিউটিং অবজারভেবল"
+      },
+      "subtitle": {
+        "en": "Connect self-adjoint operator algebra directly to spectral reality and Robertson uncertainty.",
+        "bn": "হার্মিশিয়ান (Self-adjoint) অপারেটর বীজগণিতের সঙ্গে বাস্তব স্পেকট্রাম ও রবার্টসন অনিশ্চয়তা নীতির সরাসরি সম্পর্ক বুঝুন।"
+      },
+      "tier": "RESEARCH_PHD",
+      "domain": {
+        "en": "Quantum Mechanics",
+        "bn": "কোয়ান্টাম মেকানিক্স"
+      },
+      "accentTag": "teal_quantum",
+      "estimatedMinutes": 55,
+      "modules": [
+        {
+          "id": "mod_qm_hermitian",
+          "courseId": "course_phd_quantum_operators",
+          "title": {
+            "en": "Hermitian Operators & Spectral Reality",
+            "bn": "হার্মিশিয়ান অপারেটর ও বাস্তব আইগেনভ্যালু"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_qm_hermitian_1",
+              "moduleId": "mod_qm_hermitian",
+              "title": {
+                "en": "Why Physical Observables Are Self-Adjoint",
+                "bn": "ভৌত অবজারভেবল কেন হার্মিশিয়ান (Self-Adjoint) হয়"
+              },
+              "conceptSummary": {
+                "en": "Self-adjoint (Hermitian) operators guarantee real measurement outcomes and orthogonal eigenspaces for distinct eigenvalues.",
+                "bn": "হার্মিশিয়ান অপারেটর বাস্তব পরিমাপ ফল নিশ্চিত করে এবং ভিন্ন আইগেনভ্যালুর জন্য লম্ব (Orthogonal) আইগেনস্পেস দেয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_qm_1_1",
+                  "title": {
+                    "en": "Adjoint Symmetry in Inner Products",
+                    "bn": "ইনার প্রোডাক্টে অ্যাডজয়েন্ট প্রতিসাম্য"
+                  },
+                  "text": {
+                    "en": "An operator A on a complex Hilbert space is symmetric (Hermitian on finite dimensions) when <phi | A psi> = <A phi | psi>, forcing every expectation value <psi | A | psi> to be real.",
+                    "bn": "জটিল হিলবার্ট স্পেসে কোনো অপারেটর A তখনই হার্মিশিয়ান হয় যখন <phi | A psi> = <A phi | psi> হয়; এর ফলে প্রতিটি প্রত্যাশা মান (Expectation value) <psi | A | psi> বাস্তব সংখ্যা হয়।"
+                  },
+                  "latexFormula": "\\hat{A} = \\hat{A}^\\dagger \\implies \\langle \\psi | \\hat{A} | \\psi \\rangle \\in \\mathbb{R}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_qm_1_2",
+                  "question": {
+                    "en": "Suppose A and B are Hermitian operators. When is their product AB guaranteed to be Hermitian?",
+                    "bn": "ধরা যাক A এবং B দুটি হার্মিশিয়ান অপারেটর। কখন তাদের গুণফল AB নিশ্চিতভাবে হার্মিশিয়ান হবে?"
+                  },
+                  "latexPrompt": "(\\hat{A}\\hat{B})^\\dagger = \\hat{B}^\\dagger \\hat{A}^\\dagger = \\hat{B}\\hat{A}",
+                  "options": [
+                    {
+                      "id": "opt_commute",
+                      "text": {
+                        "en": "If and only if A and B commute: [A, B] = 0",
+                        "bn": "যদি এবং কেবল যদি A ও B কমিউট করে: [A, B] = 0"
+                      },
+                      "latex": "[\\hat{A}, \\hat{B}] = 0"
+                    },
+                    {
+                      "id": "opt_always",
+                      "text": {
+                        "en": "Always, because the product of two Hermitian operators is automatically Hermitian",
+                        "bn": "সবসময়, কারণ দুটি হার্মিশিয়ান অপারেটরের গুণফল সর্বদা হার্মিশিয়ান"
+                      },
+                      "misconceptionTag": "qm_product_always_hermitian"
+                    },
+                    {
+                      "id": "opt_anticommute",
+                      "text": {
+                        "en": "If and only if they anticommute: {A, B} = 0",
+                        "bn": "যদি এবং কেবল যদি তারা অ্যান্টি-কমিউট করে: {A, B} = 0"
+                      },
+                      "misconceptionTag": "qm_anticommute_confusion"
+                    }
+                  ],
+                  "correctOptionId": "opt_commute",
+                  "misconceptionExplanations": {
+                    "qm_product_always_hermitian": {
+                      "title": {
+                        "en": "Taking the adjoint reverses operator order",
+                        "bn": "অ্যাডজয়েন্ট নিলে অপারেটরের ক্রম উল্টে যায়"
+                      },
+                      "explanation": {
+                        "en": "(AB)^dagger = B^dagger A^dagger = BA. This equals AB if and only if AB = BA.",
+                        "bn": "(AB)^dagger = B^dagger A^dagger = BA। এটি AB-এর সমান হবে কেবল তখনই যখন AB = BA হয়।"
+                      },
+                      "visualCue": {
+                        "en": "For Pauli matrices, sigma_x sigma_y = i sigma_z is anti-Hermitian, not Hermitian!",
+                        "bn": "পাউলি ম্যাট্রিক্সে sigma_x sigma_y = i sigma_z অ্যান্টি-হার্মিশিয়ান, হার্মিশিয়ান নয়!"
+                      },
+                      "latexBreakdown": "(\\hat{A}\\hat{B})^\\dagger = \\hat{B}\\hat{A} = \\hat{A}\\hat{B} \\iff [\\hat{A}, \\hat{B}] = 0"
+                    },
+                    "qm_anticommute_confusion": {
+                      "title": {
+                        "en": "Anticommuting products are anti-Hermitian",
+                        "bn": "অ্যান্টি-কমিউটিং গুণফল অ্যান্টি-হার্মিশিয়ান হয়"
+                      },
+                      "explanation": {
+                        "en": "If AB = -BA, then (AB)^dagger = BA = -AB, which has purely imaginary eigenvalues.",
+                        "bn": "যদি AB = -BA হয়, তবে (AB)^dagger = BA = -AB, যার আইগেনভ্যালুগুলো বিশুদ্ধ কাল্পনিক সংখ্যা।"
+                      },
+                      "latexBreakdown": "(\\hat{A}\\hat{B})^\\dagger = -\\hat{A}\\hat{B}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Because taking the adjoint reverses order, (AB)^dagger = BA equals AB if and only if [A, B] = 0.",
+                    "bn": "অ্যাডজয়েন্ট নেওয়ার সময় অপারেটরের ক্রম উল্টে যায়, তাই (AB)^dagger = BA কেবল [A, B] = 0 হলেই AB-এর সমান হয়।"
+                  }
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "step_qm_1_3",
+                  "question": {
+                    "en": "What is the larger eigenvalue of the Pauli-X operator [[0, 1], [1, 0]]?",
+                    "bn": "পাউলি-X (Pauli-X) অপারেটর [[0, 1], [1, 0]]-এর বৃহত্তর আইগেনভ্যালু কত?"
+                  },
+                  "latexPrompt": "\\sigma_x = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}",
+                  "expectedValue": 1.0,
+                  "tolerance": 0.001,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Solve det(sigma_x - lambda I) = lambda^2 - 1 = 0.",
+                      "bn": "det(sigma_x - lambda I) = lambda^2 - 1 = 0 সমাধান করুন।"
+                    },
+                    {
+                      "en": "The eigenvalues are +1 and -1.",
+                      "bn": "আইগেনভ্যালু দুটি হলো +1 এবং -1।"
+                    },
+                    {
+                      "en": "The larger eigenvalue is 1.",
+                      "bn": "সুতরাং বৃহত্তর আইগেনভ্যালু হলো 1।"
+                    }
+                  ]
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "step_qm_1_4",
+                  "triggerMisconceptionTag": "qm_product_always_hermitian",
+                  "question": {
+                    "en": "Fresh check: If A and B are Hermitian, which combination is ALWAYS Hermitian even when [A, B] != 0?",
+                    "bn": "নতুন যাচাই: A ও B হার্মিশিয়ান হলে [A, B] != 0 হওয়া সত্ত্বেও নিচের কোনটি সর্বদা হার্মিশিয়ান?"
+                  },
+                  "latexPrompt": "\\hat{A} = \\hat{A}^\\dagger,\\; \\hat{B} = \\hat{B}^\\dagger",
+                  "options": [
+                    {
+                      "id": "mc_sym",
+                      "text": {
+                        "en": "The anticommutator AB + BA",
+                        "bn": "অ্যান্টি-কমিউটেটর AB + BA"
+                      },
+                      "latex": "\\{\\hat{A}, \\hat{B}\\} = \\hat{A}\\hat{B} + \\hat{B}\\hat{A}"
+                    },
+                    {
+                      "id": "mc_comm",
+                      "text": {
+                        "en": "The commutator AB - BA",
+                        "bn": "কমিউটেটর AB - BA"
+                      },
+                      "latex": "[\\hat{A}, \\hat{B}]",
+                      "misconceptionTag": "qm_product_always_hermitian"
+                    }
+                  ],
+                  "correctOptionId": "mc_sym",
+                  "explanation": {
+                    "en": "(AB + BA)^dagger = BA + AB = AB + BA, whereas (AB - BA)^dagger = -(AB - BA) is anti-Hermitian.",
+                    "bn": "(AB + BA)^dagger = BA + AB = AB + BA, কিন্তু (AB - BA)^dagger = -(AB - BA) অ্যান্টি-হার্মিশিয়ান।"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_qm_commutators",
+          "courseId": "course_phd_quantum_operators",
+          "title": {
+            "en": "Canonical Commutators & Uncertainty",
+            "bn": "ক্যানোনিকাল কমিউটেটর ও অনিশ্চয়তা নীতি"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_qm_commutators_1",
+              "moduleId": "mod_qm_commutators",
+              "title": {
+                "en": "From [x, p] = i hbar to Robertson Bounds",
+                "bn": "[x, p] = iħ থেকে রবার্টসন অনিশ্চয়তা সীমা"
+              },
+              "conceptSummary": {
+                "en": "Non-zero commutators directly bound the product of standard deviations for any quantum state via the Robertson inequality.",
+                "bn": "রবার্টসন অসমতার মাধ্যমে অশূন্য কমিউটেটর সরাসরি যেকোনো কোয়ান্টাম অবস্থায় দুটি অবজারভেবলের অনিশ্চয়তার নিম্নসীমা নির্ধারণ করে।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "step_qm_2_1",
+                  "title": {
+                    "en": "Robertson Uncertainty Relation",
+                    "bn": "রবার্টসন অনিশ্চয়তা সম্পর্ক"
+                  },
+                  "text": {
+                    "en": "Applying Cauchy-Schwarz to two Hermitian observables A and B yields a state-dependent lower bound proportional to the expectation value of their commutator.",
+                    "bn": "দুটি হার্মিশিয়ান অবজারভেবল A ও B-এর ওপর কশি-শোয়ার্টজ (Cauchy-Schwarz) অসমতা প্রয়োগ করলে তাদের কমিউটেটরের প্রত্যাশা মানের সমানুপাতিক একটি নিম্নসীমা পাওয়া যায়।"
+                  },
+                  "latexFormula": "\\sigma_A \\sigma_B \\ge \\frac{1}{2}\\left|\\langle [\\hat{A}, \\hat{B}] \\rangle\\right|",
+                  "widgetConfig": {
+                    "widgetType": "wavepacket_uncertainty",
+                    "initialParams": {
+                      "sigmaX": 1.0,
+                      "hbar": 1.0
+                    },
+                    "caption": {
+                      "en": "Narrowing position spread sigma_x forces momentum spread sigma_p upward.",
+                      "bn": "অবস্থানের বিস্তার sigma_x কমালে ভরবেগের বিস্তার sigma_p বাধ্যতামূলকভাবে বেড়ে যায়।"
+                    }
+                  }
+                },
+                {
+                  "type": "interactive_widget",
+                  "id": "step_qm_2_2",
+                  "prompt": {
+                    "en": "In natural units (hbar = 1), set the Gaussian wavepacket width sigma_x so the minimum-uncertainty momentum spread sigma_p equals 2.0.",
+                    "bn": "ন্যাচারাল এককে (hbar = 1), গাউসিয়ান ওয়েভপ্যাকেটের প্রস্থ sigma_x এমনভাবে সেট করুন যেন ন্যূনতম অনিশ্চয়তায় ভরবেগের বিস্তার sigma_p = 2.0 হয়।"
+                  },
+                  "widgetType": "wavepacket_uncertainty",
+                  "initialParams": {
+                    "sigmaX": 1.0,
+                    "hbar": 1.0
+                  },
+                  "targetCondition": {
+                    "parameter": "sigmaX",
+                    "operator": "APPROX_EQUALS",
+                    "targetValue": 0.25,
+                    "tolerance": 0.02,
+                    "description": {
+                      "en": "Satisfy sigma_x * sigma_p = 0.5 with sigma_p = 2.0, requiring sigma_x = 0.25.",
+                      "bn": "sigma_p = 2.0-এর জন্য sigma_x * sigma_p = 0.5 মেলাতে sigma_x = 0.25 হতে হবে।"
+                    }
+                  }
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "step_qm_2_3",
+                  "question": {
+                    "en": "If a system is prepared in an exact eigenstate of observable A (so sigma_A = 0), what must be true of the Robertson lower bound for A and B?",
+                    "bn": "কোনো সিস্টেম যদি অবজারভেবল A-এর একটি সঠিক আইগেনস্টেটে থাকে (sigma_A = 0), তবে A ও B-এর রবার্টসন নিম্নসীমা কী হবে?"
+                  },
+                  "latexPrompt": "\\sigma_A = 0 \\implies \\left|\\langle [\\hat{A}, \\hat{B}] \\rangle\\right| = ?",
+                  "options": [
+                    {
+                      "id": "opt_exp_zero",
+                      "text": {
+                        "en": "The expectation value <[A, B]> in that eigenstate is 0 (for bounded operators)",
+                        "bn": "ওই আইগেনস্টেটে কমিউটেটরের প্রত্যাশা মান <[A, B]> শূন্য হবে"
+                      },
+                      "latex": "\\langle \\psi_a | [\\hat{A}, \\hat{B}] | \\psi_a \\rangle = 0"
+                    },
+                    {
+                      "id": "opt_op_zero",
+                      "text": {
+                        "en": "The operator commutator [A, B] must be identically zero on the entire Hilbert space",
+                        "bn": "পুরো হিলবার্ট স্পেসে অপারেটর কমিউটেটর [A, B] অবশ্যই শূন্য হতে হবে"
+                      },
+                      "misconceptionTag": "qm_expectation_vs_operator_zero"
+                    }
+                  ],
+                  "correctOptionId": "opt_exp_zero",
+                  "misconceptionExplanations": {
+                    "qm_expectation_vs_operator_zero": {
+                      "title": {
+                        "en": "Vanishing expectation value != zero operator",
+                        "bn": "প্রত্যাশা মান শূন্য হওয়া মানে অপারেটর শূন্য নয়"
+                      },
+                      "explanation": {
+                        "en": "In a spin-z eigenstate |+z>, <[S_z, S_x]> = i hbar <S_y> = 0 even though [S_z, S_x] = i hbar S_y != 0.",
+                        "bn": "স্পিন-z আইগেনস্টেট |+z>-এ <[S_z, S_x]> = i hbar <S_y> = 0 হয়, যদিও অপারেটর [S_z, S_x] = i hbar S_y != 0।"
+                      },
+                      "latexBreakdown": "\\langle +z | [\\hat{S}_z, \\hat{S}_x] | +z \\rangle = i\\hbar \\langle +z | \\hat{S}_y | +z \\rangle = 0"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "The Robertson bound depends on the expectation value <[A, B]> in that specific state, which vanishes in an eigenstate of A even if [A, B] != 0.",
+                    "bn": "রবার্টসন সীমা নির্ভর করে নির্দিষ্ট অবস্থায় <[A, B]>-এর প্রত্যাশা মানের ওপর, যা [A, B] != 0 হওয়া সত্ত্বেও A-এর আইগেনস্টেটে শূন্য হয়।"
+                  }
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "step_qm_2_4",
+                  "triggerMisconceptionTag": "qm_expectation_vs_operator_zero",
+                  "question": {
+                    "en": "Fresh check: In the spin-z eigenstate |+z>, what is the expectation value of [S_z, S_x]?",
+                    "bn": "নতুন যাচাই: স্পিন-z আইগেনস্টেট |+z>-এ [S_z, S_x]-এর প্রত্যাশা মান কত?"
+                  },
+                  "latexPrompt": "\\langle +z | [\\hat{S}_z, \\hat{S}_x] | +z \\rangle",
+                  "options": [
+                    {
+                      "id": "mc_zero",
+                      "text": {
+                        "en": "0",
+                        "bn": "0"
+                      },
+                      "latex": "0"
+                    },
+                    {
+                      "id": "mc_ihbar",
+                      "text": {
+                        "en": "i hbar / 2",
+                        "bn": "i hbar / 2"
+                      },
+                      "latex": "\\frac{i\\hbar}{2}",
+                      "misconceptionTag": "qm_expectation_vs_operator_zero"
+                    }
+                  ],
+                  "correctOptionId": "mc_zero",
+                  "explanation": {
+                    "en": "Because |+z> is an eigenstate of S_z with eigenvalue +hbar/2, <+z|S_z S_x - S_x S_z|+z> = 0.",
+                    "bn": "যেহেতু |+z> হলো S_z-এর আইগেনস্টেট (আইগেনভ্যালু +hbar/2), তাই <+z|S_z S_x - S_x S_z|+z> = 0।"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

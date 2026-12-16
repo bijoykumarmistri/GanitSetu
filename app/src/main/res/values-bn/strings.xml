@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">গণিতসেতু</string>
+
+    <!-- Bottom Navigation / Navigation Rail -->
+    <string name="nav_learn">শিখুন</string>
+    <string name="nav_explore">অন্বেষণ</string>
+    <string name="nav_practice">অনুশীলন</string>
+    <string name="nav_profile">প্রোফাইল</string>
+
+    <!-- Academic Tiers -->
+    <string name="tier_all">সব</string>
+    <string name="tier_foundational">প্রাথমিক</string>
+    <string name="tier_foundational_range">শ্রেণি ১–৮</string>
+    <string name="tier_high_school">উচ্চ মাধ্যমিক</string>
+    <string name="tier_high_school_range">শ্রেণি ৯–১২</string>
+    <string name="tier_undergraduate">স্নাতক</string>
+    <string name="tier_undergraduate_full">স্নাতক স্তর</string>
+    <string name="tier_undergraduate_range">বি.এসসি / বি.টেক</string>
+    <string name="tier_research_phd">গবেষণা</string>
+    <string name="tier_research_phd_full">গবেষণা ও পিএইচডি</string>
+    <string name="tier_research_phd_range">এম.এসসি / পিএইচডি</string>
+
+    <!-- Common -->
+    <string name="action_back">ফিরে যান</string>
+    <string name="action_close">বন্ধ করুন</string>
+    <string name="action_continue">এগিয়ে যান</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_done">সম্পন্ন</string>
+    <string name="action_start">শুরু করুন</string>
+    <string name="action_review">ঝালিয়ে নিন</string>
+    <string name="action_reset">রিসেট</string>
+    <string name="minutes_short">%1$s মিনিট</string>
+    <string name="streak_days_short">%1$s দিন</string>
+    <string name="xp_label">%1$s XP</string>
+    <string name="percent_value">%1$s%%</string>
+    <string name="mastered_percent">%1$s%% সম্পন্ন</string>
+    <string name="language_switch_cd">ইংরেজি এবং বাংলার মধ্যে ভাষা পরিবর্তন করুন</string>
+
+    <!-- Learn Screen -->
+    <string name="learn_greeting">নতুন কিছু শেখা যাক?</string>
+    <string name="learn_resume_badge">শেখা চালিয়ে যান</string>
+    <string name="learn_continue_lesson">পাঠ শুরু করুন</string>
+    <string name="learn_view_syllabus">পাঠ্যক্রম</string>
+    <string name="learn_path_header">শেখার ধাপসমূহ</string>
+    <string name="learn_no_courses_in_tier">এই স্তরে এখনো কোনো কোর্স নেই। অন্য স্তর বাছুন বা নতুন কোর্স প্যাক ইমপোর্ট করুন।</string>
+    <string name="node_state_mastered">সম্পন্ন</string>
+    <string name="node_state_active">পরবর্তী পাঠ</string>
+    <string name="node_state_locked">লক করা</string>
+    <string name="module_number_label">অধ্যায় %1$s</string>
+
+    <!-- Explore Screen -->
+    <string name="explore_title">অন্বেষণ</string>
+    <string name="explore_search_placeholder">কোর্স, বিষয় বা স্তর খুঁজুন</string>
+    <string name="explore_clear_search">সার্চ মুছুন</string>
+    <string name="explore_results_count">%1$sটি অফলাইন কোর্স</string>
+    <string name="explore_empty_title">কোনো কোর্স পাওয়া যায়নি</string>
+    <string name="explore_empty_subtitle">বাংলা বা ইংরেজিতে অন্য শব্দ দিয়ে খুঁজুন অথবা ফিল্টার সরিয়ে দিন।</string>
+
+    <!-- Course Detail Screen -->
+    <string name="course_not_found">কোর্সটি পাওয়া যায়নি</string>
+    <string name="course_start_next_lesson">পরবর্তী পাঠ শুরু করুন</string>
+    <string name="course_test_out">স্তর যাচাই / টেস্ট আউট</string>
+    <string name="course_modules_heading">অধ্যায়সমূহ</string>
+    <string name="course_lessons_count">%1$sটি পাঠ</string>
+    <string name="course_diagnostic_title">দক্ষতা যাচাই</string>
+    <string name="course_diagnostic_body">%1$s-এর আপনার বর্তমান দক্ষতা যাচাই করতে সরাসরি প্রথম সক্রিয় পাঠটি শুরু করুন।</string>
+    <string name="course_diagnostic_begin">যাচাই শুরু করুন</string>
+    <string name="course_expand_module">অধ্যায় খুলুন</string>
+    <string name="course_collapse_module">অধ্যায় গুটিয়ে নিন</string>
+
+    <!-- Lesson Player & Completion -->
+    <string name="lesson_default_title">পাঠ</string>
+    <string name="lesson_not_found">পাঠটি পাওয়া যায়নি</string>
+    <string name="lesson_step_counter">ধাপ %1$s / %2$s</string>
+    <string name="lesson_badge_concept">মূল ধারণা</string>
+    <string name="lesson_badge_question">ধারণা যাচাই</string>
+    <string name="lesson_badge_numeric">গাণিতিক উত্তর</string>
+    <string name="lesson_badge_interactive">ইন্টারেক্টিভ ল্যাব</string>
+    <string name="lesson_badge_mastery">চূড়ান্ত যাচাই</string>
+    <string name="lesson_submit_answer">উত্তর যাচাই করুন</string>
+    <string name="lesson_numeric_placeholder">সংখ্যা লিখুন (0–9 বা ০–৯)</string>
+    <string name="lesson_show_hint">ইঙ্গিত দেখুন</string>
+    <string name="lesson_hide_hint">ইঙ্গিত লুকান</string>
+    <string name="lesson_next_hint">পরবর্তী ইঙ্গিত দেখুন</string>
+    <string name="lesson_why_this_works">এটি কেন সঠিক</string>
+    <string name="lesson_exact_match">সঠিক উত্তর!</string>
+    <string name="lesson_exact_match_body">আপনার উত্তর (%1$s) সঠিক সীমার মধ্যে আছে। দারুণ বিশ্লেষণ!</string>
+    <string name="lesson_try_again_title">চলুন আরেকবার ভেবে দেখি</string>
+    <string name="lesson_try_again_body">এই উত্তরটি মূল সম্পর্কের সঙ্গে পুরোপুরি মিলছে না। ধারণাটি আরেকবার দেখে চেষ্টা করুন।</string>
+    <string name="lesson_not_quite_title">আরেকটু চেষ্টা করুন</string>
+    <string name="lesson_numeric_fallback_hint">হিসাব আর চিহ্নগুলো আরেকবার মিলিয়ে দেখে চেষ্টা করুন।</string>
+    <string name="lesson_expand_hint_cue">প্রয়োজনে ধাপে ধাপে ইঙ্গিত (Hint) খুলে দেখতে পারেন।</string>
+    <string name="lesson_keep_tuning_title">প্যারামিটারটি আরেকটু সামঞ্জস্য করুন</string>
+    <string name="lesson_current_param_cue">বর্তমান মান %1$s = %2$s</string>
+    <string name="lesson_misconception_cleared">ভুল ধারণা দূর হয়েছে</string>
+    <string name="lesson_reinforce_concept">ধারণাটি আরেকবার ঝালিয়ে নিই</string>
+    <string name="lesson_mastery_queued_notice">ধারণাটি পাকা করতে পাঠের শেষে একটি নতুন যাচাই প্রশ্ন যোগ করা হয়েছে।</string>
+    <string name="lesson_got_it_retry">বুঝেছি, আবার চেষ্টা করি</string>
+    <string name="lesson_leave_title">পাঠ ছেড়ে বেরোবেন?</string>
+    <string name="lesson_leave_body">এই ধাপের অগ্রগতি সংরক্ষিত থাকবে।</string>
+    <string name="lesson_stay">পড়া চালিয়ে যান</string>
+    <string name="lesson_leave_confirm">বেরিয়ে যান</string>
+    <string name="lesson_mastered_title">পাঠটি সফলভাবে সম্পন্ন!</string>
+    <string name="lesson_metric_accuracy">নির্ভুলতা</string>
+    <string name="lesson_metric_cleared">সংশোধিত</string>
+    <string name="lesson_metric_streak">ধারাবাহিকতা</string>
+
+    <!-- Practice Screen -->
+    <string name="practice_title">অনুশীলন</string>
+    <string name="practice_subtitle">দুর্বল জায়গাগুলো ঝালিয়ে নিন এবং চর্চা ধরে রাখুন।</string>
+    <string name="practice_drill_badge">৩ মিনিটের অ্যাডাপ্টিভ চর্চা</string>
+    <string name="practice_drill_title">মিশ্র ধারণা অনুশীলন</string>
+    <string name="practice_drill_body">আপনার বাছাই করা স্তরের গুরুত্বপূর্ণ প্রশ্ন নিয়ে দ্রুত অনুশীলন করুন।</string>
+    <string name="practice_drill_start">৩ মিনিটের অনুশীলন শুরু</string>
+    <string name="practice_misconceptions_heading">ভুল ধারণা সংশোধন</string>
+    <string name="practice_misconceptions_empty_title">কোনো বাকি ভুল ধারণা নেই</string>
+    <string name="practice_misconceptions_empty_body">পাঠের সময় যে ধারণাগুলোতে ভুল হবে, সেগুলো এখানে পুনরাবৃত্তির জন্য জমা থাকবে।</string>
+    <string name="practice_missed_times">%1$s বার ভুল হয়েছে</string>
+    <string name="practice_review_now">এখনই ঝালিয়ে নিন</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">প্রোফাইল</string>
+    <string name="profile_settings_cd">সেটিংস খুলুন</string>
+    <string name="profile_stat_streak">দিনের ধারা</string>
+    <string name="profile_stat_xp">মোট XP</string>
+    <string name="profile_stat_mastered">সম্পন্ন পাঠ</string>
+    <string name="profile_tier_mastery_title">শিক্ষাস্তর অনুযায়ী দক্ষতা</string>
+    <string name="profile_domain_mastery_title">বিষয়ভিত্তিক দক্ষতা</string>
+    <string name="profile_no_domain_data">বিষয়ভিত্তিক বিশ্লেষণ দেখতে কয়েকটি পাঠ সম্পন্ন করুন।</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_section_language">ভাষা ও সংখ্যা</string>
+    <string name="settings_language_label">অ্যাপের ভাষা</string>
+    <string name="settings_language_subtitle">মেনু এবং দ্বিভাষিক পাঠ্যক্রম সঙ্গে সঙ্গে বদলে যাবে।</string>
+    <string name="settings_bengali_numerals_title">প্রাথমিক স্তরে বাংলা সংখ্যা (০–৯)</string>
+    <string name="settings_bengali_numerals_subtitle">শ্রেণি ১–৮-এ বাংলা সংখ্যা দেখাবে, তবে উচ্চতর গণিত ও LaTeX-এ 0–9 বজায় থাকবে।</string>
+    <string name="settings_section_appearance">থিম ও রঙ</string>
+    <string name="settings_theme_system">সিস্টেম</string>
+    <string name="settings_theme_light">হালকা</string>
+    <string name="settings_theme_dark">গাঢ়</string>
+    <string name="settings_dynamic_color_title">Material You ডায়নামিক রঙ</string>
+    <string name="settings_dynamic_color_subtitle">Android 12+ ডিভাইসে ওয়ালপেপার অনুযায়ী রঙ বদলাবে।</string>
+    <string name="settings_section_interaction">ইন্টারঅ্যাকশন</string>
+    <string name="settings_haptics_title">হ্যাপটিক ফিডব্যাক</string>
+    <string name="settings_haptics_subtitle">উত্তর ও ইন্টারেক্টিভ উইজেটে হালকা ভাইব্রেশন অনুভূতি।</string>
+    <string name="settings_section_curriculum">অফলাইন পাঠ্যক্রম</string>
+    <string name="settings_import_button">কোর্স প্যাক ইমপোর্ট করুন (.json)</string>
+    <string name="settings_import_subtitle">অ্যাপ রিবিল্ড না করেই স্কুল, স্নাতক বা পিএইচডি কোর্স প্যাক যোগ করুন।</string>
+    <string name="settings_import_success">%1$sটি কোর্স সফলভাবে যোগ হয়েছে।</string>
+    <string name="settings_import_error">কোর্স প্যাক ইমপোর্ট করা যায়নি: %1$s</string>
+    <string name="settings_section_diagnostics">ডায়াগনস্টিকস ও সহায়তা</string>
+    <string name="settings_bug_report_subtitle">সমস্যা জানাতে সাম্প্রতিক অ্যাপ লগ (Logcat) ও ডিভাইসের তথ্য একটি টেক্সট ফাইলে শেয়ার করুন।</string>
+    <string name="settings_bug_report_button">বাগ রিপোর্ট শেয়ার করুন (Logcat)</string>
+    <string name="settings_bug_report_preparing">লগ সংগ্রহ করা হচ্ছে…</string>
+    <string name="settings_bug_report_chooser">GanitSetu বাগ রিপোর্ট শেয়ার করুন</string>
+    <string name="settings_bug_report_subject">GanitSetu বাগ রিপোর্ট</string>
+    <string name="settings_bug_report_body">GanitSetu-এর ডায়াগনস্টিকস ও Logcat রিপোর্ট সংযুক্ত করা হলো। সমস্যাটি ঘটার আগে কী হয়েছিল তা লিখুন:</string>
+    <string name="settings_bug_report_error">বাগ রিপোর্ট শেয়ার করা যায়নি: %1$s</string>
+    <string name="settings_section_data">লোকাল ডেটা</string>
+    <string name="settings_reset_title">লোকাল অগ্রগতি রিসেট করুন</string>
+    <string name="settings_reset_subtitle">স্ট্রিক, XP, সম্পন্ন পাঠ এবং ভুল ধারণার তালিকা মুছে ফেলবে।</string>
+    <string name="settings_reset_dialog_title">সব অগ্রগতি মুছে ফেলবেন?</string>
+    <string name="settings_reset_dialog_body">এতে এই ডিভাইসে সংরক্ষিত আপনার সব পাঠের ইতিহাস, স্ট্রিক এবং অনুশীলন তালিকা স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="settings_reset_success">লোকাল অগ্রগতি রিসেট করা হয়েছে।</string>
+</resources>

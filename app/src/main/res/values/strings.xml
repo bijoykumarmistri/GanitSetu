@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GanitSetu</string>
+
+    <!-- Bottom Navigation / Navigation Rail -->
+    <string name="nav_learn">Learn</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Academic Tiers -->
+    <string name="tier_all">All</string>
+    <string name="tier_foundational">Foundational</string>
+    <string name="tier_foundational_range">Classes 1–8</string>
+    <string name="tier_high_school">High School</string>
+    <string name="tier_high_school_range">Classes 9–12</string>
+    <string name="tier_undergraduate">Undergrad</string>
+    <string name="tier_undergraduate_full">Undergraduate</string>
+    <string name="tier_undergraduate_range">B.Sc / B.Tech</string>
+    <string name="tier_research_phd">PhD</string>
+    <string name="tier_research_phd_full">Research &amp; PhD</string>
+    <string name="tier_research_phd_range">M.Sc / PhD</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_start">Start</string>
+    <string name="action_review">Review</string>
+    <string name="action_reset">Reset</string>
+    <string name="minutes_short">%1$s min</string>
+    <string name="streak_days_short">%1$sd</string>
+    <string name="xp_label">%1$s XP</string>
+    <string name="percent_value">%1$s%%</string>
+    <string name="mastered_percent">%1$s%% mastered</string>
+    <string name="language_switch_cd">Switch language between English and Bengali</string>
+
+    <!-- Learn Screen -->
+    <string name="learn_greeting">Ready to explore?</string>
+    <string name="learn_resume_badge">RESUME LEARNING</string>
+    <string name="learn_continue_lesson">Continue Lesson</string>
+    <string name="learn_view_syllabus">Syllabus</string>
+    <string name="learn_path_header">Learning Path</string>
+    <string name="learn_no_courses_in_tier">No courses in this tier yet. Import a course pack or switch tiers.</string>
+    <string name="node_state_mastered">Mastered</string>
+    <string name="node_state_active">Up next</string>
+    <string name="node_state_locked">Locked</string>
+    <string name="module_number_label">Module %1$s</string>
+
+    <!-- Explore Screen -->
+    <string name="explore_title">Explore</string>
+    <string name="explore_search_placeholder">Search courses, topics, or tiers</string>
+    <string name="explore_clear_search">Clear search</string>
+    <string name="explore_results_count">%1$s offline courses</string>
+    <string name="explore_empty_title">No matching courses</string>
+    <string name="explore_empty_subtitle">Try searching in English or Bengali, or clear your filter.</string>
+
+    <!-- Course Detail Screen -->
+    <string name="course_not_found">Course not found</string>
+    <string name="course_start_next_lesson">Start Next Lesson</string>
+    <string name="course_test_out">Test Out / Find My Level</string>
+    <string name="course_modules_heading">Modules</string>
+    <string name="course_lessons_count">%1$s lessons</string>
+    <string name="course_diagnostic_title">Placement Check</string>
+    <string name="course_diagnostic_body">Jump straight into the first active lesson of %1$s to calibrate your mastery level.</string>
+    <string name="course_diagnostic_begin">Begin Diagnostic</string>
+    <string name="course_expand_module">Expand module</string>
+    <string name="course_collapse_module">Collapse module</string>
+
+    <!-- Lesson Player & Completion -->
+    <string name="lesson_default_title">Lesson</string>
+    <string name="lesson_not_found">Lesson unavailable</string>
+    <string name="lesson_step_counter">Step %1$s of %2$s</string>
+    <string name="lesson_badge_concept">Concept</string>
+    <string name="lesson_badge_question">Check Understanding</string>
+    <string name="lesson_badge_numeric">Numeric Answer</string>
+    <string name="lesson_badge_interactive">Interactive Lab</string>
+    <string name="lesson_badge_mastery">Mastery Verification</string>
+    <string name="lesson_submit_answer">Check Answer</string>
+    <string name="lesson_numeric_placeholder">Enter a number (0–9 or ০–৯)</string>
+    <string name="lesson_show_hint">Show Hint</string>
+    <string name="lesson_hide_hint">Hide Hint</string>
+    <string name="lesson_next_hint">Reveal Next Hint</string>
+    <string name="lesson_why_this_works">Why this works</string>
+    <string name="lesson_exact_match">Exact match</string>
+    <string name="lesson_exact_match_body">Your result (%1$s) is within tolerance. Solid analytical work!</string>
+    <string name="lesson_try_again_title">Let\'s take another look</string>
+    <string name="lesson_try_again_body">That choice doesn\'t quite fit the relationship. Review the concept and try again.</string>
+    <string name="lesson_not_quite_title">Not quite there yet</string>
+    <string name="lesson_numeric_fallback_hint">Double-check your arithmetic and signs, then try again.</string>
+    <string name="lesson_expand_hint_cue">Open the step-by-step hints if you\'d like a nudge.</string>
+    <string name="lesson_keep_tuning_title">Keep adjusting the parameter</string>
+    <string name="lesson_current_param_cue">Current %1$s = %2$s</string>
+    <string name="lesson_misconception_cleared">Misconception cleared</string>
+    <string name="lesson_reinforce_concept">Let\'s reinforce this concept</string>
+    <string name="lesson_mastery_queued_notice">We\'ve queued a fresh Mastery Check step so you can prove you\'ve nailed this idea.</string>
+    <string name="lesson_got_it_retry">Got it, try again</string>
+    <string name="lesson_leave_title">Leave lesson?</string>
+    <string name="lesson_leave_body">Progress in this step will be saved.</string>
+    <string name="lesson_stay">Keep Learning</string>
+    <string name="lesson_leave_confirm">Leave Lesson</string>
+    <string name="lesson_mastered_title">Lesson Mastered!</string>
+    <string name="lesson_metric_accuracy">Accuracy</string>
+    <string name="lesson_metric_cleared">Cleared</string>
+    <string name="lesson_metric_streak">Streak</string>
+
+    <!-- Practice Screen -->
+    <string name="practice_title">Practice</string>
+    <string name="practice_subtitle">Strengthen weak spots and keep concepts sharp.</string>
+    <string name="practice_drill_badge">QUICK 3-MINUTE ADAPTIVE DRILL</string>
+    <string name="practice_drill_title">Mixed Concept Sprint</string>
+    <string name="practice_drill_body">Practice curated questions matched to your selected tier.</string>
+    <string name="practice_drill_start">Start 3-Min Drill</string>
+    <string name="practice_misconceptions_heading">Misconception Review</string>
+    <string name="practice_misconceptions_empty_title">No pending misconceptions</string>
+    <string name="practice_misconceptions_empty_body">Concepts you miss during lessons appear here for spaced repetition.</string>
+    <string name="practice_missed_times">Missed %1$s×</string>
+    <string name="practice_review_now">Review Now</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_settings_cd">Open Settings</string>
+    <string name="profile_stat_streak">Day Streak</string>
+    <string name="profile_stat_xp">Total XP</string>
+    <string name="profile_stat_mastered">Mastered</string>
+    <string name="profile_tier_mastery_title">Mastery by Academic Tier</string>
+    <string name="profile_domain_mastery_title">Mastery by STEM Domain</string>
+    <string name="profile_no_domain_data">Complete lessons to see your domain breakdown.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_language">Language &amp; Numerals</string>
+    <string name="settings_language_label">App Language</string>
+    <string name="settings_language_subtitle">Applies instantly to menus and bilingual courses.</string>
+    <string name="settings_bengali_numerals_title">Bengali Numerals in Foundational (০–৯)</string>
+    <string name="settings_bengali_numerals_subtitle">Shows ০–৯ for Classes 1–8 while keeping 0–9 for higher math and LaTeX.</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color_title">Material You Dynamic Color</string>
+    <string name="settings_dynamic_color_subtitle">Adapt colors to your wallpaper on Android 12+.</string>
+    <string name="settings_section_interaction">Interaction</string>
+    <string name="settings_haptics_title">Haptic Feedback</string>
+    <string name="settings_haptics_subtitle">Subtle tactile pulses on answers and interactive widgets.</string>
+    <string name="settings_section_curriculum">Offline Curriculum</string>
+    <string name="settings_import_button">Import Course Pack (.json)</string>
+    <string name="settings_import_subtitle">Load additional School, Undergrad, or PhD JSON packs offline.</string>
+    <string name="settings_import_success">Imported %1$s courses successfully.</string>
+    <string name="settings_import_error">Could not import course pack: %1$s</string>
+    <string name="settings_section_diagnostics">Diagnostics &amp; Support</string>
+    <string name="settings_bug_report_subtitle">Collect recent app logs (Logcat) and device info into a text file to share a bug report.</string>
+    <string name="settings_bug_report_button">Share Bug Report (Logcat)</string>
+    <string name="settings_bug_report_preparing">Collecting logs…</string>
+    <string name="settings_bug_report_chooser">Share GanitSetu Bug Report</string>
+    <string name="settings_bug_report_subject">GanitSetu Bug Report</string>
+    <string name="settings_bug_report_body">Attached is the GanitSetu diagnostics and Logcat report. Please describe what happened before the issue occurred:</string>
+    <string name="settings_bug_report_error">Could not share bug report: %1$s</string>
+    <string name="settings_section_data">Local Data</string>
+    <string name="settings_reset_title">Reset Local Progress</string>
+    <string name="settings_reset_subtitle">Clear streaks, XP, lesson completion, and misconception logs.</string>
+    <string name="settings_reset_dialog_title">Reset all progress?</string>
+    <string name="settings_reset_dialog_body">This permanently removes your local lesson history, streaks, and misconception review queue from this device.</string>
+    <string name="settings_reset_success">Local progress has been reset.</string>
+</resources>

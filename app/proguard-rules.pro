@@ -1,0 +1,30 @@
+# GanitSetu ProGuard / R8 Rules
+
+# Keep Kotlin Serialization runtime metadata
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.AnnotationsKt
+
+-keepclassmembers class kotlinx.serialization.json.** {
+    *** Companion;
+}
+-keepclasseswithmembers class kotlinx.serialization.json.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+
+# Keep Navigation Compose type-safe routes
+-keep,includedescriptorclasses class com.ganitsetu.app.ui.navigation.**$$serializer { *; }
+-keepclassmembers class com.ganitsetu.app.ui.navigation.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.ganitsetu.app.ui.navigation.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+
+# Keep Curriculum domain models and polymorphic LessonStep serializers
+-keep,includedescriptorclasses class com.ganitsetu.app.data.model.**$$serializer { *; }
+-keepclassmembers class com.ganitsetu.app.data.model.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.ganitsetu.app.data.model.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
