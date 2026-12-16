@@ -82,6 +82,22 @@ class ProgressRepository(
         misconceptionLogDao.markResolved(tag)
     }
 
+    suspend fun awardGameXpAndUpdateStreak(
+        xpEarned: Int,
+        minutesPlayed: Int = 1,
+        todayEpochDay: Long = LocalDate.now().toEpochDay(),
+    ) {
+        val existingDay = dailyStreakDao.getStreakDay(todayEpochDay)
+        dailyStreakDao.upsertStreakDay(
+            DailyStreakEntity(
+                epochDay = todayEpochDay,
+                lessonsCompleted = existingDay?.lessonsCompleted ?: 0,
+                minutesStudied = (existingDay?.minutesStudied ?: 0) + minutesPlayed.coerceAtLeast(1),
+                xpEarned = (existingDay?.xpEarned ?: 0) + xpEarned.coerceAtLeast(0),
+            ),
+        )
+    }
+
     suspend fun resetAllProgress() {
         userProgressDao.clearAll()
         misconceptionLogDao.clearAll()

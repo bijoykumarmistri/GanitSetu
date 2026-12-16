@@ -22,6 +22,7 @@ import com.ganitsetu.app.data.preferences.AppLanguage
 import com.ganitsetu.app.data.preferences.ThemeMode
 import com.ganitsetu.app.data.preferences.ThemePreferences
 import com.ganitsetu.app.data.repository.ProgressRepository
+import com.ganitsetu.app.data.repository.SankhyaPopSyncRepository
 import com.ganitsetu.app.ui.navigation.GanitSetuNavHost
 import com.ganitsetu.app.ui.navigation.TopLevelDestination
 import com.ganitsetu.app.ui.state.LearningUiState
@@ -30,6 +31,7 @@ import com.ganitsetu.app.ui.state.LearningUiState
 fun GanitSetuApp(
     learningUiState: LearningUiState,
     progressRepository: ProgressRepository,
+    sankhyaPopSyncRepository: SankhyaPopSyncRepository,
     onSelectTier: (AcademicTier?) -> Unit,
     onSelectCourseForPath: (String) -> Unit,
     onImportCoursePackJson: (String, (Result<CoursePack>) -> Unit) -> Unit,
@@ -95,6 +97,7 @@ fun GanitSetuApp(
             navController = navController,
             learningUiState = learningUiState,
             progressRepository = progressRepository,
+            sankhyaPopSyncRepository = sankhyaPopSyncRepository,
             onSelectTier = onSelectTier,
             onSelectCourseForPath = onSelectCourseForPath,
             onImportCoursePackJson = onImportCoursePackJson,

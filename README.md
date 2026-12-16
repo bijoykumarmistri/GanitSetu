@@ -8,7 +8,7 @@ GanitSetu is an interactive, bilingual (English & Bengali) Android application f
 
 Everyone can download and install the app directly on their Android device:
 
-- **Latest Release (v1.0.0):** [Download app-release.apk (2.38 MB)](https://github.com/bijoykumarmistri/GanitSetu/releases/download/v1.0.0/app-release.apk)
+- **Latest Release (v1.1.0):** [Download app-release.apk (2.46 MB)](https://github.com/bijoykumarmistri/GanitSetu/releases/download/v1.1.0/app-release.apk)
 - **Releases Page:** [https://github.com/bijoykumarmistri/GanitSetu/releases](https://github.com/bijoykumarmistri/GanitSetu/releases)
 
 ### How to Install on Android
@@ -26,11 +26,12 @@ To ensure the app is lightweight and quick to download without compromising func
 - **Resource Shrinking (`isShrinkResources = true`):** Unused drawables, vectors, and layouts are removed during release packaging.
 - **Locale Filtering (`androidResources.localeFilters`):** Only required language resources (`en` and `bn`) are included, stripping unused library translations.
 - **Metadata Exclusions:** Suppressed unnecessary build/license metadata files in APK packaging.
-- **Final APK Size:** Reduced from **22.7 MB** (debug) down to **~2.38 MB** (signed release APK) — **~90% size reduction**.
+- **Final APK Size:** Reduced from **22.4 MB** (debug) down to **~2.46 MB** (signed release APK) — **~89% size reduction**.
 
 ---
 
 ## 🛠️ Features
+- **Sankhya Pop (সংখ্যা পপ):** Interactive math bubble shooter game with audio synthesis, streak dynamics, dynamic difficulty, and campaign progress saving.
 - **Interactive STEM Widgets:** Function graph explorer, vector/matrix transform, interactive number line.
 - **Bilingual Support:** Full English & Bengali (বাংলা) localization for all curriculum & UI elements.
 - **Adaptive UI:** Material 3 Expressive UI supporting phone, tablet, and foldable devices.

@@ -16,6 +16,11 @@ import com.ganitsetu.app.data.preferences.AppLanguage
 import com.ganitsetu.app.data.preferences.ThemeMode
 import com.ganitsetu.app.data.preferences.ThemePreferences
 import com.ganitsetu.app.data.repository.ProgressRepository
+import com.ganitsetu.app.data.repository.SankhyaPopSyncRepository
+import com.ganitsetu.app.game.engine.AcademicTier as GameAcademicTier
+import com.ganitsetu.app.game.ui.GameLobbyRoute
+import com.ganitsetu.app.game.ui.sankhyaPopGraph
+import com.ganitsetu.app.ui.i18n.formatNumberForTier
 import com.ganitsetu.app.ui.screens.CourseDetailScreen
 import com.ganitsetu.app.ui.screens.ExploreScreen
 import com.ganitsetu.app.ui.screens.LearnScreen
@@ -31,6 +36,7 @@ fun GanitSetuNavHost(
     navController: NavHostController,
     learningUiState: LearningUiState,
     progressRepository: ProgressRepository,
+    sankhyaPopSyncRepository: SankhyaPopSyncRepository,
     onSelectTier: (AcademicTier?) -> Unit,
     onSelectCourseForPath: (String) -> Unit,
     onImportCoursePackJson: (String, (Result<CoursePack>) -> Unit) -> Unit,
@@ -93,11 +99,16 @@ fun GanitSetuNavHost(
             composable<PracticeRoute> {
                 PracticeScreen(
                     uiState = learningUiState,
+                    sankhyaPopSyncRepository = sankhyaPopSyncRepository,
+                    useBengaliNumeralsInFoundational = themePreferences.useBengaliNumeralsInFoundational,
                     onSelectTier = onSelectTier,
                     onLaunchLesson = { courseId, lessonId ->
                         navController.navigate(
                             LessonPlayerRoute(courseId = courseId, lessonId = lessonId),
                         )
+                    },
+                    onPlaySankhyaPop = {
+                        navController.navigate(GameLobbyRoute)
                     },
                 )
             }
@@ -166,6 +177,40 @@ fun GanitSetuNavHost(
                     onNavigateBack = { navController.navigateUp() },
                 )
             }
+
+            val activeDataTier = learningUiState.selectedTier
+                ?: learningUiState.activePathCourse?.tier
+                ?: AcademicTier.FOUNDATIONAL
+            sankhyaPopGraph(
+                navController = navController,
+                syncRepository = sankhyaPopSyncRepository,
+                activeUserTier = activeDataTier.toGameTier(),
+                useBengaliNumeralsInFoundational = themePreferences.useBengaliNumeralsInFoundational,
+                isBengaliLocale = themePreferences.appLanguage == AppLanguage.BENGALI,
+                hapticsEnabled = themePreferences.hapticsEnabled,
+                formatNumberForTier = { raw, gameTier, useBengali ->
+                    formatNumberForTier(
+                        value = raw,
+                        language = themePreferences.appLanguage,
+                        tier = gameTier.toDataTier(),
+                        useBengaliNumerals = useBengali,
+                    )
+                },
+            )
         }
     }
+}
+
+private fun AcademicTier.toGameTier(): GameAcademicTier = when (this) {
+    AcademicTier.FOUNDATIONAL -> GameAcademicTier.FOUNDATIONAL
+    AcademicTier.HIGH_SCHOOL -> GameAcademicTier.HIGH_SCHOOL
+    AcademicTier.UNDERGRADUATE -> GameAcademicTier.UNDERGRADUATE
+    AcademicTier.RESEARCH_PHD -> GameAcademicTier.RESEARCH_PHD
+}
+
+private fun GameAcademicTier.toDataTier(): AcademicTier = when (this) {
+    GameAcademicTier.FOUNDATIONAL -> AcademicTier.FOUNDATIONAL
+    GameAcademicTier.HIGH_SCHOOL -> AcademicTier.HIGH_SCHOOL
+    GameAcademicTier.UNDERGRADUATE -> AcademicTier.UNDERGRADUATE
+    GameAcademicTier.RESEARCH_PHD -> AcademicTier.RESEARCH_PHD
 }

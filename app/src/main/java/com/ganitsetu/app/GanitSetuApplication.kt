@@ -5,6 +5,7 @@ import com.ganitsetu.app.data.local.GanitSetuDatabase
 import com.ganitsetu.app.data.preferences.ThemePreferencesRepository
 import com.ganitsetu.app.data.repository.CurriculumRepository
 import com.ganitsetu.app.data.repository.ProgressRepository
+import com.ganitsetu.app.data.repository.SankhyaPopSyncRepository
 import com.ganitsetu.app.data.source.AssetCurriculumDataSource
 import java.io.File
 
@@ -30,6 +31,18 @@ class GanitSetuApplication : Application() {
             userProgressDao = database.userProgressDao(),
             misconceptionLogDao = database.misconceptionLogDao(),
             dailyStreakDao = database.dailyStreakDao(),
+        )
+    }
+
+    val sankhyaPopSyncRepository: SankhyaPopSyncRepository by lazy {
+        SankhyaPopSyncRepository(
+            gameDao = database.gameDao(),
+            onAwardXpAndUpdateDailyStreak = { xp ->
+                progressRepository.awardGameXpAndUpdateStreak(xpEarned = xp)
+            },
+            onLogRepeatedMisconception = { record ->
+                progressRepository.recordMisconception(tag = record.misconceptionTag)
+            },
         )
     }
 }

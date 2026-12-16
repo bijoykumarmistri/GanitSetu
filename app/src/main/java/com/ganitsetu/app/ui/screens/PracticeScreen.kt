@@ -21,12 +21,21 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.ganitsetu.app.R
+import com.ganitsetu.app.data.local.GameStatsEntity
 import com.ganitsetu.app.data.model.AcademicTier
+import com.ganitsetu.app.data.repository.SankhyaPopSyncRepository
+import com.ganitsetu.app.game.engine.AcademicTier as GameAcademicTier
+import com.ganitsetu.app.game.engine.GameCampaignCatalog
+import com.ganitsetu.app.game.ui.SankhyaPopPracticeCard
+import com.ganitsetu.app.ui.i18n.formatNumberForTier
 import com.ganitsetu.app.ui.i18n.shortLabelRes
 import com.ganitsetu.app.ui.state.LearningUiState
 import com.ganitsetu.app.ui.theme.LocalAppLanguage
@@ -34,13 +43,35 @@ import com.ganitsetu.app.ui.theme.LocalAppLanguage
 @Composable
 fun PracticeScreen(
     uiState: LearningUiState,
+    sankhyaPopSyncRepository: SankhyaPopSyncRepository,
+    useBengaliNumeralsInFoundational: Boolean,
     onSelectTier: (AcademicTier?) -> Unit,
     onLaunchLesson: (courseId: String, lessonId: String) -> Unit,
+    onPlaySankhyaPop: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val language = LocalAppLanguage.current
     val drillCourse = uiState.filteredCourses.firstOrNull() ?: uiState.courses.firstOrNull()
     val drillLesson = drillCourse?.let { uiState.nextLessonForCourse(it) }
+
+    LaunchedEffect(Unit) {
+        sankhyaPopSyncRepository.ensureInitialLevelsSeeded()
+    }
+    val allGameProgress by sankhyaPopSyncRepository.observeAllLevelProgress().collectAsState(initial = emptyList())
+    val gameStats by sankhyaPopSyncRepository.observeGameStats().collectAsState(initial = GameStatsEntity())
+    val activeDataTier = uiState.selectedTier ?: uiState.activePathCourse?.tier ?: AcademicTier.FOUNDATIONAL
+    val activeGameTier = when (activeDataTier) {
+        AcademicTier.FOUNDATIONAL -> GameAcademicTier.FOUNDATIONAL
+        AcademicTier.HIGH_SCHOOL -> GameAcademicTier.HIGH_SCHOOL
+        AcademicTier.UNDERGRADUATE -> GameAcademicTier.UNDERGRADUATE
+        AcademicTier.RESEARCH_PHD -> GameAcademicTier.RESEARCH_PHD
+    }
+    val tierProgress = allGameProgress.filter { it.tier == activeGameTier.name }
+    val highestUnlockedNumber = tierProgress
+        .filter { it.unlocked }
+        .mapNotNull { GameCampaignCatalog.findLevel(it.levelId)?.levelNumber }
+        .maxOrNull() ?: 1
+    val tierStarsEarned = tierProgress.sumOf { it.starsEarned }
 
     LazyColumn(
         modifier = modifier
@@ -82,6 +113,28 @@ fun PracticeScreen(
                     )
                 }
             }
+        }
+
+        // Featured Sankhya Pop (সংখ্যা পপ) Arcade Entry Card
+        item {
+            SankhyaPopPracticeCard(
+                currentLevelNumber = highestUnlockedNumber,
+                starsEarned = tierStarsEarned,
+                totalPossibleStars = GameCampaignCatalog.LEVELS_PER_TIER * 3,
+                currentEloSkill = gameStats.currentEloSkill,
+                tier = activeGameTier,
+                useBengaliNumeralsInFoundational = useBengaliNumeralsInFoundational,
+                formatNumberForTier = { raw, gameTier, useBengali ->
+                    val dataTier = when (gameTier) {
+                        GameAcademicTier.FOUNDATIONAL -> AcademicTier.FOUNDATIONAL
+                        GameAcademicTier.HIGH_SCHOOL -> AcademicTier.HIGH_SCHOOL
+                        GameAcademicTier.UNDERGRADUATE -> AcademicTier.UNDERGRADUATE
+                        GameAcademicTier.RESEARCH_PHD -> AcademicTier.RESEARCH_PHD
+                    }
+                    formatNumberForTier(raw, language, dataTier, useBengali)
+                },
+                onPlayClick = onPlaySankhyaPop,
+            )
         }
 
         // Quick 3-Minute Adaptive Drill Hero Card

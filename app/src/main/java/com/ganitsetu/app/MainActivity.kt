@@ -90,6 +90,7 @@ class MainActivity : AppCompatActivity() {
                 GanitSetuApp(
                     learningUiState = learningUiState,
                     progressRepository = app.progressRepository,
+                    sankhyaPopSyncRepository = app.sankhyaPopSyncRepository,
                     onSelectTier = learningViewModel::selectTier,
                     onSelectCourseForPath = learningViewModel::selectCourseForPath,
                     onImportCoursePackJson = learningViewModel::importCoursePackJson,

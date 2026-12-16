@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sankhya Pop: General & Practice Card -->
+    <string name="sankhya_pop_title">Sankhya Pop</string>
+    <string name="sankhya_pop_subtitle">Mental Math Bubble Arcade</string>
+    <string name="sankhya_pop_practice_card_subtitle">Mental Math Arcade</string>
+    <string name="sankhya_pop_practice_card_progress">Level %1$s • Elo %2$s</string>
+    <string name="sankhya_pop_play_cta">Play</string>
+    <string name="sankhya_pop_back">Back</string>
+
+    <!-- Tiers -->
+    <string name="sankhya_pop_tier_foundational">Foundational</string>
+    <string name="sankhya_pop_tier_high_school">High School</string>
+    <string name="sankhya_pop_tier_undergrad">Undergrad</string>
+    <string name="sankhya_pop_tier_phd">PhD</string>
+
+    <!-- Lobby Modes -->
+    <string name="sankhya_pop_campaign_header">Campaign Mode (12 Levels)</string>
+    <string name="sankhya_pop_endless_title">Endless Adaptive Arcade</string>
+    <string name="sankhya_pop_endless_desc">Adapts rules &amp; board difficulty to your live Elo (%1$s)</string>
+    <string name="sankhya_pop_stats_line">Total Pops: %1$d • Best Combo: x%2$d</string>
+    <string name="sankhya_pop_play_endless">Play Endless</string>
+    <string name="sankhya_pop_blitz_title">60-Second Blitz Mode</string>
+    <string name="sankhya_pop_blitz_desc">Timed speed drill for extra XP</string>
+
+    <!-- Rule Banners -->
+    <string name="sankhya_pop_rule_make_sum">Make %1$d</string>
+    <string name="sankhya_pop_rule_difference">Diff = %1$d</string>
+    <string name="sankhya_pop_rule_product">Product = %1$d</string>
+    <string name="sankhya_pop_rule_equivalent">Match Equivalent</string>
+
+    <!-- HUD & Dock -->
+    <string name="sankhya_pop_score">Score %1$s</string>
+    <string name="sankhya_pop_drop_label">Drop</string>
+    <string name="sankhya_pop_swap">Swap</string>
+    <string name="sankhya_pop_next">Next</string>
+    <string name="sankhya_pop_drag_to_aim">Drag to aim</string>
+    <string name="sankhya_pop_release_to_cancel">Release to cancel</string>
+    <string name="sankhya_pop_drop_bonus">DROP BONUS +%1$s!</string>
+
+    <!-- Power-Ups -->
+    <string name="sankhya_pop_powerup_prime_bomb">Prime Bomb</string>
+    <string name="sankhya_pop_powerup_sign_flip">Sign Flip</string>
+    <string name="sankhya_pop_powerup_factor_ray">Factor Ray</string>
+
+    <!-- Pause Bottom Sheet -->
+    <string name="sankhya_pop_paused_title">Game Paused</string>
+    <string name="sankhya_pop_paused_body">Sankhya Pop physics are paused.</string>
+    <string name="sankhya_pop_resume">Resume</string>
+    <string name="sankhya_pop_restart">Restart</string>
+    <string name="sankhya_pop_exit_to_practice">Exit to Practice</string>
+
+    <!-- End-of-Round Summary -->
+    <string name="sankhya_pop_won_title">Board Cleared!</string>
+    <string name="sankhya_pop_lost_title">Game Over</string>
+    <string name="sankhya_pop_blitz_done_title">Time\'s Up!</string>
+    <string name="sankhya_pop_summary_xp">+%1$d XP • Accuracy %2$d%%</string>
+    <string name="sankhya_pop_summary_missed">Repeated misses added to Practice Review: %1$d</string>
+    <string name="sankhya_pop_play_again">Play Again</string>
+</resources>

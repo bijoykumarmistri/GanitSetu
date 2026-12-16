@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- সংখ্যা পপ: সাধারণ ও অনুশীলন কার্ড -->
+    <string name="sankhya_pop_title">সংখ্যা পপ</string>
+    <string name="sankhya_pop_subtitle">মানসিক গণিত বাবল আর্কেড</string>
+    <string name="sankhya_pop_practice_card_subtitle">মানসিক গণিত আর্কেড</string>
+    <string name="sankhya_pop_practice_card_progress">স্তর %1$s • দক্ষতা %2$s</string>
+    <string name="sankhya_pop_play_cta">খেলো</string>
+    <string name="sankhya_pop_back">ফিরে যাও</string>
+
+    <!-- একাডেমিক স্তর -->
+    <string name="sankhya_pop_tier_foundational">ভিত্তি</string>
+    <string name="sankhya_pop_tier_high_school">উচ্চ-মাধ্যমিক</string>
+    <string name="sankhya_pop_tier_undergrad">স্নাতক</string>
+    <string name="sankhya_pop_tier_phd">গবেষণা</string>
+
+    <!-- লবি মোড -->
+    <string name="sankhya_pop_campaign_header">অভিযান মোড (১২টি স্তর)</string>
+    <string name="sankhya_pop_endless_title">অসীম অ্যাডাপ্টিভ আর্কেড</string>
+    <string name="sankhya_pop_endless_desc">তোমার Elo দক্ষতা অনুযায়ী নিয়ম ও কঠিনতা বদলায় (%1$s)</string>
+    <string name="sankhya_pop_stats_line">মোট পপ: %1$d • সেরা কম্বো: x%2$d</string>
+    <string name="sankhya_pop_play_endless">অসীম খেলো</string>
+    <string name="sankhya_pop_blitz_title">৬০-সেকেন্ড ব্লিটজ মোড</string>
+    <string name="sankhya_pop_blitz_desc">বাড়তি XP-এর জন্য দ্রুতগতির অনুশীলন</string>
+
+    <!-- নিয়ম ব্যানার -->
+    <string name="sankhya_pop_rule_make_sum">%1$d বানাও</string>
+    <string name="sankhya_pop_rule_difference">পার্থক্য = %1$d</string>
+    <string name="sankhya_pop_rule_product">গুণফল = %1$d</string>
+    <string name="sankhya_pop_rule_equivalent">সমতুল্য মেলাও</string>
+
+    <!-- HUD ও ডক -->
+    <string name="sankhya_pop_score">স্কোর %1$s</string>
+    <string name="sankhya_pop_drop_label">ড্রপ</string>
+    <string name="sankhya_pop_swap">বদল</string>
+    <string name="sankhya_pop_next">পরবর্তী</string>
+    <string name="sankhya_pop_drag_to_aim">টেনে লক্ষ্য স্থির করো</string>
+    <string name="sankhya_pop_release_to_cancel">বাতিল করতে ছাড়ো</string>
+    <string name="sankhya_pop_drop_bonus">ড্রপ বোনাস +%1$s!</string>
+
+    <!-- পাওয়ার-আপ -->
+    <string name="sankhya_pop_powerup_prime_bomb">প্রাইম বোমা</string>
+    <string name="sankhya_pop_powerup_sign_flip">চিহ্ন বদল</string>
+    <string name="sankhya_pop_powerup_factor_ray">উৎপাদক রশ্মি</string>
+
+    <!-- বিরতি শিট -->
+    <string name="sankhya_pop_paused_title">খেলা বিরতি</string>
+    <string name="sankhya_pop_paused_body">সংখ্যা পপ সাময়িকভাবে থামানো হয়েছে।</string>
+    <string name="sankhya_pop_resume">চালিয়ে যাও</string>
+    <string name="sankhya_pop_restart">পুনরায় শুরু</string>
+    <string name="sankhya_pop_exit_to_practice">অনুশীলনে ফিরে যাও</string>
+
+    <!-- রাউন্ডের ফলাফল -->
+    <string name="sankhya_pop_won_title">দারুণ! বোর্ড পরিষ্কার!</string>
+    <string name="sankhya_pop_lost_title">খেলা শেষ</string>
+    <string name="sankhya_pop_blitz_done_title">সময় শেষ!</string>
+    <string name="sankhya_pop_summary_xp">+%1$d XP • নির্ভুলতা %2$d%%</string>
+    <string name="sankhya_pop_summary_missed">পুনরাবৃত্ত ভুল অনুশীলন তালিকায় যুক্ত হয়েছে: %1$d</string>
+    <string name="sankhya_pop_play_again">আবার খেলো</string>
+</resources>

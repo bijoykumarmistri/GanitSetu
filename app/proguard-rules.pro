@@ -28,3 +28,12 @@
 -keepclasseswithmembers class com.ganitsetu.app.data.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
+
+# Keep Sankhya Pop Navigation serializers
+-keep,includedescriptorclasses class com.ganitsetu.app.game.ui.**$$serializer { *; }
+-keepclassmembers class com.ganitsetu.app.game.ui.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.ganitsetu.app.game.ui.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
