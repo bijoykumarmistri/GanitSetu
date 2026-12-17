@@ -1,0 +1,1740 @@
+{
+  "packId": "ganitsetu_primary_01_number_sense_v1",
+  "schemaVersion": 2,
+  "updatedEpochMs": 1765950000000,
+  "courses": [
+    {
+      "id": "course_primary_01_number_sense",
+      "title": {
+        "en": "Number Sense & Place Value (Classes 1–5)",
+        "bn": "সংখ্যার ধারণা ও স্থানীয় মান (শ্রেণি ১–৫)"
+      },
+      "subtitle": {
+        "en": "Master counting up to 1000, place value, expanded form, comparing numbers, and skip counting with everyday examples.",
+        "bn": "দৈনন্দিন উদাহরণের সাহায্যে ১ থেকে ১০০০ পর্যন্ত গণনা, স্থানীয় মান, বিস্তারিত রূপ, সংখ্যার তুলনা ও লাফিয়ে গণনা শেখো।"
+      },
+      "tier": "FOUNDATIONAL",
+      "domain": {
+        "en": "Number Sense",
+        "bn": "সংখ্যা ধারণা"
+      },
+      "accentTag": "amber_math",
+      "estimatedMinutes": 45,
+      "modules": [
+        {
+          "id": "mod_p1_counting",
+          "courseId": "course_primary_01_number_sense",
+          "title": {
+            "en": "Number Recognition & Counting (1–1000)",
+            "bn": "সংখ্যা চেনা ও গণনা (১–১০০০)"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_p1_count_1",
+              "moduleId": "mod_p1_counting",
+              "title": {
+                "en": "Reading & Writing 3-Digit Numbers",
+                "bn": "তিন অঙ্কের সংখ্যা পড়া ও লেখা"
+              },
+              "conceptSummary": {
+                "en": "Every 3-digit number has Hundreds, Tens, and Ones places. Zero holds an empty place so digits stay in their right positions.",
+                "bn": "প্রতিটি তিন অঙ্কের সংখ্যায় শতক, দশক ও এককের ঘর থাকে। কোনো ঘর খালি থাকলে সেখানে ০ (শূন্য) বসে যাতে বাকি অঙ্কগুলো ঠিক জায়গায় থাকে।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_c1_s1",
+                  "title": {
+                    "en": "Hundreds, Tens, and Ones Bundles",
+                    "bn": "শতক, দশক ও এককের বান্ডিল"
+                  },
+                  "text": {
+                    "en": "Imagine packing pencils in a stationery shop: 10 loose pencils make 1 bundle of Ten, and 10 bundles of Ten make 1 big box of Hundred (100). If a shop has 4 boxes of 100 and 7 loose pencils with no tens bundle, we write 407—never 47!",
+                    "bn": "মনে করো একটি খাতা-পেন্সিলের দোকানে ১০টি খোলা পেন্সিলে ১টি দশকের বান্ডিল হয়, আর ১০টি বান্ডিলে ১টি ১০০-এর বড় বাক্স হয়। দোকানে ৪টি ১০০-এর বাক্স আর ৭টি খোলা পেন্সিল থাকলে, দশকের ঘর খালি বলে আমরা ৪০৭ লিখি—৪৭ নয়!"
+                  },
+                  "latexFormula": "4 \\times 100 + 0 \\times 10 + 7 \\times 1 = 407"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_c1_q1",
+                  "question": {
+                    "en": "Riya counted three hundred and five mangoes in her grandfather's orchard. How do you write this number in figures?",
+                    "bn": "রিয়া তার দাদুর বাগানে তিনশো পাঁচটি আম গুনল। সংখ্যাটিকে অঙ্কে কীভাবে লিখবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "305",
+                        "bn": "৩০৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "35",
+                        "bn": "৩৫"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "503",
+                        "bn": "৫০৩"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "3005",
+                        "bn": "৩০০৫"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_placeholder_omission": {
+                      "title": {
+                        "en": "Zero holds the empty tens place",
+                        "bn": "খালি দশকের ঘরে একটি ০ বসবে"
+                      },
+                      "explanation": {
+                        "en": "Three hundred means 3 in the hundreds place, no tens means 0 in the tens place, and five means 5 in the ones place: 3-0-5 = 305. Dropping the zero turns it into 35, and adding an extra zero makes 3005.",
+                        "bn": "তিনশো মানে শতকের ঘরে ৩, দশকের ঘরে কিছু নেই তাই ০, আর এককের ঘরে ৫। তাই সংখ্যাটি হবে ৩০৫। ০ বাদ দিলে ৩৫ হয়ে যাবে, আর বাড়তি ০ দিলে ৩০০৫ হয়ে যাবে।"
+                      },
+                      "visualCue": {
+                        "en": "H=3, T=0, O=5 → 305",
+                        "bn": "শতক=৩, দশক=০, একক=৫ → ৩০৫"
+                      },
+                      "latexBreakdown": "300 + 0 + 5 = 305"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "Check the order of Hundreds and Ones",
+                        "bn": "শতক ও এককের অঙ্ক উল্টে গেছে"
+                      },
+                      "explanation": {
+                        "en": "503 is five hundred and three, not three hundred and five. Always write Hundreds first on the left, then Tens, then Ones on the right.",
+                        "bn": "৫০৩ মানে পাঁচশো তিন, তিনশো পাঁচ নয়। সবসময় বাম দিকে শতক, মাঝে দশক ও ডান দিকে একক লিখতে হয়।"
+                      },
+                      "visualCue": {
+                        "en": "Leftmost digit = Hundreds (3)",
+                        "bn": "সবচেয়ে বামের অঙ্ক = শতক (৩)"
+                      },
+                      "latexBreakdown": "305 \\neq 503"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 3 hundreds, 0 tens, and 5 ones make 305.",
+                    "bn": "দারুণ! ৩টি শতক, ০টি দশক এবং ৫টি একক মিলে হয় ৩০৫।"
+                  },
+                  "latexPrompt": "\\text{Three hundred five} = 305"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_c1_q2",
+                  "question": {
+                    "en": "A school library has 680 storybooks. What is the number name for 680?",
+                    "bn": "একটি স্কুলের লাইব্রেরিতে ৬৮০টি গল্পের বই আছে। ৬৮০ সংখ্যাটিকে কথায় কী বলবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Six hundred eighty",
+                        "bn": "ছয়শো আশি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Six hundred eight",
+                        "bn": "ছয়শো আট"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "Eight hundred sixty",
+                        "bn": "আটশো ষাট"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_placeholder_omission": {
+                      "title": {
+                        "en": "8 is in the Tens place, not Ones",
+                        "bn": "৮ আছে দশকের ঘরে, এককের ঘরে নয়"
+                      },
+                      "explanation": {
+                        "en": "In 680, 6 is in Hundreds, 8 is in Tens (80 = eighty), and 0 is in Ones. Six hundred eight would be 608.",
+                        "bn": "৬৮০-তে ৬ শতকের ঘরে, ৮ দশকের ঘরে (৮০ = আশি) এবং ০ এককের ঘরে আছে। ছয়শো আট হলে ৬০৮ হতো।"
+                      },
+                      "visualCue": {
+                        "en": "680 = 600 + 80 + 0",
+                        "bn": "৬৮০ = ৬০০ + ৮০ + ০"
+                      },
+                      "latexBreakdown": "680 = 600 + 80"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "Hundreds and Tens digits were swapped",
+                        "bn": "শতক ও দশকের ঘর উল্টে পড়েছ"
+                      },
+                      "explanation": {
+                        "en": "Read from left to right: 6 is in the hundreds place (600) and 8 is in the tens place (80), so it is six hundred eighty.",
+                        "bn": "বাম থেকে ডানে পড়ো: শতকের ঘরে ৬ (৬০০) এবং দশকের ঘরে ৮ (৮০), তাই এটি ছয়শো আশি।"
+                      },
+                      "visualCue": {
+                        "en": "6 in H, 8 in T → 680",
+                        "bn": "শতকে ৬, দশকে ৮ → ৬৮০"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 600 + 80 = 680 (six hundred eighty).",
+                    "bn": "একদম ঠিক! ৬০০ + ৮০ = ৬৮০ (ছয়শো আশি)।"
+                  },
+                  "latexPrompt": "680 = 600 + 80 + 0"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_c1_q3",
+                  "question": {
+                    "en": "Aarav has 7 bundles of 100 stickers and 9 single stickers. How many stickers does he have in total?",
+                    "bn": "আরভের কাছে ১০০-এর ৭টি বান্ডিল স্টিকার এবং ৯টি খোলা স্টিকার আছে। তার কাছে মোট কয়টি স্টিকার আছে?"
+                  },
+                  "expectedValue": 709.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "stickers",
+                    "bn": "টি স্টিকার"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 7 bundles of 100 make 700.",
+                      "bn": "ধাপ ১: ১০০-এর ৭টি বান্ডিল মানে ৭০০।"
+                    },
+                    {
+                      "en": "Step 2: There are 0 bundles of ten and 9 single stickers. Add 700 + 0 + 9 = 709.",
+                      "bn": "ধাপ ২: দশকের বান্ডিল ০টি আর খোলা স্টিকার ৯টি। ৭০০ + ০ + ৯ = ৭০৯।"
+                    }
+                  ],
+                  "latexPrompt": "7 \\times 100 + 0 \\times 10 + 9"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p1_count_2",
+              "moduleId": "mod_p1_counting",
+              "title": {
+                "en": "Before, After & Reaching 1000",
+                "bn": "আগের সংখ্যা, পরের সংখ্যা ও ১০০০-এ পৌঁছানো"
+              },
+              "conceptSummary": {
+                "en": "Adding 1 gives the successor (just after); subtracting 1 gives the predecessor (just before). Crossing 99 or 999 rolls digits over to the next place.",
+                "bn": "১ যোগ করলে পরের সংখ্যা আর ১ বিয়োগ করলে আগের সংখ্যা পাওয়া যায়। ৯৯ বা ৯৯৯ পার হলে পরের ঘরে সংখ্যা বদলে যায়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_c2_s1",
+                  "title": {
+                    "en": "Rolling Over at 99 and 999",
+                    "bn": "৯৯ ও ৯৯৯-এ ঘর বদলানো"
+                  },
+                  "text": {
+                    "en": "When a counter shows 299 and you add 1, the 9 ones become 10 (carry 1 ten), the 9 tens become 10 tens (carry 1 hundred), so 299 + 1 = 300! In the same way, 999 + 1 = 1000 (one thousand).",
+                    "bn": "কাউন্টারে ২৯৯ থাকলে ১ যোগ করলে ৯ একক হয়ে যায় ১০, ৯ দশক হয়ে যায় ১০ দশক, তাই ২৯৯ + ১ = ৩০০ হয়! ঠিক একইভাবে ৯৯৯ + ১ = ১০০০ (এক হাজার)।"
+                  },
+                  "latexFormula": "299 + 1 = 300, \\quad 999 + 1 = 1000"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_c2_q1",
+                  "question": {
+                    "en": "Which number comes just after 499?",
+                    "bn": "৪৯৯-এর ঠিক পরের সংখ্যা কোনটি?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "500",
+                        "bn": "৫০০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "4100",
+                        "bn": "৪১০০"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "490",
+                        "bn": "৪৯০"
+                      },
+                      "misconceptionTag": "counting_off_by_one"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "501",
+                        "bn": "৫০১"
+                      },
+                      "misconceptionTag": "counting_off_by_one"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_placeholder_omission": {
+                      "title": {
+                        "en": "Carry into the Hundreds place",
+                        "bn": "হাতের ১ শতকের ঘরে যোগ হবে"
+                      },
+                      "explanation": {
+                        "en": "99 + 1 = 100, which adds 1 to the 4 hundreds to make 5 hundreds (500)—we do not write 4 and 100 side by side as 4100.",
+                        "bn": "৯৯ + ১ = ১০০। এই ১ শতক আগের ৪ শতকের সাথে যোগ হয়ে ৫ শতক (৫০০) হয়—৪ আর ১০০ পাশাপাশি বসিয়ে ৪১০০ লেখা যাবে না।"
+                      },
+                      "visualCue": {
+                        "en": "400 + 100 = 500",
+                        "bn": "৪০০ + ১০০ = ৫০০"
+                      },
+                      "latexBreakdown": "499 + 1 = 500"
+                    },
+                    "counting_off_by_one": {
+                      "title": {
+                        "en": "Add exactly 1 to 499",
+                        "bn": "৪৯৯-এর সাথে ঠিক ১ যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "490 is smaller than 499, and 501 is 2 more than 499. Counting one step forward from 499 lands on 500.",
+                        "bn": "৪৯০ সংখ্যাটি ৪৯৯-এর চেয়ে ছোট, আর ৫০১ হলো ২ বেশি। ৪৯৯ থেকে ঠিক ১ ধাপ এগোলে ৫০০ হয়।"
+                      },
+                      "visualCue": {
+                        "en": "499 → 500",
+                        "bn": "৪৯৯ → ৫০০"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Awesome! 499 + 1 rolls over to 500.",
+                    "bn": "খুব ভালো! ৪৯৯ + ১ মিলে হয় ৫০০।"
+                  },
+                  "latexPrompt": "499 + 1 = ?"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_c2_q2",
+                  "question": {
+                    "en": "What number comes just before 600?",
+                    "bn": "৬০০-এর ঠিক আগের সংখ্যা কোনটি?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "599",
+                        "bn": "৫৯৯"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "601",
+                        "bn": "৬০১"
+                      },
+                      "misconceptionTag": "counting_off_by_one"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "509",
+                        "bn": "৫০৯"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "590",
+                        "bn": "৫৯০"
+                      },
+                      "misconceptionTag": "counting_off_by_one"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "counting_off_by_one": {
+                      "title": {
+                        "en": "Go 1 step backward, not forward or by 10",
+                        "bn": "ঠিক ১ ধাপ পেছনে যাও"
+                      },
+                      "explanation": {
+                        "en": "601 comes after 600, and 590 is 10 steps before 600. One step before 600 is 599.",
+                        "bn": "৬০১ হলো ৬০০-এর পরের সংখ্যা, আর ৫৯০ হলো ১০ ঘর আগে। ৬০০ থেকে ঠিক ১ কমালে ৫৯৯ হয়।"
+                      },
+                      "visualCue": {
+                        "en": "599 ← 600",
+                        "bn": "৫৯৯ ← ৬০০"
+                      },
+                      "latexBreakdown": "600 - 1 = 599"
+                    },
+                    "zero_placeholder_omission": {
+                      "title": {
+                        "en": "Both Tens and Ones become 9",
+                        "bn": "দশক ও একক দুই ঘরেই ৯ বসবে"
+                      },
+                      "explanation": {
+                        "en": "When you step back 1 from 600, 1 hundred breaks into 9 tens and 9 ones plus 1 removed, giving 599—not 509.",
+                        "bn": "৬০০ থেকে ১ কমালে ১টি শতক ভেঙে ৯ দশক ও ৯ একক বাকি থাকে, তাই সংখ্যাটি ৫৯৯—৫০৯ নয়।"
+                      },
+                      "visualCue": {
+                        "en": "500 + 90 + 9 = 599",
+                        "bn": "৫০০ + ৯০ + ৯ = ৫৯৯"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Right! 600 − 1 = 599.",
+                    "bn": "একদম ঠিক! ৬০০ − ১ = ৫৯৯।"
+                  },
+                  "latexPrompt": "600 - 1 = ?"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_c2_q3",
+                  "question": {
+                    "en": "Mitu's notebook has 999 pages numbered so far. If she adds 1 more page, what will the last page number be?",
+                    "bn": "মিতুর খাতায় এখন পর্যন্ত ৯৯৯টি পাতা নম্বর দেওয়া আছে। আরও ১টি পাতা যোগ করলে শেষ পাতার নম্বর কত হবে?"
+                  },
+                  "expectedValue": 1000.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Add 1 to the ones digit: 9 + 1 = 10.",
+                      "bn": "ধাপ ১: এককের ঘরে ১ যোগ করো: ৯ + ১ = ১০।"
+                    },
+                    {
+                      "en": "Step 2: Carry through tens and hundreds: 999 + 1 = 1000.",
+                      "bn": "ধাপ ২: দশক ও শতকে হাতের ১ যোগ হলে ৯৯৯ + ১ = ১০০০।"
+                    }
+                  ],
+                  "latexPrompt": "999 + 1 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p1_c2_m1",
+                  "triggerMisconceptionTag": "zero_placeholder_omission",
+                  "question": {
+                    "en": "Mastery Check: Write 'eight hundred and four' in numerals.",
+                    "bn": "দক্ষতা যাচাই: 'আটশো চার' সংখ্যাটিকে অঙ্কে লেখো।"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "804",
+                        "bn": "৮০৪"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "84",
+                        "bn": "৮৪"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "408",
+                        "bn": "৪০৮"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "8 hundreds + 0 tens + 4 ones = 804. The zero keeps 8 in the hundreds place.",
+                    "bn": "৮ শতক + ০ দশক + ৪ একক = ৮০৪। মাঝের ০-টি ৮-কে শতকের ঘরে ধরে রাখে।"
+                  },
+                  "latexPrompt": "800 + 0 + 4 = 804"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p1_place_value",
+          "courseId": "course_primary_01_number_sense",
+          "title": {
+            "en": "Place Value & Expanded Form",
+            "bn": "স্থানীয় মান ও বিস্তারিত রূপ"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_p1_pv_1",
+              "moduleId": "mod_p1_place_value",
+              "title": {
+                "en": "Place Value vs. Face Value",
+                "bn": "স্থানীয় মান বনাম প্রকৃত মান"
+              },
+              "conceptSummary": {
+                "en": "Face value is the digit itself; place value is the digit multiplied by the value of its position (Ones × 1, Tens × 10, Hundreds × 100).",
+                "bn": "প্রকৃত মান হলো অঙ্কটি নিজেই; আর স্থানীয় মান হলো অঙ্কটির সাথে তার ঘরের মানের গুণফল (একক × ১, দশক × ১০, শতক × ১০০)।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_pv1_s1",
+                  "title": {
+                    "en": "Where a Digit Sits Changes Its Worth!",
+                    "bn": "অঙ্কটি কোথায় বসেছে তার ওপর তার মান নির্ভর করে!"
+                  },
+                  "text": {
+                    "en": "Look at the digit 6 in 642. Its face value is just 6, because it looks like 6. But because it sits in the Hundreds chair, its place value is 6 × 100 = 600 (like six ₹100 notes!).",
+                    "bn": "৬৪২ সংখ্যায় ৬-এর দিকে তাকাও। এর প্রকৃত মান শুধু ৬। কিন্তু যেহেতু এটি শতকের ঘরে বসেছে, তাই এর স্থানীয় মান ৬ × ১০০ = ৬০০ (যেন ৬টি ১০০ টাকার নোট!)।"
+                  },
+                  "latexFormula": "642: \\text{Face value of } 6 = 6, \\quad \\text{Place value of } 6 = 600"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_pv1_q1",
+                  "question": {
+                    "en": "In the number 583, what is the place value of the digit 8?",
+                    "bn": "৫৮৩ সংখ্যাটিতে ৮ অঙ্কটির স্থানীয় মান কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "80",
+                        "bn": "৮০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "8",
+                        "bn": "৮"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "800",
+                        "bn": "৮০০"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "83",
+                        "bn": "৮৩"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "place_value_face_value_confusion": {
+                      "title": {
+                        "en": "8 is the face value, not the place value",
+                        "bn": "৮ হলো প্রকৃত মান, স্থানীয় মান নয়"
+                      },
+                      "explanation": {
+                        "en": "In 583, 8 is in the Tens place. Multiply the digit by 10: 8 × 10 = 80. The digit 3 in the ones place is separate.",
+                        "bn": "৫৮৩-তে ৮ দশকের ঘরে আছে। তাই ৮-কে ১০ দিয়ে গুণ করতে হবে: ৮ × ১০ = ৮০। এককের ঘরের ৩ আলাদা থাকবে।"
+                      },
+                      "visualCue": {
+                        "en": "5 | 8 (Tens) | 3 → 80",
+                        "bn": "৫ | ৮ (দশক) | ৩ → ৮০"
+                      },
+                      "latexBreakdown": "8 \\times 10 = 80"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "Check which place 8 is in",
+                        "bn": "৮ কোন ঘরে আছে আবার দেখো"
+                      },
+                      "explanation": {
+                        "en": "5 is in the Hundreds place (500) and 8 is in the Tens place (80). So the place value of 8 is 80, not 800.",
+                        "bn": "শতকের ঘরে আছে ৫ (৫০০), আর ৮ আছে দশকের ঘরে (৮০)। তাই ৮-এর স্থানীয় মান ৮০, ৮০০ নয়।"
+                      },
+                      "visualCue": {
+                        "en": "H=5, T=8, O=3",
+                        "bn": "শতক=৫, দশক=৮, একক=৩"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 8 is in the tens place, so its place value is 80.",
+                    "bn": "খুব সুন্দর! ৮ দশকের ঘরে আছে, তাই এর স্থানীয় মান ৮০।"
+                  },
+                  "latexPrompt": "583 = 500 + 80 + 3"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_pv1_q2",
+                  "question": {
+                    "en": "What is the place value of 7 in 729?",
+                    "bn": "৭২৯ সংখ্যাটিতে ৭-এর স্থানীয় মান কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "700",
+                        "bn": "৭০০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "7",
+                        "bn": "৭"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "70",
+                        "bn": "৭০"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "place_value_face_value_confusion": {
+                      "title": {
+                        "en": "7 is the face value; check its place!",
+                        "bn": "৭ হলো প্রকৃত মান; ঘরটি খেয়াল করো!"
+                      },
+                      "explanation": {
+                        "en": "7 sits in the Hundreds place (third from the right). So its place value is 7 × 100 = 700.",
+                        "bn": "৭ ডান দিক থেকে তৃতীয় অর্থাৎ শতকের ঘরে বসেছে। তাই এর স্থানীয় মান ৭ × ১০০ = ৭০০।"
+                      },
+                      "visualCue": {
+                        "en": "7 hundreds = 700",
+                        "bn": "৭ শতক = ৭০০"
+                      },
+                      "latexBreakdown": "7 \\times 100 = 700"
+                    },
+                    "zero_placeholder_omission": {
+                      "title": {
+                        "en": "Hundreds have two zeros after the digit",
+                        "bn": "শতকের ঘরের মানের শেষে দুটি ০ থাকে"
+                      },
+                      "explanation": {
+                        "en": "70 would mean 7 is in the tens place. In 729, 7 is in the hundreds place, so it equals 700.",
+                        "bn": "৭০ হতো যদি ৭ দশকের ঘরে থাকত। ৭২৯-এ ৭ শতকের ঘরে আছে, তাই মান হবে ৭০০।"
+                      },
+                      "visualCue": {
+                        "en": "7 → 700 (two digits follow 7)",
+                        "bn": "৭ → ৭০০ (৭-এর পরে দুটি ঘর আছে)"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 7 in the hundreds place has a place value of 700.",
+                    "bn": "ঠিক বলেছ! শতকের ঘরে থাকায় ৭-এর স্থানীয় মান ৭০০।"
+                  },
+                  "latexPrompt": "729 = 700 + 20 + 9"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_pv1_q3",
+                  "question": {
+                    "en": "In 406, what is the place value of 0?",
+                    "bn": "৪০৬ সংখ্যাটিতে ০-এর স্থানীয় মান কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "0",
+                        "bn": "০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "10",
+                        "bn": "১০"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "40",
+                        "bn": "৪০"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "place_value_face_value_confusion": {
+                      "title": {
+                        "en": "Zero always has a place value of 0",
+                        "bn": "শূন্যের স্থানীয় মান সবসময় ০ হয়"
+                      },
+                      "explanation": {
+                        "en": "Even though 0 sits in the tens place, 0 tens means 0 × 10 = 0. Zero's place value is always 0 anywhere in a number!",
+                        "bn": "০ দশকের ঘরে বসলেও ০টি দশক মানে ০ × ১০ = ০। সংখ্যার যেকোনো ঘরেই শূন্যের স্থানীয় মান সবসময় ০ হয়!"
+                      },
+                      "visualCue": {
+                        "en": "0 × 10 = 0",
+                        "bn": "০ × ১০ = ০"
+                      },
+                      "latexBreakdown": "0 \\times 10 = 0"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Yes! 0 × 10 = 0. Zero always has a place value of 0.",
+                    "bn": "একদম ঠিক! ০ × ১০ = ০। শূন্যের স্থানীয় মান সবসময় ০।"
+                  },
+                  "latexPrompt": "0 \\times 10 = 0"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_pv1_q4",
+                  "question": {
+                    "en": "Find the difference between the place value and the face value of 5 in 541.",
+                    "bn": "৫৪১ সংখ্যাটিতে ৫-এর স্থানীয় মান ও প্রকৃত মানের পার্থক্য (বিয়োগফল) কত?"
+                  },
+                  "expectedValue": 495.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Place value of 5 in 541 is 500.",
+                      "bn": "ধাপ ১: ৫৪১-এ ৫-এর স্থানীয় মান হলো ৫০০।"
+                    },
+                    {
+                      "en": "Step 2: Face value of 5 is 5. Subtract: 500 − 5 = 495.",
+                      "bn": "ধাপ ২: ৫-এর প্রকৃত মান ৫। বিয়োগ করো: ৫০০ − ৫ = ৪৯৫।"
+                    }
+                  ],
+                  "latexPrompt": "500 - 5 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p1_pv_2",
+              "moduleId": "mod_p1_place_value",
+              "title": {
+                "en": "Expanded Form & Standard Form",
+                "bn": "বিস্তারিত রূপ ও সংক্ষিপ্ত রূপ"
+              },
+              "conceptSummary": {
+                "en": "Expanded form writes a number as the sum of the place values of all its digits, like 348 = 300 + 40 + 8.",
+                "bn": "কোনো সংখ্যার প্রতিটি অঙ্কের স্থানীয় মানের যোগফল হিসেবে লেখাকে বিস্তারিত রূপ বলে, যেমন ৩৪৮ = ৩০০ + ৪০ + ৮।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_pv2_s1",
+                  "title": {
+                    "en": "Stretching and Folding Numbers",
+                    "bn": "সংখ্যা ভেঙে লেখা ও জোড়া দেওয়া"
+                  },
+                  "text": {
+                    "en": "Think of ₹256 paid with ₹100 notes, ₹10 notes, and ₹1 coins: 256 = 200 + 50 + 6. Folding 600 + 9 back together needs a 0 for the missing tens: 609!",
+                    "bn": "২৫৬ টাকাকে ১০০ টাকার নোট, ১০ টাকার নোট আর ১ টাকার কয়েনে ভাবো: ২৫৬ = ২০০ + ৫০ + ৬। আবার ৬০০ + ৯ জোড়া দিলে দশকের ঘর খালি বলে ০ বসে হবে ৬০৯!"
+                  },
+                  "latexFormula": "256 = 200 + 50 + 6, \\quad 600 + 9 = 609"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_pv2_q1",
+                  "question": {
+                    "en": "What is the expanded form of 834?",
+                    "bn": "৮৩৪-এর বিস্তারিত রূপ কোনটি?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "800 + 30 + 4",
+                        "bn": "৮০০ + ৩০ + ৪"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "8 + 3 + 4",
+                        "bn": "৮ + ৩ + ৪"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "80 + 300 + 4",
+                        "bn": "৮০ + ৩০০ + ৪"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "place_value_face_value_confusion": {
+                      "title": {
+                        "en": "Use place values, not face values",
+                        "bn": "প্রকৃত মান নয়, স্থানীয় মান যোগ করতে হবে"
+                      },
+                      "explanation": {
+                        "en": "8 + 3 + 4 only adds up to 15! Use each digit's place value: 8 hundreds (800) + 3 tens (30) + 4 ones (4).",
+                        "bn": "৮ + ৩ + ৪ যোগ করলে মাত্র ১৫ হয়! প্রতিটি অঙ্কের স্থানীয় মান নাও: ৮ শতক (৮০০) + ৩ দশক (৩০) + ৪ একক (৪)।"
+                      },
+                      "visualCue": {
+                        "en": "800 + 30 + 4 = 834",
+                        "bn": "৮০০ + ৩০ + ৪ = ৮৩৪"
+                      },
+                      "latexBreakdown": "834 = 800 + 30 + 4"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "8 is Hundreds and 3 is Tens",
+                        "bn": "৮ শতকের ঘরে আর ৩ দশকের ঘরে আছে"
+                      },
+                      "explanation": {
+                        "en": "80 + 300 + 4 equals 384, not 834. In 834, 8 is 800 and 3 is 30.",
+                        "bn": "৮০ + ৩০০ + ৪ মানে ৩৮৪, ৮৩৪ নয়। ৮৩৪-এ ৮ হলো ৮০০ আর ৩ হলো ৩০।"
+                      },
+                      "visualCue": {
+                        "en": "H=800, T=30, O=4",
+                        "bn": "শতক=৮০০, দশক=৩০, একক=৪"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great job! 834 expands to 800 + 30 + 4.",
+                    "bn": "দারুণ করেছ! ৮৩৪-এর বিস্তারিত রূপ হলো ৮০০ + ৩০ + ৪।"
+                  },
+                  "latexPrompt": "834 = 800 + 30 + 4"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_pv2_q2",
+                  "question": {
+                    "en": "Write the standard number for: 900 + 7.",
+                    "bn": "৯০০ + ৭ এর সংক্ষিপ্ত (সাধারণ) রূপ কোনটি?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "907",
+                        "bn": "৯০৭"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "97",
+                        "bn": "৯৭"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "970",
+                        "bn": "৯৭০"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_placeholder_omission": {
+                      "title": {
+                        "en": "Don't skip the empty Tens place",
+                        "bn": "খালি দশকের ঘরের ০ বাদ দিও না"
+                      },
+                      "explanation": {
+                        "en": "900 has 9 hundreds and 7 has 7 ones, with 0 tens in between. Putting 0 in the tens place gives 907, not 97.",
+                        "bn": "৯০০-এ আছে ৯ শতক, ৭-এ আছে ৭ একক, আর মাঝে ০টি দশক। দশকের ঘরে ০ বসালে ৯০৭ হয়, ৯৭ নয়।"
+                      },
+                      "visualCue": {
+                        "en": "H=9, T=0, O=7 → 907",
+                        "bn": "শতক=৯, দশক=০, একক=৭ → ৯০৭"
+                      },
+                      "latexBreakdown": "900 + 0 + 7 = 907"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "7 is Ones, not Tens",
+                        "bn": "৭ এককের ঘরে বসবে, দশকের ঘরে নয়"
+                      },
+                      "explanation": {
+                        "en": "970 means 900 + 70. Here we have 900 + 7, so 7 goes in the ones place: 907.",
+                        "bn": "৯৭০ মানে ৯০০ + ৭০। এখানে আছে ৯০০ + ৭, তাই ৭ বসবে এককের ঘরে: ৯০৭।"
+                      },
+                      "visualCue": {
+                        "en": "900 + 7 = 907",
+                        "bn": "৯০০ + ৭ = ৯০৭"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 900 + 0 + 7 = 907.",
+                    "bn": "একদম ঠিক! ৯০০ + ০ + ৭ = ৯০৭।"
+                  },
+                  "latexPrompt": "900 + 7 = 907"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_pv2_q3",
+                  "question": {
+                    "en": "Rohan paid a shopkeeper 4 notes of ₹100, 6 notes of ₹10, and 3 coins of ₹1. How many rupees did he pay in total?",
+                    "bn": "রোহান দোকানদারকে ৪টি ১০০ টাকার নোট, ৬টি ১০ টাকার নোট ও ৩টি ১ টাকার কয়েন দিল। সে মোট কত টাকা দিল?"
+                  },
+                  "expectedValue": 463.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "₹",
+                    "bn": "টাকা"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 4 × 100 = 400 and 6 × 10 = 60.",
+                      "bn": "ধাপ ১: ৪ × ১০০ = ৪০০ এবং ৬ × ১০ = ৬০।"
+                    },
+                    {
+                      "en": "Step 2: Add all together: 400 + 60 + 3 = 463.",
+                      "bn": "ধাপ ২: সব যোগ করো: ৪০০ + ৬০ + ৩ = ৪৬৩।"
+                    }
+                  ],
+                  "latexPrompt": "400 + 60 + 3 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p1_pv2_m1",
+                  "triggerMisconceptionTag": "place_value_face_value_confusion",
+                  "question": {
+                    "en": "Mastery Check: What is the place value of 3 in 392?",
+                    "bn": "দক্ষতা যাচাই: ৩৯২ সংখ্যাটিতে ৩-এর স্থানীয় মান কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "300",
+                        "bn": "৩০০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "3",
+                        "bn": "৩"
+                      },
+                      "misconceptionTag": "place_value_face_value_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "30",
+                        "bn": "৩০"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "3 is in the hundreds place, so its place value is 3 × 100 = 300.",
+                    "bn": "৩ শতকের ঘরে আছে, তাই এর স্থানীয় মান ৩ × ১০০ = ৩০০।"
+                  },
+                  "latexPrompt": "392 = 300 + 90 + 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p1_comparing",
+          "courseId": "course_primary_01_number_sense",
+          "title": {
+            "en": "Comparing & Ordering Numbers",
+            "bn": "সংখ্যার তুলনা ও ক্রমানুসারে সাজানো"
+          },
+          "orderIndex": 2,
+          "lessons": [
+            {
+              "id": "lesson_p1_cmp_1",
+              "moduleId": "mod_p1_comparing",
+              "title": {
+                "en": "Greater Than (>), Less Than (<), and Equal (=)",
+                "bn": "বড় (>), ছোট (<) ও সমান (=)"
+              },
+              "conceptSummary": {
+                "en": "To compare numbers, first count the digits (more digits = bigger). If digits are equal, compare from the leftmost place (Hundreds → Tens → Ones).",
+                "bn": "দুটি সংখ্যার তুলনা করতে প্রথমে অঙ্ক সংখ্যা গোনো (বেশি অঙ্ক মানে বড় সংখ্যা)। অঙ্ক সমান হলে বাম দিক থেকে (শতক → দশক → একক) তুলনা করো।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_cmp1_s1",
+                  "title": {
+                    "en": "Always Compare from the Left!",
+                    "bn": "সবসময় বাম দিক থেকে তুলনা করো!"
+                  },
+                  "text": {
+                    "en": "Compare 412 and 399. Even though 99 looks bigger than 12, 412 has 4 hundreds while 399 has only 3 hundreds! So 412 > 399. Remember: the open mouth of > or < always faces the bigger number.",
+                    "bn": "৪১২ আর ৩৯৯ তুলনা করো। ৯৯ দেখতে ১২-এর চেয়ে বড় হলেও ৪১২-তে আছে ৪টি শতক, আর ৩৯৯-এ মাত্র ৩টি শতক! তাই ৪১২ > ৩৯৯। মনে রেখো, > বা < চিহ্নের খোলা মুখ সবসময় বড় সংখ্যার দিকে থাকে।"
+                  },
+                  "latexFormula": "412 > 399 \\quad (4\\text{ hundreds} > 3\\text{ hundreds})"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_cmp1_q1",
+                  "question": {
+                    "en": "Which symbol correctly compares 389 and 412?",
+                    "bn": "৩৮৯ এবং ৪১২-এর মাঝে কোন চিহ্নটি ঠিক বসবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "389 < 412",
+                        "bn": "৩৮৯ < ৪১২"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "389 > 412",
+                        "bn": "৩৮৯ > ৪১২"
+                      },
+                      "misconceptionTag": "compare_last_digit_only"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "389 = 412",
+                        "bn": "৩৮৯ = ৪১২"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "compare_last_digit_only": {
+                      "title": {
+                        "en": "Compare the Hundreds place first, not Ones",
+                        "bn": "এককের ঘর নয়, আগে শতকের ঘর দেখো"
+                      },
+                      "explanation": {
+                        "en": "Even though 9 > 2 in the ones place, 3 hundreds is less than 4 hundreds. So 389 is smaller than 412 (389 < 412).",
+                        "bn": "এককের ঘরে ৯ > ২ হলেও শতকের ঘরে ৩ শতক < ৪ শতক। তাই ৩৮৯ সংখ্যাটি ৪১২-এর চেয়ে ছোট (৩৮৯ < ৪১২)।"
+                      },
+                      "visualCue": {
+                        "en": "3 hundreds < 4 hundreds",
+                        "bn": "৩ শতক < ৪ শতক"
+                      },
+                      "latexBreakdown": "389 < 412"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "The two numbers are not equal",
+                        "bn": "সংখ্যা দুটি সমান নয়"
+                      },
+                      "explanation": {
+                        "en": "389 has 3 hundreds while 412 has 4 hundreds, so 412 is larger: 389 < 412.",
+                        "bn": "৩৮৯-এ ৩ শতক আর ৪১২-এ ৪ শতক আছে, তাই ৪১২ বড়: ৩৮৯ < ৪১২।"
+                      },
+                      "visualCue": {
+                        "en": "389 < 412",
+                        "bn": "৩৮৯ < ৪১২"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 3 hundreds is less than 4 hundreds, so 389 < 412.",
+                    "bn": "একদম ঠিক! ৩ শতক ৪ শতকের চেয়ে ছোট, তাই ৩৮৯ < ৪১২।"
+                  },
+                  "latexPrompt": "389 \\; ? \\; 412"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_cmp1_q2",
+                  "question": {
+                    "en": "A toy car costs ₹245 and a board game costs ₹254. Which one is more expensive?",
+                    "bn": "একটি খেলনা গাড়ির দাম ২৪৫ টাকা আর একটি বোর্ড গেমের দাম ২৫৪ টাকা। কোনটির দাম বেশি?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Board game (₹254)",
+                        "bn": "বোর্ড গেম (২৫৪ টাকা)"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Toy car (₹245)",
+                        "bn": "খেলনা গাড়ি (২৪৫ টাকা)"
+                      },
+                      "misconceptionTag": "compare_last_digit_only"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "Both cost the same",
+                        "bn": "দুটোর দামই সমান"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "compare_last_digit_only": {
+                      "title": {
+                        "en": "Hundreds match, so check Tens next!",
+                        "bn": "শতক সমান হলে এরপর দশকের ঘর দেখো!"
+                      },
+                      "explanation": {
+                        "en": "Both have 2 hundreds. In the tens place, 5 tens (50) > 4 tens (40). So ₹254 > ₹245.",
+                        "bn": "দুটোতেই ২ শতক আছে। এরপর দশকের ঘরে দেখো: ৫ দশক (৫০) > ৪ দশক (৪০)। তাই ২৫৪ টাকা > ২৪৫ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "245 vs 254 → 40 < 50",
+                        "bn": "২৪৫ বনাম ২৫৪ → ৪০ < ৫০"
+                      },
+                      "latexBreakdown": "254 > 245"
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "Same digits in different order have different values",
+                        "bn": "একই অঙ্ক আলাদা ঘরে বসলে মান বদলে যায়"
+                      },
+                      "explanation": {
+                        "en": "245 and 254 use the same digits 2, 4, 5, but swapping 4 and 5 changes 40 to 50, making 254 larger!",
+                        "bn": "২৪৫ আর ২৫৪-এ একই অঙ্ক (২, ৪, ৫) থাকলেও ৪ আর ৫-এর জায়গা বদলালে ৪০ বদলে ৫০ হয়, তাই ২৫৪ বড়!"
+                      },
+                      "visualCue": {
+                        "en": "254 − 245 = 9",
+                        "bn": "২৫৪ − ২৪৫ = ৯"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Right! Both have 2 hundreds, and 5 tens > 4 tens, so ₹254 is more expensive.",
+                    "bn": "ঠিক! দুটোতেই ২ শতক আছে, আর ৫ দশক > ৪ দশক, তাই ২৫৪ টাকার বোর্ড গেমটির দাম বেশি।"
+                  },
+                  "latexPrompt": "254 > 245"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_cmp1_q3",
+                  "question": {
+                    "en": "Using the digits 3, 8, and 1 once each, what is the GREATEST 3-digit number you can form?",
+                    "bn": "৩, ৮ এবং ১ অঙ্কগুলো একবার করে ব্যবহার করে সবচেয়ে বড় তিন অঙ্কের সংখ্যা কত তৈরি করা যাবে?"
+                  },
+                  "expectedValue": 831.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Put the largest digit (8) in the Hundreds place.",
+                      "bn": "ধাপ ১: সবচেয়ে বড় অঙ্ক (৮) শতকের ঘরে বসাও।"
+                    },
+                    {
+                      "en": "Step 2: Put the next largest (3) in Tens and smallest (1) in Ones → 831.",
+                      "bn": "ধাপ ২: এরপর বড় অঙ্ক (৩) দশকে এবং সবচেয়ে ছোট (১) এককে বসাও → ৮৩১।"
+                    }
+                  ],
+                  "latexPrompt": "\\max(3, 8, 1) \\rightarrow 831"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p1_cmp_2",
+              "moduleId": "mod_p1_comparing",
+              "title": {
+                "en": "Ascending & Descending Order",
+                "bn": "ছোট থেকে বড় ও বড় থেকে ছোট ক্রম"
+              },
+              "conceptSummary": {
+                "en": "Ascending order climbs up from smallest to largest. Descending order walks down from largest to smallest.",
+                "bn": "ছোট থেকে বড় (ঊর্ধ্বক্রম) মানে সিঁড়ি বেয়ে ওপরে ওঠা, আর বড় থেকে ছোট (অধঃক্রম) মানে ওপর থেকে নিচে নামা।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_cmp2_s1",
+                  "title": {
+                    "en": "Climbing Up vs. Walking Down Stairs",
+                    "bn": "সিঁড়ি দিয়ে ওঠা বনাম নামা"
+                  },
+                  "text": {
+                    "en": "Ascending (A for 'Ascend/Up') goes from smallest to biggest: 95, 140, 205. Descending (D for 'Down') goes from biggest to smallest: 205, 140, 95.",
+                    "bn": "ছোট থেকে বড় ক্রমে (Ascending) সংখ্যা ছোট থেকে বড়র দিকে বাড়ে: ৯৫, ১৪০, ২০৫। বড় থেকে ছোট ক্রমে (Descending) বড় থেকে ছোটর দিকে কমে: ২০৫, ১৪০, ৯৫।"
+                  },
+                  "latexFormula": "95 < 140 < 205 \\quad (\\text{Ascending})"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_cmp2_q1",
+                  "question": {
+                    "en": "Arrange these notebook counts in ASCENDING (smallest to largest) order: 310, 98, 285.",
+                    "bn": "৩১০, ৯৮, ২৮৫ — খাতার এই সংখ্যাগুলোকে ছোট থেকে বড় ক্রমে সাজাও।"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "98, 285, 310",
+                        "bn": "৯৮, ২৮৫, ৩১০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "310, 285, 98",
+                        "bn": "৩১০, ২৮৫, ৯৮"
+                      },
+                      "misconceptionTag": "ascending_descending_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "285, 310, 98",
+                        "bn": "২৮৫, ৩১০, ৯৮"
+                      },
+                      "misconceptionTag": "compare_last_digit_only"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "ascending_descending_swap": {
+                      "title": {
+                        "en": "That is largest to smallest (descending)",
+                        "bn": "এটি বড় থেকে ছোট (অধঃক্রম) হয়ে গেছে"
+                      },
+                      "explanation": {
+                        "en": "Ascending order starts with the smallest number first. 98 has only 2 digits, so 98 comes first, then 285, then 310.",
+                        "bn": "ছোট থেকে বড় ক্রমে সবচেয়ে ছোট সংখ্যা আগে বসে। ৯৮ মাত্র ২ অঙ্কের সংখ্যা, তাই ৯৮ সবার আগে বসবে, তারপর ২৮৫, তারপর ৩১০।"
+                      },
+                      "visualCue": {
+                        "en": "Smallest → Largest: 98, 285, 310",
+                        "bn": "ছোট → বড়: ৯৮, ২৮৫, ৩১০"
+                      }
+                    },
+                    "compare_last_digit_only": {
+                      "title": {
+                        "en": "A 2-digit number is always smaller than a 3-digit number",
+                        "bn": "দুই অঙ্কের সংখ্যা সবসময় তিন অঙ্কের সংখ্যার চেয়ে ছোট"
+                      },
+                      "explanation": {
+                        "en": "98 starts with 9, which can trick your eye! But 98 has only 2 digits (0 hundreds), so 98 < 285 < 310.",
+                        "bn": "৯৮ সংখ্যাটি ৯ দিয়ে শুরু হলেও এটি মাত্র ২ অঙ্কের সংখ্যা (০ শতক)। তাই ৯৮ < ২৮৫ < ৩১০।"
+                      },
+                      "visualCue": {
+                        "en": "2-digit (98) < 3-digit (285, 310)",
+                        "bn": "২ অঙ্ক (৯৮) < ৩ অঙ্ক (২৮৫, ৩১০)"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 98 < 285 < 310 is in ascending order.",
+                    "bn": "খুব ভালো! ৯৮ < ২৮৫ < ৩১০ হলো সঠিক ছোট থেকে বড় ক্রম।"
+                  },
+                  "latexPrompt": "98 < 285 < 310"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_cmp2_q2",
+                  "question": {
+                    "en": "Which list is in DESCENDING (largest to smallest) order?",
+                    "bn": "নিচের কোন তালিকাটি বড় থেকে ছোট ক্রমে সাজানো আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "705, 690, 507",
+                        "bn": "৭০৫, ৬৯০, ৫০৭"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "507, 690, 705",
+                        "bn": "৫০৭, ৬৯০, ৭০৫"
+                      },
+                      "misconceptionTag": "ascending_descending_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "705, 507, 690",
+                        "bn": "৭০৫, ৫০৭, ৬৯০"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "ascending_descending_swap": {
+                      "title": {
+                        "en": "Descending starts with the biggest number",
+                        "bn": "বড় থেকে ছোট ক্রমে সবচেয়ে বড় সংখ্যা আগে বসে"
+                      },
+                      "explanation": {
+                        "en": "507, 690, 705 goes from smallest to largest. For descending order, start at 705 and step down: 705, 690, 507.",
+                        "bn": "৫০৭, ৬৯০, ৭০৫ হলো ছোট থেকে বড়। বড় থেকে ছোট সাজাতে ৭০৫ দিয়ে শুরু করো: ৭০৫, ৬৯০, ৫০৭।"
+                      },
+                      "visualCue": {
+                        "en": "705 > 690 > 507",
+                        "bn": "৭০৫ > ৬৯০ > ৫০৭"
+                      }
+                    },
+                    "digit_reversal": {
+                      "title": {
+                        "en": "Compare 507 and 690 carefully",
+                        "bn": "৫০৭ আর ৬৯০ ভালো করে তুলনা করো"
+                      },
+                      "explanation": {
+                        "en": "690 has 6 hundreds while 507 has 5 hundreds, so 690 must come before 507 in descending order.",
+                        "bn": "৬৯০-এ ৬ শতক আর ৫০৭-এ ৫ শতক আছে, তাই বড় থেকে ছোট ক্রমে ৬৯০ আগে ও ৫০৭ পরে বসবে।"
+                      },
+                      "visualCue": {
+                        "en": "7 hundreds > 6 hundreds > 5 hundreds",
+                        "bn": "৭ শতক > ৬ শতক > ৫ শতক"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 705 > 690 > 507 goes smoothly from largest to smallest.",
+                    "bn": "একদম ঠিক! ৭০৫ > ৬৯০ > ৫০৭ বড় থেকে ছোট ক্রমে ঠিকঠাক সাজানো আছে।"
+                  },
+                  "latexPrompt": "705 > 690 > 507"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_cmp2_q3",
+                  "question": {
+                    "en": "Using the digits 5, 0, and 2 once each, what is the SMALLEST 3-digit number you can form? (Remember: a 3-digit number cannot start with 0!)",
+                    "bn": "৫, ০ এবং ২ অঙ্কগুলো একবার করে ব্যবহার করে সবচেয়ে ছোট তিন অঙ্কের সংখ্যা কত হবে? (মনে রেখো: তিন অঙ্কের সংখ্যা ০ দিয়ে শুরু হতে পারে না!)"
+                  },
+                  "expectedValue": 205.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Since 0 cannot go first, put the smallest non-zero digit (2) in the Hundreds place.",
+                      "bn": "ধাপ ১: ০ প্রথমে বসতে পারে না, তাই ২-কে শতকের ঘরে বসাও।"
+                    },
+                    {
+                      "en": "Step 2: Put 0 in the Tens place and 5 in the Ones place → 205.",
+                      "bn": "ধাপ ২: এবার দশকের ঘরে ০ আর এককের ঘরে ৫ বসাও → ২০৫।"
+                    }
+                  ],
+                  "latexPrompt": "\\text{Smallest 3-digit from } \\{5, 0, 2\\} = 205"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p1_cmp2_m1",
+                  "triggerMisconceptionTag": "digit_reversal",
+                  "question": {
+                    "en": "Mastery Check: Which is larger—509 or 590?",
+                    "bn": "দক্ষতা যাচাই: ৫০৯ আর ৫৯০-এর মধ্যে কোন সংখ্যাটি বড়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "590",
+                        "bn": "৫৯০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "509",
+                        "bn": "৫০৯"
+                      },
+                      "misconceptionTag": "digit_reversal"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "Both are equal",
+                        "bn": "দুটোই সমান"
+                      },
+                      "misconceptionTag": "zero_placeholder_omission"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Both have 5 hundreds, but 590 has 9 tens (90) while 509 has 0 tens. So 590 > 509.",
+                    "bn": "দুটোতেই ৫ শতক আছে, কিন্তু ৫৯০-এ ৯ দশক (৯০) আর ৫০৯-এ ০ দশক। তাই ৫৯০ > ৫০৯।"
+                  },
+                  "latexPrompt": "590 > 509"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p1_even_odd_skip",
+          "courseId": "course_primary_01_number_sense",
+          "title": {
+            "en": "Even/Odd & Skip Counting",
+            "bn": "জোড়-বিজোড় সংখ্যা ও লাফিয়ে গণনা"
+          },
+          "orderIndex": 3,
+          "lessons": [
+            {
+              "id": "lesson_p1_eo_1",
+              "moduleId": "mod_p1_even_odd_skip",
+              "title": {
+                "en": "Spotting Even & Odd Numbers Instantly",
+                "bn": "চটজলদি জোড় ও বিজোড় সংখ্যা চেনা"
+              },
+              "conceptSummary": {
+                "en": "An even number can be paired up with none left over—its ones digit is 0, 2, 4, 6, or 8. Odd numbers end in 1, 3, 5, 7, or 9.",
+                "bn": "জোড় সংখ্যাকে সমান জোড়ায় সাজালে কোনোটি বাকি থাকে না—এর এককের অঙ্ক ০, ২, ৪, ৬ বা ৮ হয়। বিজোড় সংখ্যার এককের অঙ্ক ১, ৩, ৫, ৭ বা ৯ হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_eo1_s1",
+                  "title": {
+                    "en": "Only the Ones Digit Decides Even or Odd!",
+                    "bn": "শুধু এককের অঙ্ক দেখেই জোড়-বিজোড় চেনা যায়!"
+                  },
+                  "text": {
+                    "en": "Look at 374. Even though 3 and 7 are odd, look at the last (ones) digit: 4! Since 4 can be paired (2 + 2), 374 is EVEN. Always check ONLY the ones digit!",
+                    "bn": "৩৭৪ সংখ্যাটি দেখো। ৩ আর ৭ বিজোড় হলেও শেষের (এককের) অঙ্কটি ৪! ৪-কে জোড়ায় সাজানো যায় বলে ৩৭৪ একটি জোড় সংখ্যা। সবসময় শুধু এককের অঙ্কটি দেখবে!"
+                  },
+                  "latexFormula": "\\text{Even ends in } 0, 2, 4, 6, 8 \\quad | \\quad \\text{Odd ends in } 1, 3, 5, 7, 9"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_eo1_q1",
+                  "question": {
+                    "en": "Diya has 247 marbles. Is 247 an even number or an odd number?",
+                    "bn": "দিয়ার কাছে ২৪৭টি মার্বেল আছে। ২৪৭ সংখ্যাটি জোড় না বিজোড়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Odd (ends in 7)",
+                        "bn": "বিজোড় (শেষে ৭ আছে)"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Even (starts with 2 and 4)",
+                        "bn": "জোড় (শুরুতে ২ ও ৪ আছে)"
+                      },
+                      "misconceptionTag": "even_odd_first_digit_check"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "even_odd_first_digit_check": {
+                      "title": {
+                        "en": "Always check the last (Ones) digit, not the first",
+                        "bn": "প্রথম অঙ্ক নয়, সবসময় শেষের (এককের) অঙ্ক দেখো"
+                      },
+                      "explanation": {
+                        "en": "200 and 40 are already even, so only the ones digit (7) decides if a marble is left without a pair. Since 7 is odd, 247 is ODD.",
+                        "bn": "২০০ আর ৪০ এমনিতেই জোড়, তাই শেষের এককের অঙ্ক (৭) বলে দেবে কোনো মার্বেল জোড়াবিহীন থাকবে কিনা। ৭ বিজোড় বলে ২৪৭ বিজোড় সংখ্যা।"
+                      },
+                      "visualCue": {
+                        "en": "247 → look at 7 → Odd",
+                        "bn": "২৪৭ → শেষ অঙ্ক ৭ → বিজোড়"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! The ones digit is 7, so 247 is an odd number.",
+                    "bn": "একদম ঠিক! এককের অঙ্ক ৭ হওয়ায় ২৪৭ একটি বিজোড় সংখ্যা।"
+                  },
+                  "latexPrompt": "247 \\rightarrow \\text{Ones digit } 7 \\; (\\text{Odd})"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_eo1_q2",
+                  "question": {
+                    "en": "Which of these numbers is EVEN?",
+                    "bn": "নিচের কোন সংখ্যাটি জোড়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "530",
+                        "bn": "৫৩০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "421",
+                        "bn": "৪২১"
+                      },
+                      "misconceptionTag": "even_odd_first_digit_check"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "865",
+                        "bn": "৮৬৫"
+                      },
+                      "misconceptionTag": "even_odd_first_digit_check"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "209",
+                        "bn": "২০৯"
+                      },
+                      "misconceptionTag": "even_odd_first_digit_check"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "even_odd_first_digit_check": {
+                      "title": {
+                        "en": "Check the Ones digit: 0, 2, 4, 6, or 8",
+                        "bn": "এককের অঙ্ক দেখো: ০, ২, ৪, ৬ বা ৮ হতে হবে"
+                      },
+                      "explanation": {
+                        "en": "421 ends in 1, 865 ends in 5, and 209 ends in 9—all are odd! 530 ends in 0, so it is EVEN.",
+                        "bn": "৪২১-এর শেষে ১, ৮৬৫-এর শেষে ৫ আর ২০৯-এর শেষে ৯—এগুলো সব বিজোড়! ৫৩০-এর শেষে ০ আছে, তাই এটিই জোড় সংখ্যা।"
+                      },
+                      "visualCue": {
+                        "en": "530 ends in 0 → Even",
+                        "bn": "৫৩০-এর শেষে ০ → জোড়"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! Numbers ending in 0 (like 530) are always even.",
+                    "bn": "দারুণ! যে সংখ্যার শেষে ০ থাকে (যেমন ৫৩০), তা সবসময় জোড় হয়।"
+                  },
+                  "latexPrompt": "530 \\rightarrow \\text{Ones digit } 0 \\; (\\text{Even})"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_eo1_q3",
+                  "question": {
+                    "en": "What is the next EVEN number right after 148?",
+                    "bn": "১৪৮-এর ঠিক পরের জোড় সংখ্যাটি কত?"
+                  },
+                  "expectedValue": 150.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Even numbers jump by 2 each time.",
+                      "bn": "ধাপ ১: জোড় সংখ্যাগুলো প্রতিবার ২ করে বাড়ে।"
+                    },
+                    {
+                      "en": "Step 2: Add 2 to 148: 148 + 2 = 150.",
+                      "bn": "ধাপ ২: ১৪৮-এর সাথে ২ যোগ করো: ১৪৮ + ২ = ১৫০।"
+                    }
+                  ],
+                  "latexPrompt": "148 + 2 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p1_eo_2",
+              "moduleId": "mod_p1_even_odd_skip",
+              "title": {
+                "en": "Skip Counting by 2s, 5s, 10s, and 100s",
+                "bn": "২, ৫, ১০ ও ১০০ করে লাফিয়ে গণনা"
+              },
+              "conceptSummary": {
+                "en": "Skip counting adds the same jump every step, building speed for money counting and multiplication tables.",
+                "bn": "লাফিয়ে গণনায় প্রতি ধাপে একই সংখ্যা যোগ হয়—এতে টাকা গোনা ও নামতা শেখা খুব সহজ হয়ে যায়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p1_eo2_s1",
+                  "title": {
+                    "en": "Counting ₹5 Coins and ₹10 Notes Fast",
+                    "bn": "৫ টাকার কয়েন ও ১০ টাকার নোট ঝটপট গোনা"
+                  },
+                  "text": {
+                    "en": "Counting ₹5 coins uses skip counting by 5s: 5, 10, 15, 20, 25! Counting ₹10 notes uses skip counting by 10s: 10, 20, 30, 40—only the tens digit increases by 1!",
+                    "bn": "৫ টাকার কয়েন গুনতে আমরা ৫ করে লাফাই: ৫, ১০, ১৫, ২০, ২৫! আর ১০ টাকার নোট গুনতে ১০ করে লাফাই: ১০, ২০, ৩০, ৪০—এখানে শুধু দশকের অঙ্ক ১ করে বাড়ে!"
+                  },
+                  "latexFormula": "15 \\xrightarrow{+5} 20 \\xrightarrow{+5} 25 \\xrightarrow{+5} 30"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p1_eo2_q1",
+                  "question": {
+                    "en": "Fill in the missing number while skip counting by 5s: 35, 40, 45, ___, 55.",
+                    "bn": "৫ করে লাফিয়ে গণনা করে শূন্যস্থান পূরণ করো: ৩৫, ৪০, ৪৫, ___, ৫৫।"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "50",
+                        "bn": "৫০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "46",
+                        "bn": "৪৬"
+                      },
+                      "misconceptionTag": "skip_count_step_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "55",
+                        "bn": "৫৫"
+                      },
+                      "misconceptionTag": "skip_count_step_error"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "49",
+                        "bn": "৪৯"
+                      },
+                      "misconceptionTag": "skip_count_step_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "skip_count_step_error": {
+                      "title": {
+                        "en": "Add 5 to the previous number",
+                        "bn": "আগের সংখ্যার সাথে ৫ যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "Each jump adds 5: 35 + 5 = 40, 40 + 5 = 45, so next is 45 + 5 = 50 (and 50 + 5 = 55).",
+                        "bn": "প্রতি লাফে ৫ যোগ হচ্ছে: ৩৫ + ৫ = ৪০, ৪০ + ৫ = ৪৫, তাই এরপর ৪৫ + ৫ = ৫০ (আর ৫০ + ৫ = ৫৫)।"
+                      },
+                      "visualCue": {
+                        "en": "45 + 5 = 50",
+                        "bn": "৪৫ + ৫ = ৫০"
+                      },
+                      "latexBreakdown": "45 + 5 = 50"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 45 + 5 = 50.",
+                    "bn": "দারুণ! ৪৫ + ৫ = ৫০।"
+                  },
+                  "latexPrompt": "35, 40, 45, \\; ?, \\; 55"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p1_eo2_q2",
+                  "question": {
+                    "en": "Skip count by 100s starting from 235: 235, 335, 435, ___. What comes next?",
+                    "bn": "২৩৫ থেকে ১০০ করে লাফিয়ে গোনো: ২৩৫, ৩৩৫, ৪৩৫, ___। পরের সংখ্যাটি কত?"
+                  },
+                  "expectedValue": 535.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Skip counting by 100 increases ONLY the Hundreds digit by 1.",
+                      "bn": "ধাপ ১: ১০০ করে বাড়ালে শুধু শতকের ঘরের অঙ্ক ১ করে বাড়ে।"
+                    },
+                    {
+                      "en": "Step 2: 435 + 100 = 535.",
+                      "bn": "ধাপ ২: ৪৩৫ + ১০০ = ৫৩৫।"
+                    }
+                  ],
+                  "latexPrompt": "435 + 100 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p1_eo2_m1",
+                  "triggerMisconceptionTag": "even_odd_first_digit_check",
+                  "question": {
+                    "en": "Mastery Check: Sayan sees bus number 718. Is 718 even or odd?",
+                    "bn": "দক্ষতা যাচাই: সায়ন ৭১৮ নম্বরের একটি বাস দেখল। ৭১৮ জোড় না বিজোড়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Even (ones digit is 8)",
+                        "bn": "জোড় (এককের অঙ্ক ৮)"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Odd (starts with 7 and 1)",
+                        "bn": "বিজোড় (শুরুতে ৭ ও ১ আছে)"
+                      },
+                      "misconceptionTag": "even_odd_first_digit_check"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Even though 7 and 1 are odd, the ones digit is 8, so 718 is EVEN!",
+                    "bn": "৭ ও ১ বিজোড় হলেও এককের অঙ্ক ৮, তাই ৭১৮ একটি জোড় সংখ্যা!"
+                  },
+                  "latexPrompt": "718 \\rightarrow \\text{Ones digit } 8 \\; (\\text{Even})"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

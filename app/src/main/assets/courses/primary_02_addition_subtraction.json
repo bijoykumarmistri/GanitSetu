@@ -1,0 +1,2059 @@
+{
+  "packId": "ganitsetu_primary_02_addition_subtraction_v1",
+  "schemaVersion": 2,
+  "updatedEpochMs": 1765950000000,
+  "courses": [
+    {
+      "id": "course_primary_02_addition_subtraction",
+      "title": {
+        "en": "Addition & Subtraction Mastery (Classes 1–5)",
+        "bn": "যোগ ও বিয়োগের দক্ষতা (শ্রেণি ১–৫)"
+      },
+      "subtitle": {
+        "en": "Build rock-solid accuracy with carrying, borrowing, subtracting across zeros, and Indian everyday money & length word problems.",
+        "bn": "হাতে রাখা যোগ, ধার নিয়ে বিয়োগ, শূন্য থেকে ধার নেওয়া এবং টাকা-পয়সা ও দৈর্ঘ্যের বাস্তব সমস্যার সমাধানে পাকা হয়ে ওঠো।"
+      },
+      "tier": "FOUNDATIONAL",
+      "domain": {
+        "en": "Arithmetic",
+        "bn": "পাটিগণিত"
+      },
+      "accentTag": "coral_arith",
+      "estimatedMinutes": 55,
+      "modules": [
+        {
+          "id": "mod_p2_addition",
+          "courseId": "course_primary_02_addition_subtraction",
+          "title": {
+            "en": "Single & Double-Digit Addition (Without & With Carry)",
+            "bn": "এক ও দুই অঙ্কের যোগ (হাতে না রেখে ও হাতে রেখে)"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_p2_add_1",
+              "moduleId": "mod_p2_addition",
+              "title": {
+                "en": "Adding Without Carry & Making Tens",
+                "bn": "হাতে না রেখে যোগ ও দশ তৈরি করা"
+              },
+              "conceptSummary": {
+                "en": "Always line up Ones under Ones and Tens under Tens, then add the Ones column first.",
+                "bn": "যোগ করার সময় সবসময় এককের নিচে একক এবং দশকের নিচে দশক বসিয়ে আগে এককের ঘর যোগ করতে হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_a1_s1",
+                  "title": {
+                    "en": "Line Up the Columns!",
+                    "bn": "ঘর মিলিয়ে সাজিয়ে যোগ!"
+                  },
+                  "text": {
+                    "en": "To add 34 + 25, add the Ones first (4 + 5 = 9), then add the Tens (3 tens + 2 tens = 5 tens = 50). Together: 50 + 9 = 59!",
+                    "bn": "৩৪ + ২৫ যোগ করতে আগে এককের ঘর যোগ করো (৪ + ৫ = ৯), তারপর দশকের ঘর (৩ দশক + ২ দশক = ৫ দশক = ৫০)। একসাথে ৫০ + ৯ = ৫৯!"
+                  },
+                  "latexFormula": "34 + 25 = (30 + 20) + (4 + 5) = 59"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_a1_q1",
+                  "question": {
+                    "en": "Priya picked 23 roses and 15 marigolds from the garden. How many flowers did she pick altogether?",
+                    "bn": "প্রিয়া বাগান থেকে ২৩টি গোলাপ ও ১৫টি গাঁদা ফুল তুলল। সে মোট কয়টি ফুল তুলল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "38",
+                        "bn": "৩৮"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "28",
+                        "bn": "২৮"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "8",
+                        "bn": "৮"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "48",
+                        "bn": "৪৮"
+                      },
+                      "misconceptionTag": "carry_added_twice"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Add both digits in the Tens column",
+                        "bn": "দশকের ঘরের দুটি অঙ্কই যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "In the tens place, 2 + 1 = 3 (not 2). Ones: 3 + 5 = 8. So 23 + 15 = 38.",
+                        "bn": "দশকের ঘরে ২ + ১ = ৩ হবে (২ নয়)। এককে ৩ + ৫ = ৮। তাই ২৩ + ১৫ = ৩৮।"
+                      },
+                      "visualCue": {
+                        "en": "20 + 10 = 30; 3 + 5 = 8",
+                        "bn": "২০ + ১০ = ৩০; ৩ + ৫ = ৮"
+                      },
+                      "latexBreakdown": "23 + 15 = 38"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "'Altogether' means add, not subtract",
+                        "bn": "'মোট' মানে যোগ করতে হবে, বিয়োগ নয়"
+                      },
+                      "explanation": {
+                        "en": "23 − 15 = 8 finds the difference. Here we want the total flowers, so add: 23 + 15 = 38.",
+                        "bn": "২৩ − ১৫ = ৮ করলে পার্থক্য পাওয়া যায়। এখানে মোট ফুল জানতে চেয়েছে, তাই যোগ করো: ২৩ + ১৫ = ৩৮।"
+                      },
+                      "visualCue": {
+                        "en": "Total = 23 + 15",
+                        "bn": "মোট = ২৩ + ১৫"
+                      }
+                    },
+                    "carry_added_twice": {
+                      "title": {
+                        "en": "No carry is needed when Ones sum is under 10",
+                        "bn": "এককের যোগফল ১০-এর কম হলে হাতে ১ থাকে না"
+                      },
+                      "explanation": {
+                        "en": "3 + 5 = 8 (less than 10), so there is no carry to add to the tens column. 2 + 1 = 3 → 38.",
+                        "bn": "৩ + ৫ = ৮, যা ১০-এর কম। তাই দশকের ঘরে বাড়তি ১ যোগ হবে না। ২ + ১ = ৩ → ৩৮।"
+                      },
+                      "visualCue": {
+                        "en": "3 + 5 = 8 (no carry)",
+                        "bn": "৩ + ৫ = ৮ (হাতে কিছু নেই)"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 23 + 15 = 38 flowers.",
+                    "bn": "খুব ভালো! ২৩ + ১৫ = ৩৮টি ফুল।"
+                  },
+                  "latexPrompt": "23 + 15 = 38"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_a1_q2",
+                  "question": {
+                    "en": "What is 42 + 7?",
+                    "bn": "৪২ + ৭ এর যোগফল কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "49",
+                        "bn": "৪৯"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "112",
+                        "bn": "১১২"
+                      },
+                      "misconceptionTag": "place_alignment_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "35",
+                        "bn": "৩৫"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "place_alignment_error": {
+                      "title": {
+                        "en": "Line up 7 under the Ones digit (2), not Tens (4)",
+                        "bn": "৭ এককের ঘরের (২-এর) নিচে বসবে, দশকের (৪-এর) নিচে নয়"
+                      },
+                      "explanation": {
+                        "en": "7 is 7 ones, not 7 tens (70)! Adding 7 to 4 gives 11 tens (112), which is wrong. Add 2 + 7 = 9 ones → 49.",
+                        "bn": "৭ মানে ৭টি একক, ৭টি দশক (৭০) নয়! ৪-এর সাথে ৭ যোগ করলে ভুল হবে। এককের ২ + ৭ = ৯ করো → ৪৯।"
+                      },
+                      "visualCue": {
+                        "en": "42 + 07 = 49",
+                        "bn": "৪২ + ০৭ = ৪৯"
+                      },
+                      "latexBreakdown": "40 + (2 + 7) = 49"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "Check the + sign",
+                        "bn": "যোগ চিহ্ন (+) খেয়াল করো"
+                      },
+                      "explanation": {
+                        "en": "42 − 7 = 35, but the question asks for 42 + 7 = 49.",
+                        "bn": "৪২ − ৭ = ৩৫ হয়, কিন্তু এখানে যোগ করতে বলা হয়েছে: ৪২ + ৭ = ৪৯।"
+                      },
+                      "visualCue": {
+                        "en": "42 + 7 = 49",
+                        "bn": "৪২ + ৭ = ৪৯"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Right! 7 ones + 2 ones = 9 ones, giving 49.",
+                    "bn": "একদম ঠিক! ৭ একক + ২ একক = ৯ একক, তাই উত্তর ৪৯।"
+                  },
+                  "latexPrompt": "42 + 7 = 49"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_a1_q3",
+                  "question": {
+                    "en": "A shop sold 51 notebooks in the morning and 36 notebooks in the evening. How many notebooks were sold in total?",
+                    "bn": "একটি দোকানে সকালে ৫১টি খাতা ও সন্ধ্যায় ৩৬টি খাতা বিক্রি হলো। মোট কয়টি খাতা বিক্রি হলো?"
+                  },
+                  "expectedValue": 87.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "notebooks",
+                    "bn": "টি খাতা"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Add the Ones: 1 + 6 = 7.",
+                      "bn": "ধাপ ১: এককের ঘর যোগ করো: ১ + ৬ = ৭।"
+                    },
+                    {
+                      "en": "Step 2: Add the Tens: 5 + 3 = 8 tens → 87.",
+                      "bn": "ধাপ ২: দশকের ঘর যোগ করো: ৫ + ৩ = ৮ দশক → ৮৭।"
+                    }
+                  ],
+                  "latexPrompt": "51 + 36 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p2_add_2",
+              "moduleId": "mod_p2_addition",
+              "title": {
+                "en": "Addition With Carry (Regrouping)",
+                "bn": "হাতে রেখে যোগ"
+              },
+              "conceptSummary": {
+                "en": "Whenever the Ones column adds up to 10 or more, write the ones digit and carry the extra 1 ten to the Tens column.",
+                "bn": "এককের ঘরের যোগফল ১০ বা তার বেশি হলে এককের অঙ্কটি নিচে বসিয়ে হাতের ১-কে দশকের ঘরে যোগ করতে হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_a2_s1",
+                  "title": {
+                    "en": "Never Forget the Carried Ten!",
+                    "bn": "হাতের ১ দশক যোগ করতে ভুলো না!"
+                  },
+                  "text": {
+                    "en": "For 47 + 28: Ones give 7 + 8 = 15. Write 5 in the Ones place and carry 1 ten to the top of the Tens column. Now add Tens: 1 (carry) + 4 + 2 = 7 tens → 75!",
+                    "bn": "৪৭ + ২৮ যোগ করতে এককে ৭ + ৮ = ১৫। এককের ঘরে ৫ বসিয়ে হাতের ১ দশকের ঘরে নাও। এবার দশক যোগ করো: ১ (হাতের) + ৪ + ২ = ৭ দশক → ৭৫!"
+                  },
+                  "latexFormula": "47 + 28 = (40 + 20) + 15 = 75"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_a2_q1",
+                  "question": {
+                    "en": "Calculate: 48 + 37 = ?",
+                    "bn": "যোগ করো: ৪৮ + ৩৭ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "85",
+                        "bn": "৮৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "75",
+                        "bn": "৭৫"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "715",
+                        "bn": "৭১৫"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "95",
+                        "bn": "৯৫"
+                      },
+                      "misconceptionTag": "carry_added_twice"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Don't forget to carry the 1 ten from 8 + 7 = 15",
+                        "bn": "৮ + ৭ = ১৫-এর হাতের ১ দশকের ঘরে যোগ করতে ভুলে গেছ"
+                      },
+                      "explanation": {
+                        "en": "8 + 7 = 15. Write 5 in the ones column and carry 1 to the tens column (do not write 15 directly next to 7!). Then 1 + 4 + 3 = 8 tens → 85.",
+                        "bn": "৮ + ৭ = ১৫। এককে ৫ বসিয়ে হাতের ১ দশকের ঘরে যোগ করতে হবে (৭-এর পাশে ১৫ বসালে হবে না!)। ১ + ৪ + ৩ = ৮ দশক → ৮৫।"
+                      },
+                      "visualCue": {
+                        "en": "1 (carry) + 4 + 3 = 8 → 85",
+                        "bn": "১ (হাতের) + ৪ + ৩ = ৮ → ৮৫"
+                      },
+                      "latexBreakdown": "48 + 37 = 85"
+                    },
+                    "carry_added_twice": {
+                      "title": {
+                        "en": "Carry only 1 ten, not 2",
+                        "bn": "হাতে মাত্র ১ দশক ছিল, ২ নয়"
+                      },
+                      "explanation": {
+                        "en": "8 + 7 = 15 gives 1 ten to carry. Adding 1 + 4 + 3 gives 8 tens (85), not 9 tens (95).",
+                        "bn": "৮ + ৭ = ১৫ থেকে হাতে ১ দশক আসে। ১ + ৪ + ৩ = ৮ দশক (৮৫) হবে, ৯৫ নয়।"
+                      },
+                      "visualCue": {
+                        "en": "1 + 4 + 3 = 8",
+                        "bn": "১ + ৪ + ৩ = ৮"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Awesome! 8 + 7 = 15 (write 5, carry 1), then 1 + 4 + 3 = 8 → 85.",
+                    "bn": "দারুণ! ৮ + ৭ = ১৫ (৫ বসে, হাতে ১), তারপর ১ + ৪ + ৩ = ৮ → ৮৫।"
+                  },
+                  "latexPrompt": "48 + 37 = 85"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_a2_q2",
+                  "question": {
+                    "en": "Titu has 69 marbles and wins 26 more. How many marbles does he have now?",
+                    "bn": "টিটুর কাছে ৬৯টি মার্বেল ছিল, সে আরও ২৬টি জিতল। এখন তার কাছে মোট কয়টি মার্বেল আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "95",
+                        "bn": "৯৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "85",
+                        "bn": "৮৫"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "43",
+                        "bn": "৪৩"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Add the carried 1 ten to 6 + 2",
+                        "bn": "৬ + ২-এর সাথে হাতের ১ যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "9 + 6 = 15 → write 5, carry 1 ten. Then 1 + 6 + 2 = 9 tens → 95.",
+                        "bn": "৯ + ৬ = ১৫ → ৫ বসাও, হাতে ১। এরপর ১ + ৬ + ২ = ৯ দশক → ৯৫।"
+                      },
+                      "visualCue": {
+                        "en": "69 + 26 = 95",
+                        "bn": "৬৯ + ২৬ = ৯৫"
+                      },
+                      "latexBreakdown": "69 + 26 = 95"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "Winning more means addition",
+                        "bn": "আরও জিতলে সংখ্যা বাড়ে, তাই যোগ করতে হবে"
+                      },
+                      "explanation": {
+                        "en": "69 − 26 = 43 would mean Titu lost 26 marbles. Since he won 26 more, add: 69 + 26 = 95.",
+                        "bn": "৬৯ − ২৬ = ৪৩ হতো যদি সে হেরে যেত। যেহেতু আরও ২৬টি জিতেছে, তাই যোগ করো: ৬৯ + ২৬ = ৯৫।"
+                      },
+                      "visualCue": {
+                        "en": "69 + 26 = 95",
+                        "bn": "৬৯ + ২৬ = ৯৫"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 69 + 26 = 95 marbles.",
+                    "bn": "একদম ঠিক! ৬৯ + ২৬ = ৯৫টি মার্বেল।"
+                  },
+                  "latexPrompt": "69 + 26 = 95"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_a2_q3",
+                  "question": {
+                    "en": "Add: 78 + 56 = ?",
+                    "bn": "যোগ করো: ৭৮ + ৫৬ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "134",
+                        "bn": "১৩৪"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "124",
+                        "bn": "১২৪"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "1214",
+                        "bn": "১২১৪"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Carry 1 from 8 + 6 = 14 into the Tens column",
+                        "bn": "৮ + ৬ = ১৪-এর হাতের ১ দশকের ঘরে যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "8 + 6 = 14 (write 4, carry 1). Then 1 + 7 + 5 = 13 tens = 130. Together: 130 + 4 = 134.",
+                        "bn": "৮ + ৬ = ১৪ (৪ বসাও, হাতে ১)। এরপর ১ + ৭ + ৫ = ১৩ দশক = ১৩০। মোট ১৩০ + ৪ = ১৩৪।"
+                      },
+                      "visualCue": {
+                        "en": "1 + 7 + 5 = 13 → 134",
+                        "bn": "১ + ৭ + ৫ = ১৩ → ১৩৪"
+                      },
+                      "latexBreakdown": "78 + 56 = 134"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 78 + 56 = 134.",
+                    "bn": "ঠিক বলেছ! ৭৮ + ৫৬ = ১৩৪।"
+                  },
+                  "latexPrompt": "78 + 56 = 134"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_a2_q4",
+                  "question": {
+                    "en": "Add 57 + 38.",
+                    "bn": "৫৭ + ৩৮ যোগ করো।"
+                  },
+                  "expectedValue": 95.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Ones: 7 + 8 = 15 → write 5, carry 1 ten.",
+                      "bn": "ধাপ ১: এককে ৭ + ৮ = ১৫ → ৫ বসাও, হাতে ১ দশক।"
+                    },
+                    {
+                      "en": "Step 2: Tens: 1 + 5 + 3 = 9 tens → 95.",
+                      "bn": "ধাপ ২: দশকে ১ + ৫ + ৩ = ৯ দশক → ৯৫।"
+                    }
+                  ],
+                  "latexPrompt": "57 + 38 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p2_a2_m1",
+                  "triggerMisconceptionTag": "carry_forgotten",
+                  "question": {
+                    "en": "Mastery Check: What is 65 + 29?",
+                    "bn": "দক্ষতা যাচাই: ৬৫ + ২৯ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "94",
+                        "bn": "৯৪"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "84",
+                        "bn": "৮৪"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "814",
+                        "bn": "৮১৪"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "5 + 9 = 14 (write 4, carry 1). Tens: 1 + 6 + 2 = 9. Answer: 94!",
+                    "bn": "৫ + ৯ = ১৪ (৪ বসাও, হাতে ১)। দশকে ১ + ৬ + ২ = ৯। উত্তর: ৯৪!"
+                  },
+                  "latexPrompt": "65 + 29 = 94"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p2_subtraction",
+          "courseId": "course_primary_02_addition_subtraction",
+          "title": {
+            "en": "Subtraction (Without & With Borrowing)",
+            "bn": "বিয়োগ (ধার না নিয়ে ও ধার নিয়ে)"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_p2_sub_1",
+              "moduleId": "mod_p2_subtraction",
+              "title": {
+                "en": "Why We Can't Flip Top and Bottom Digits",
+                "bn": "ওপর-নিচ উল্টে বিয়োগ করা যায় না কেন?"
+              },
+              "conceptSummary": {
+                "en": "Always subtract the bottom digit from the top digit. If the top digit is smaller, borrow 1 ten (10 ones) from the Tens column!",
+                "bn": "সবসময় ওপরের অঙ্ক থেকে নিচের অঙ্ক বিয়োগ করতে হয়। ওপরের অঙ্ক ছোট হলে দশকের ঘর থেকে ১ দশক (১০ একক) ধার নিতে হয়!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_s1_s1",
+                  "title": {
+                    "en": "Borrowing 1 Ten = Opening a Bundle of 10",
+                    "bn": "১ দশক ধার নেওয়া মানে ১০-এর একটি বান্ডিল খোলা"
+                  },
+                  "text": {
+                    "en": "In 52 − 27, you cannot take 7 from 2 (never flip it to 7 − 2!). Instead, open 1 ten from 5 tens: 5 tens become 4 tens, and 2 ones become 12 ones! Now: 12 − 7 = 5, and 4 − 2 = 2 → 25.",
+                    "bn": "৫২ − ২৭ করতে গিয়ে ২ থেকে ৭ বিয়োগ করা যায় না (ভুলেও ৭ − ২ কোরো না!)। ৫ দশক থেকে ১টি বান্ডিল খোলো: ৫ দশক হয়ে যাবে ৪ দশক, আর ২ একক হয়ে যাবে ১২ একক! এবার ১২ − ৭ = ৫, আর ৪ − ২ = ২ → ২৫।"
+                  },
+                  "latexFormula": "52 - 27 = (40 + 12) - (20 + 7) = 25"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_s1_q1",
+                  "question": {
+                    "en": "Subtract: 63 − 28 = ?",
+                    "bn": "বিয়োগ করো: ৬৩ − ২৮ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "35",
+                        "bn": "৩৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "45",
+                        "bn": "৪৫"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "91",
+                        "bn": "৯১"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "25",
+                        "bn": "২৫"
+                      },
+                      "misconceptionTag": "borrow_not_decremented"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Never subtract top from bottom (8 − 3) or forget to reduce 6 to 5!",
+                        "bn": "নিচের বড় অঙ্ক থেকে ওপরের ছোট অঙ্ক (৮ − ৩) বিয়োগ কোরো না, আর ধার নিলে ৬ কমিয়ে ৫ করতে ভুলো না!"
+                      },
+                      "explanation": {
+                        "en": "3 is smaller than 8, so borrow 1 ten from 6 tens (leaving 5 tens). Now 13 − 8 = 5, and 5 − 2 = 3 → 35.",
+                        "bn": "৩ সংখ্যাটি ৮-এর চেয়ে ছোট, তাই ৬ দশক থেকে ১ দশক ধার নাও (বাকি থাকে ৫ দশক)। এবার ১৩ − ৮ = ৫, আর ৫ − ২ = ৩ → ৩৫।"
+                      },
+                      "visualCue": {
+                        "en": "63 → 5 tens, 13 ones → 35",
+                        "bn": "৬৩ → ৫ দশক, ১৩ একক → ৩৫"
+                      },
+                      "latexBreakdown": "(50 + 13) - (20 + 8) = 35"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "Check the minus (−) sign",
+                        "bn": "বিয়োগ চিহ্ন (−) খেয়াল করো"
+                      },
+                      "explanation": {
+                        "en": "63 + 28 = 91 is addition. Here we need subtraction: 63 − 28 = 35.",
+                        "bn": "৬৩ + ২৮ = ৯১ হলো যোগফল। এখানে বিয়োগ করতে হবে: ৬৩ − ২৮ = ৩৫।"
+                      },
+                      "visualCue": {
+                        "en": "63 − 28 = 35",
+                        "bn": "৬৩ − ২৮ = ৩৫"
+                      }
+                    },
+                    "borrow_not_decremented": {
+                      "title": {
+                        "en": "Check the Tens subtraction: 5 − 2 = 3",
+                        "bn": "দশকের বিয়োগ আবার দেখো: ৫ − ২ = ৩"
+                      },
+                      "explanation": {
+                        "en": "After borrowing 1 ten from 6, you have 5 tens left. 5 − 2 = 3 tens (35), not 2 tens (25).",
+                        "bn": "৬ থেকে ১ ধার দেওয়ার পর ৫ দশক বাকি থাকে। ৫ − ২ = ৩ দশক (৩৫) হবে, ২৫ নয়।"
+                      },
+                      "visualCue": {
+                        "en": "5 − 2 = 3",
+                        "bn": "৫ − ২ = ৩"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! Borrow 1 ten: 13 − 8 = 5 and 5 − 2 = 3 → 35.",
+                    "bn": "দারুণ! ১ দশক ধার নিয়ে ১৩ − ৮ = ৫ আর ৫ − ২ = ৩ → ৩৫।"
+                  },
+                  "latexPrompt": "63 - 28 = 35"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_s1_q2",
+                  "question": {
+                    "en": "A basket had 74 mangoes. 39 mangoes were sold. How many mangoes are left?",
+                    "bn": "একটি ঝুড়িতে ৭৪টি আম ছিল। ৩৯টি আম বিক্রি হয়ে গেল। ঝুড়িতে আর কয়টি আম বাকি আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "35",
+                        "bn": "৩৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "45",
+                        "bn": "৪৫"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "113",
+                        "bn": "১১৩"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Don't flip 4 − 9 into 9 − 4!",
+                        "bn": "৪ − ৯-কে উল্টে ৯ − ৪ কোরো না!"
+                      },
+                      "explanation": {
+                        "en": "If you did 9 − 4 = 5 and 7 − 3 = 4, you got 45—that's too big! Instead borrow 1 ten from 7 (leaving 6): 14 − 9 = 5, and 6 − 3 = 3 → 35.",
+                        "bn": "৯ − ৪ = ৫ আর ৭ − ৩ = ৪ করলে ৪৫ হয়—এটি ভুল! ৭ থেকে ১ দশক ধার নাও (থাকে ৬): ১৪ − ৯ = ৫, আর ৬ − ৩ = ৩ → ৩৫।"
+                      },
+                      "visualCue": {
+                        "en": "74 → 6 tens, 14 ones",
+                        "bn": "৭৪ → ৬ দশক, ১৪ একক"
+                      },
+                      "latexBreakdown": "74 - 39 = 35"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "'Left' means subtract, not add",
+                        "bn": "'বাকি আছে' মানে বিয়োগ করতে হবে"
+                      },
+                      "explanation": {
+                        "en": "Selling mangoes reduces the count in the basket: 74 − 39 = 35.",
+                        "bn": "আম বিক্রি হয়ে গেলে ঝুড়িতে আম কমে যায়, তাই বিয়োগ করো: ৭৪ − ৩৯ = ৩৫।"
+                      },
+                      "visualCue": {
+                        "en": "74 − 39 = 35",
+                        "bn": "৭৪ − ৩৯ = ৩৫"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 74 − 39 = 35 mangoes left.",
+                    "bn": "একদম ঠিক! ঝুড়িতে ৩৫টি আম বাকি আছে।"
+                  },
+                  "latexPrompt": "74 - 39 = 35"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_s1_q3",
+                  "question": {
+                    "en": "Calculate: 82 − 47.",
+                    "bn": "বিয়োগ করো: ৮২ − ৪৭।"
+                  },
+                  "expectedValue": 35.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Borrow 1 ten from 8 (leaving 7 tens). Ones become 12.",
+                      "bn": "ধাপ ১: ৮ থেকে ১ দশক ধার নাও (থাকে ৭ দশক)। এককে হবে ১২।"
+                    },
+                    {
+                      "en": "Step 2: 12 − 7 = 5 and 7 − 4 = 3 → 35.",
+                      "bn": "ধাপ ২: ১২ − ৭ = ৫ এবং ৭ − ৪ = ৩ → ৩৫।"
+                    }
+                  ],
+                  "latexPrompt": "82 - 47 = ?"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_s1_q4",
+                  "question": {
+                    "en": "Subtract: 91 − 54 = ?",
+                    "bn": "বিয়োগ করো: ৯১ − ৫৪ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "37",
+                        "bn": "৩৭"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "43",
+                        "bn": "৪৩"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "47",
+                        "bn": "৪৭"
+                      },
+                      "misconceptionTag": "borrow_not_decremented"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Borrow 1 ten instead of doing 4 − 1",
+                        "bn": "৪ − ১ না করে ৯ থেকে ১ দশক ধার নাও"
+                      },
+                      "explanation": {
+                        "en": "1 is smaller than 4, so borrow 1 ten from 9 (leaving 8): 11 − 4 = 7, and 8 − 5 = 3 → 37.",
+                        "bn": "১ সংখ্যাটি ৪-এর চেয়ে ছোট, তাই ৯ দশক থেকে ১ ধার নাও (বাকি ৮): ১১ − ৪ = ৭, আর ৮ − ৫ = ৩ → ৩৭।"
+                      },
+                      "visualCue": {
+                        "en": "91 → 8 tens, 11 ones → 37",
+                        "bn": "৯১ → ৮ দশক, ১১ একক → ৩৭"
+                      },
+                      "latexBreakdown": "91 - 54 = 37"
+                    },
+                    "borrow_not_decremented": {
+                      "title": {
+                        "en": "9 tens became 8 tens after lending 1",
+                        "bn": "১ ধার দেওয়ার পর ৯ দশক কমে ৮ দশক হয়েছে"
+                      },
+                      "explanation": {
+                        "en": "8 − 5 = 3 tens (not 9 − 5 = 4 tens). So 91 − 54 = 37.",
+                        "bn": "৮ − ৫ = ৩ দশক (৯ − ৫ = ৪ নয়)। তাই ৯১ − ৫৪ = ৩৭।"
+                      },
+                      "visualCue": {
+                        "en": "8 − 5 = 3",
+                        "bn": "৮ − ৫ = ৩"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 11 − 4 = 7 and 8 − 5 = 3 → 37.",
+                    "bn": "একদম ঠিক! ১১ − ৪ = ৭ এবং ৮ − ৫ = ৩ → ৩৭।"
+                  },
+                  "latexPrompt": "91 - 54 = 37"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p2_sub_2",
+              "moduleId": "mod_p2_subtraction",
+              "title": {
+                "en": "3-Digit Subtraction With Borrowing",
+                "bn": "তিন অঙ্কের ধার নিয়ে বিয়োগ"
+              },
+              "conceptSummary": {
+                "en": "In 3-digit subtraction, you can borrow from Tens to Ones, or from Hundreds to Tens, always reducing the lender column by 1.",
+                "bn": "তিন অঙ্কের বিয়োগে দশক থেকে এককে বা শতক থেকে দশকে ধার নেওয়া যায়—আর যে ঘর ধার দেয় তার মান ১ কমে যায়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_s2_s1",
+                  "title": {
+                    "en": "Check Subtraction by Adding Back!",
+                    "bn": "যোগ করে বিয়োগের উত্তর যাচাই করো!"
+                  },
+                  "text": {
+                    "en": "Every subtraction has a built-in magic check! For 342 − 168 = 174, check by adding: 174 + 168 = 342. If you get the starting number back, your subtraction is 100% right!",
+                    "bn": "প্রতিটি বিয়োগের উত্তর যোগ করে যাচাই করা যায়! যেমন ৩৪২ − ১৬৮ = ১৭৪ হলে উল্টে যোগ করো: ১৭৪ + ১৬৮ = ৩৪২। শুরুর সংখ্যা ফিরে পেলে উত্তর একদম সঠিক!"
+                  },
+                  "latexFormula": "342 - 168 = 174 \\iff 174 + 168 = 342"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_s2_q1",
+                  "question": {
+                    "en": "Subtract: 425 − 168 = ?",
+                    "bn": "বিয়োগ করো: ৪২৫ − ১৬৮ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "257",
+                        "bn": "২৫৭"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "343",
+                        "bn": "৩৪৩"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "367",
+                        "bn": "৩৬৭"
+                      },
+                      "misconceptionTag": "borrow_not_decremented"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Don't subtract smaller from larger in each column!",
+                        "bn": "প্রতিটি ঘরে বড় থেকে ছোট উল্টে বিয়োগ কোরো না!"
+                      },
+                      "explanation": {
+                        "en": "Doing 8−5=3, 6−2=4, 4−1=3 gives 343, which is wrong! Borrow step by step: 15−8=7, then 11−6=5, then 3−1=2 → 257.",
+                        "bn": "৮−৫=৩, ৬−২=৪, ৪−১=৩ করে ৩৪৩ করলে ভুল হবে! ধাপে ধাপে ধার নাও: ১৫−৮=৭, ১১−৬=৫, ৩−১=২ → ২৫৭।"
+                      },
+                      "visualCue": {
+                        "en": "Check: 257 + 168 = 425",
+                        "bn": "যাচাই: ২৫৭ + ১৬৮ = ৪২৫"
+                      },
+                      "latexBreakdown": "425 - 168 = 257"
+                    },
+                    "borrow_not_decremented": {
+                      "title": {
+                        "en": "Reduce each column that lent 1",
+                        "bn": "যে ঘর ধার দিয়েছে তা থেকে ১ কমাতে ভুলো না"
+                      },
+                      "explanation": {
+                        "en": "2 tens lent 1 (leaving 1 ten), then 4 hundreds lent 1 (leaving 3 hundreds). So 11 − 6 = 5 and 3 − 1 = 2 → 257.",
+                        "bn": "২ দশক ১ ধার দিয়ে ১ হলো, তারপর ৪ শতক ১ ধার দিয়ে ৩ হলো। তাই ১১ − ৬ = ৫ আর ৩ − ১ = ২ → ২৫৭।"
+                      },
+                      "visualCue": {
+                        "en": "H: 3−1=2, T: 11−6=5, O: 15−8=7",
+                        "bn": "শতক: ৩−১=২, দশক: ১১−৬=৫, একক: ১৫−৮=৭"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 425 − 168 = 257 (check: 257 + 168 = 425).",
+                    "bn": "খুব সুন্দর! ৪২৫ − ১৬৮ = ২৫৭ (যাচাই: ২৫৭ + ১৬৮ = ৪২৫)।"
+                  },
+                  "latexPrompt": "425 - 168 = 257"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_s2_q2",
+                  "question": {
+                    "en": "A train has 531 seats. 256 seats are occupied. How many seats are empty?",
+                    "bn": "একটি ট্রেনে ৫৩১টি আসন আছে। ২৫৬টি আসনে যাত্রী বসে আছে। কয়টি আসন খালি আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "275",
+                        "bn": "২৭৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "325",
+                        "bn": "৩২৫"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "385",
+                        "bn": "৩৮৫"
+                      },
+                      "misconceptionTag": "borrow_not_decremented"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Borrow instead of flipping 6 − 1 and 5 − 3",
+                        "bn": "৬ − ১ বা ৫ − ৩ না করে ধার নাও"
+                      },
+                      "explanation": {
+                        "en": "Borrow 1 ten: 11 − 6 = 5. Now tens has 2, so borrow 1 hundred: 12 − 5 = 7. Hundreds: 4 − 2 = 2 → 275.",
+                        "bn": "১ দশক ধার নিয়ে ১১ − ৬ = ৫। দশকে ২ থাকায় ১ শতক ধার নাও: ১২ − ৫ = ৭। শতকে ৪ − ২ = ২ → ২৭৫।"
+                      },
+                      "visualCue": {
+                        "en": "275 + 256 = 531",
+                        "bn": "২৭৫ + ২৫৬ = ৫৩১"
+                      },
+                      "latexBreakdown": "531 - 256 = 275"
+                    },
+                    "borrow_not_decremented": {
+                      "title": {
+                        "en": "Remember to subtract 1 from the lending columns",
+                        "bn": "ধার দেওয়া ঘরগুলো থেকে ১ কমাতে হবে"
+                      },
+                      "explanation": {
+                        "en": "3 became 2 (then 12 − 5 = 7) and 5 became 4 (4 − 2 = 2), giving 275.",
+                        "bn": "৩ কমে ২ (তারপর ১২ − ৫ = ৭) আর ৫ কমে ৪ (৪ − ২ = ২) হবে। উত্তর ২৭৫।"
+                      },
+                      "visualCue": {
+                        "en": "4−2=2, 12−5=7, 11−6=5",
+                        "bn": "৪−২=২, ১২−৫=৭, ১১−৬=৫"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 275 seats are empty.",
+                    "bn": "ঠিক! ২৭৫টি আসন খালি আছে।"
+                  },
+                  "latexPrompt": "531 - 256 = 275"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_s2_q3",
+                  "question": {
+                    "en": "Subtract: 643 − 275.",
+                    "bn": "বিয়োগ করো: ৬৪৩ − ২৭৫।"
+                  },
+                  "expectedValue": 368.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Ones: 13 − 5 = 8 (4 tens becomes 3).",
+                      "bn": "ধাপ ১: এককে ১৩ − ৫ = ৮ (৪ দশক কমে ৩ হয়)।"
+                    },
+                    {
+                      "en": "Step 2: Tens: 13 − 7 = 6 (6 hundreds becomes 5). Hundreds: 5 − 2 = 3 → 368.",
+                      "bn": "ধাপ ২: দশকে ১৩ − ৭ = ৬ (৬ শতক কমে ৫ হয়)। শতকে ৫ − ২ = ৩ → ৩৬৮।"
+                    }
+                  ],
+                  "latexPrompt": "643 - 275 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p2_s2_m1",
+                  "triggerMisconceptionTag": "smaller_from_larger_borrow_error",
+                  "question": {
+                    "en": "Mastery Check: What is 81 − 36?",
+                    "bn": "দক্ষতা যাচাই: ৮১ − ৩৬ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "45",
+                        "bn": "৪৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "55",
+                        "bn": "৫৫"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "57",
+                        "bn": "৫৭"
+                      },
+                      "misconceptionTag": "borrow_not_decremented"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Borrow 1 ten from 8 (leaving 7): 11 − 6 = 5, and 7 − 3 = 4 → 45.",
+                    "bn": "৮ থেকে ১ দশক ধার নাও (থাকে ৭): ১১ − ৬ = ৫, আর ৭ − ৩ = ৪ → ৪৫।"
+                  },
+                  "latexPrompt": "81 - 36 = 45"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p2_borrow_zero",
+          "courseId": "course_primary_02_addition_subtraction",
+          "title": {
+            "en": "Borrowing Across Zero (e.g., 300 − 147)",
+            "bn": "শূন্য থেকে ধার নিয়ে বিয়োগ (যেমন ৩০০ − ১৪৭)"
+          },
+          "orderIndex": 2,
+          "lessons": [
+            {
+              "id": "lesson_p2_zero_1",
+              "moduleId": "mod_p2_borrow_zero",
+              "title": {
+                "en": "How to Borrow Across 0",
+                "bn": "০-এর ঘর থেকে ধার নেওয়ার সহজ নিয়ম"
+              },
+              "conceptSummary": {
+                "en": "When the Tens digit is 0, borrow 1 hundred to make 10 tens, then lend 1 ten to Ones—leaving 9 tens and 10 ones!",
+                "bn": "দশকের ঘরে ০ থাকলে শতক থেকে ১ ধার নিয়ে ১০ দশক বানাও, তারপর সেখান থেকে ১ দশক এককে দাও—তাহলে দশকে ৯ আর এককে ১০ থাকে!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_z1_s1",
+                  "title": {
+                    "en": "The 2-9-10 Trick for 300 − 147",
+                    "bn": "৩০০ − ১৪৭ করার সহজ ২-৯-১০ কৌশল"
+                  },
+                  "text": {
+                    "en": "Think of 300 as 2 hundreds + 9 tens + 10 ones (200 + 90 + 10 = 300!). Now subtracting 147 is super easy: Ones 10 − 7 = 3, Tens 9 − 4 = 5, Hundreds 2 − 1 = 1 → 153!",
+                    "bn": "৩০০-কে ভাবো ২ শতক + ৯ দশক + ১০ একক হিসেবে (২০০ + ৯০ + ১০ = ৩০০!)। এবার ১৪৭ বিয়োগ করা একদম সহজ: এককে ১০ − ৭ = ৩, দশকে ৯ − ৪ = ৫, শতকে ২ − ১ = ১ → ১৫৩!"
+                  },
+                  "latexFormula": "300 - 147 = (200 + 90 + 10) - (100 + 40 + 7) = 153"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_z1_q1",
+                  "question": {
+                    "en": "Subtract: 300 − 147 = ?",
+                    "bn": "বিয়োগ করো: ৩০০ − ১৪৭ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "153",
+                        "bn": "১৫৩"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "247",
+                        "bn": "২৪৭"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "253",
+                        "bn": "২৫৩"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "163",
+                        "bn": "১৬৩"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "0 − 7 is NOT 7!",
+                        "bn": "০ − ৭ কখনোই ৭ হয় না!"
+                      },
+                      "explanation": {
+                        "en": "You cannot bring down 4 and 7 from 0. Regroup 300 as 2 hundreds, 9 tens, 10 ones: 10−7=3, 9−4=5, 2−1=1 → 153.",
+                        "bn": "০ থেকে ৪ বা ৭ সরাসরি নিচে নামানো যায় না। ৩০০-কে ভেঙে ২ শতক, ৯ দশক ও ১০ একক করো: ১০−৭=৩, ৯−৪=৫, ২−১=১ → ১৫৩।"
+                      },
+                      "visualCue": {
+                        "en": "300 = 200 + 90 + 10",
+                        "bn": "৩০০ = ২০০ + ৯০ + ১০"
+                      },
+                      "latexBreakdown": "300 - 147 = 153"
+                    },
+                    "zero_borrow_error": {
+                      "title": {
+                        "en": "3 hundreds becomes 2, and 0 tens becomes 9!",
+                        "bn": "৩ শতক কমে ২ হবে, আর মাঝের ০ দশক হয়ে যাবে ৯!"
+                      },
+                      "explanation": {
+                        "en": "When borrowing across zero, 3 becomes 2 (not 3), middle 0 becomes 9 (not 10), and last 0 becomes 10. So 2−1=1, 9−4=5, 10−7=3 → 153.",
+                        "bn": "শূন্য পার করে ধার নিলে ৩ কমে ২ হয়, মাঝের ০ হয় ৯ (১০ নয়), আর শেষের ০ হয় ১০। তাই ২−১=১, ৯−৪=৫, ১০−৭=৩ → ১৫৩।"
+                      },
+                      "visualCue": {
+                        "en": "Check: 153 + 147 = 300",
+                        "bn": "যাচাই: ১৫৩ + ১৪৭ = ৩০০"
+                      },
+                      "latexBreakdown": "153 + 147 = 300"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Brilliant! 300 − 147 = 153 (and 153 + 147 = 300).",
+                    "bn": "দুর্দান্ত! ৩০০ − ১৪৭ = ১৫৩ (যাচাই: ১৫৩ + ১৪৭ = ৩০০)।"
+                  },
+                  "latexPrompt": "300 - 147 = 153"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_z1_q2",
+                  "question": {
+                    "en": "Subtract: 500 − 263 = ?",
+                    "bn": "বিয়োগ করো: ৫০০ − ২৬৩ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "237",
+                        "bn": "২৩৭"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "337",
+                        "bn": "৩৩৭"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "247",
+                        "bn": "২৪৭"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "363",
+                        "bn": "৩৬৩"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_borrow_error": {
+                      "title": {
+                        "en": "Rewrite 500 as 4 hundreds, 9 tens, 10 ones",
+                        "bn": "৫০০-কে ৪ শতক, ৯ দশক ও ১০ একক হিসেবে লেখো"
+                      },
+                      "explanation": {
+                        "en": "5 becomes 4, middle 0 becomes 9, ones 0 becomes 10. Now 10−3=7, 9−6=3, 4−2=2 → 237.",
+                        "bn": "৫ কমে ৪, মাঝের ০ হয়ে ৯, আর এককের ০ হয়ে ১০ হবে। এবার ১০−৩=৭, ৯−৬=৩, ৪−২=২ → ২৩৭।"
+                      },
+                      "visualCue": {
+                        "en": "49(10) − 263 = 237",
+                        "bn": "৪ শতক ৯ দশক ১০ একক − ২৬৩ = ২৩৭"
+                      },
+                      "latexBreakdown": "500 - 263 = 237"
+                    },
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Always borrow when top digit is 0",
+                        "bn": "ওপরে ০ থাকলে অবশ্যই ধার নিতে হবে"
+                      },
+                      "explanation": {
+                        "en": "0 − 3 is not 3. Borrow from 500 to get 4 hundreds, 9 tens, 10 ones → 237.",
+                        "bn": "০ − ৩ মানে ৩ নয়। ৫০০ থেকে ধার নিয়ে ৪ শতক, ৯ দশক, ১০ একক করো → ২৩৭।"
+                      },
+                      "visualCue": {
+                        "en": "237 + 263 = 500",
+                        "bn": "২৩৭ + ২৬৩ = ৫০০"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 500 − 263 = 237.",
+                    "bn": "একদম ঠিক! ৫০০ − ২৬৩ = ২৩৭।"
+                  },
+                  "latexPrompt": "500 - 263 = 237"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_z1_q3",
+                  "question": {
+                    "en": "Kabita gave a ₹200 note to buy a storybook worth ₹135. How much change should she get back?",
+                    "bn": "কবিতা ১৩৫ টাকার একটি গল্পের বই কিনতে ২০০ টাকার নোট দিল। সে কত টাকা ফেরত পাবে?"
+                  },
+                  "expectedValue": 65.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "₹",
+                    "bn": "টাকা"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Regroup 200 as 1 hundred, 9 tens, 10 ones.",
+                      "bn": "ধাপ ১: ২০০-কে ১ শতক, ৯ দশক ও ১০ এককে ভাঙো।"
+                    },
+                    {
+                      "en": "Step 2: 10 − 5 = 5, 9 − 3 = 6, 1 − 1 = 0 → ₹65.",
+                      "bn": "ধাপ ২: ১০ − ৫ = ৫, ৯ − ৩ = ৬, ১ − ১ = ০ → ৬৫ টাকা।"
+                    }
+                  ],
+                  "latexPrompt": "200 - 135 = ?"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_z1_q4",
+                  "question": {
+                    "en": "Subtract: 400 − 178 = ?",
+                    "bn": "বিয়োগ করো: ৪০০ − ১৭৮ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "222",
+                        "bn": "২২২"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "322",
+                        "bn": "৩২২"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "232",
+                        "bn": "২৩২"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "378",
+                        "bn": "৩৭৮"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_borrow_error": {
+                      "title": {
+                        "en": "Regroup 400 as 3 hundreds, 9 tens, 10 ones",
+                        "bn": "৪০০-কে ৩ শতক, ৯ দশক ও ১০ এককে ভাঙো"
+                      },
+                      "explanation": {
+                        "en": "10 − 8 = 2, 9 − 7 = 2, and 3 − 1 = 2 → 222 (check: 222 + 178 = 400).",
+                        "bn": "১০ − ৮ = ২, ৯ − ৭ = ২, আর ৩ − ১ = ২ → ২২২ (যাচাই: ২২২ + ১৭৮ = ৪০০)।"
+                      },
+                      "visualCue": {
+                        "en": "222 + 178 = 400",
+                        "bn": "২২২ + ১৭৮ = ৪০০"
+                      },
+                      "latexBreakdown": "400 - 178 = 222"
+                    },
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "0 − 8 is NOT 8; borrow across zero!",
+                        "bn": "০ − ৮ কখনো ৮ হয় না; শূন্য পার করে ধার নাও!"
+                      },
+                      "explanation": {
+                        "en": "Regroup 400 = 300 + 90 + 10, then subtract 178 to get 222.",
+                        "bn": "৪০০ = ৩০০ + ৯০ + ১০ লিখে ১৭৮ বিয়োগ করলে ২২২ হয়।"
+                      },
+                      "visualCue": {
+                        "en": "400 − 178 = 222",
+                        "bn": "৪০০ − ১৭৮ = ২২২"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 400 − 178 = 222.",
+                    "bn": "দারুণ! ৪০০ − ১৭৮ = ২২২।"
+                  },
+                  "latexPrompt": "400 - 178 = 222"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p2_zero_2",
+              "moduleId": "mod_p2_borrow_zero",
+              "title": {
+                "en": "Middle Zero & Subtracting from 1000",
+                "bn": "মাঝখানে শূন্য ও ১০০০ থেকে বিয়োগ"
+              },
+              "conceptSummary": {
+                "en": "In numbers like 405 − 168 or 1000 − 345, every zero along the borrow chain turns into 9 while the rightmost column receives 10.",
+                "bn": "৪০৫ − ১৬৮ বা ১০০০ − ৩৪৫-এর মতো বিয়োগে ধার নেওয়ার পথে মাঝের প্রতিটি ০ হয়ে যায় ৯, আর শেষের ঘরে ১০ যোগ হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_z2_s1",
+                  "title": {
+                    "en": "Middle Zero in 405 − 168",
+                    "bn": "৪০৫ − ১৬৮-এ মাঝের শূন্য"
+                  },
+                  "text": {
+                    "en": "In 405, 5 is smaller than 8 and Tens is 0! Borrow 1 hundred from 4 (leaving 3), making 10 tens; give 1 ten to 5 (leaving 9 tens and 15 ones). Now: 15 − 8 = 7, 9 − 6 = 3, 3 − 1 = 2 → 237!",
+                    "bn": "৪০৫-এ ৫ < ৮ আর দশকে ০! ৪ থেকে ১ শতক ধার নিয়ে ১০ দশক করো, তা থেকে ১ দশক ৫-কে দাও (দশকে ৯ আর এককে ১৫)। এবার ১৫ − ৮ = ৭, ৯ − ৬ = ৩, ৩ − ১ = ২ → ২৩৭!"
+                  },
+                  "latexFormula": "405 - 168 = (300 + 90 + 15) - (100 + 60 + 8) = 237"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_z2_q1",
+                  "question": {
+                    "en": "Subtract: 403 − 158 = ?",
+                    "bn": "বিয়োগ করো: ৪০৩ − ১৫৮ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "245",
+                        "bn": "২৪৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "345",
+                        "bn": "৩৪৫"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "255",
+                        "bn": "২৫৫"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "355",
+                        "bn": "৩৫৫"
+                      },
+                      "misconceptionTag": "smaller_from_larger_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_borrow_error": {
+                      "title": {
+                        "en": "4 becomes 3, middle 0 becomes 9, and 3 becomes 13",
+                        "bn": "৪ কমে ৩, মাঝের ০ হয়ে ৯, আর ৩ হয়ে ১৩ হবে"
+                      },
+                      "explanation": {
+                        "en": "Regroup 403 as 3 hundreds, 9 tens, 13 ones: 13 − 8 = 5, 9 − 5 = 4, 3 − 1 = 2 → 245.",
+                        "bn": "৪০৩-কে ভাঙলে হয় ৩ শতক, ৯ দশক ও ১৩ একক: ১৩ − ৮ = ৫, ৯ − ৫ = ৪, ৩ − ১ = ২ → ২৪৫।"
+                      },
+                      "visualCue": {
+                        "en": "245 + 158 = 403",
+                        "bn": "২৪৫ + ১৫৮ = ৪০৩"
+                      },
+                      "latexBreakdown": "403 - 158 = 245"
+                    },
+                    "smaller_from_larger_borrow_error": {
+                      "title": {
+                        "en": "Do not flip 3 − 8 or 0 − 5",
+                        "bn": "৩ − ৮ বা ০ − ৫ উল্টে বিয়োগ কোরো না"
+                      },
+                      "explanation": {
+                        "en": "Borrow across zero to get 13 − 8 = 5, 9 − 5 = 4, 3 − 1 = 2 → 245.",
+                        "bn": "শূন্য পার করে ধার নিয়ে ১৩ − ৮ = ৫, ৯ − ৫ = ৪, ৩ − ১ = ২ → ২৪৫।"
+                      },
+                      "visualCue": {
+                        "en": "403 − 158 = 245",
+                        "bn": "৪০৩ − ১৫৮ = ২৪৫"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 403 − 158 = 245.",
+                    "bn": "খুব ভালো! ৪০৩ − ১৫৮ = ২৪৫।"
+                  },
+                  "latexPrompt": "403 - 158 = 245"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_z2_q2",
+                  "question": {
+                    "en": "Subtract: 1000 − 426 = ?",
+                    "bn": "বিয়োগ করো: ১০০০ − ৪২৬ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "574",
+                        "bn": "৫৭৪"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "674",
+                        "bn": "৬৭৪"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "584",
+                        "bn": "৫৮৪"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_borrow_error": {
+                      "title": {
+                        "en": "Think of 1000 as 9 hundreds, 9 tens, 10 ones!",
+                        "bn": "১০০০-কে ৯ শতক, ৯ দশক ও ১০ একক হিসেবে ভাবো!"
+                      },
+                      "explanation": {
+                        "en": "1000 = 900 + 90 + 10. Subtracting 426 gives: 10−6=4, 9−2=7, 9−4=5 → 574.",
+                        "bn": "১০০০ = ৯০০ + ৯০ + ১০। ৪২৬ বিয়োগ করলে ১০−৬=৪, ৯−২=৭, ৯−৪=৫ → ৫৭৪।"
+                      },
+                      "visualCue": {
+                        "en": "574 + 426 = 1000",
+                        "bn": "৫৭৪ + ৪২৬ = ১০০০"
+                      },
+                      "latexBreakdown": "1000 - 426 = 574"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Awesome! 1000 − 426 = 574.",
+                    "bn": "দুর্দান্ত! ১০০০ − ৪২৬ = ৫৭৪।"
+                  },
+                  "latexPrompt": "1000 - 426 = 574"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_z2_q3",
+                  "question": {
+                    "en": "A water tank holds 600 litres. After watering the garden, 245 litres were used. How many litres remain?",
+                    "bn": "একটি জলের ট্যাঙ্কে ৬০০ লিটার জল ছিল। বাগানে ২৪৫ লিটার জল দেওয়া হলো। আর কত লিটার জল বাকি আছে?"
+                  },
+                  "expectedValue": 355.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "litres",
+                    "bn": "লিটার"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Regroup 600 as 5 hundreds, 9 tens, 10 ones.",
+                      "bn": "ধাপ ১: ৬০০-কে ৫ শতক, ৯ দশক ও ১০ এককে ভাঙো।"
+                    },
+                    {
+                      "en": "Step 2: 10 − 5 = 5, 9 − 4 = 5, 5 − 2 = 3 → 355 litres.",
+                      "bn": "ধাপ ২: ১০ − ৫ = ৫, ৯ − ৪ = ৫, ৫ − ২ = ৩ → ৩৫৫ লিটার।"
+                    }
+                  ],
+                  "latexPrompt": "600 - 245 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p2_z2_m1",
+                  "triggerMisconceptionTag": "zero_borrow_error",
+                  "question": {
+                    "en": "Mastery Check: What is 700 − 354?",
+                    "bn": "দক্ষতা যাচাই: ৭০০ − ৩৫৪ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "346",
+                        "bn": "৩৪৬"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "446",
+                        "bn": "৪৪৬"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "356",
+                        "bn": "৩৫৬"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "700 = 600 + 90 + 10. Subtract 354: 10−4=6, 9−5=4, 6−3=3 → 346.",
+                    "bn": "৭০০ = ৬০০ + ৯০ + ১০। ৩৫৪ বিয়োগ করলে ১০−৪=৬, ৯−৫=৪, ৬−৩=৩ → ৩৪৬।"
+                  },
+                  "latexPrompt": "700 - 354 = 346"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p2_word_problems",
+          "courseId": "course_primary_02_addition_subtraction",
+          "title": {
+            "en": "Everyday Money & Length Word Problems",
+            "bn": "টাকা-পয়সা ও দৈর্ঘ্যের বাস্তব সমস্যা"
+          },
+          "orderIndex": 3,
+          "lessons": [
+            {
+              "id": "lesson_p2_wp_1",
+              "moduleId": "mod_p2_word_problems",
+              "title": {
+                "en": "Market Shopping With Rupees (₹)",
+                "bn": "বাজারে কেনাকাটা ও টাকার হিসাব"
+              },
+              "conceptSummary": {
+                "en": "Read word problems carefully to spot whether you are combining costs (add) or finding change/difference (subtract).",
+                "bn": "অঙ্কের গল্প মন দিয়ে পড়ো—মোট দাম বের করতে যোগ এবং ফেরত টাকা বা পার্থক্য বের করতে বিয়োগ করতে হয়।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_w1_s1",
+                  "title": {
+                    "en": "Two-Step Market Bills",
+                    "bn": "দোকানের দুই ধাপের হিসাব"
+                  },
+                  "text": {
+                    "en": "When buying 2 items with a ₹500 note, first ADD the prices of the items to find the total bill, then SUBTRACT the bill from ₹500 to find your change!",
+                    "bn": "৫০০ টাকার নোট দিয়ে ২টি জিনিস কিনলে প্রথমে জিনিস দুটির দাম যোগ করে মোট বিল বের করো, তারপর ৫০০ থেকে মোট বিল বিয়োগ করলে ফেরত টাকা পাবে!"
+                  },
+                  "latexFormula": "\\text{Change} = \\text{Paid} - (\\text{Item 1} + \\text{Item 2})"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_w1_q1",
+                  "question": {
+                    "en": "Ananya bought a geometry box for ₹85 and a drawing book for ₹68. How much did she spend in total?",
+                    "bn": "অনন্যা ৮৫ টাকায় একটি জ্যামিতি বাক্স ও ৬৮ টাকায় একটি আঁকার খাতা কিনল। তার মোট কত টাকা খরচ হলো?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹153",
+                        "bn": "১৫৩ টাকা"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹143",
+                        "bn": "১৪৩ টাকা"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹17",
+                        "bn": "১৭ টাকা"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Carry the 1 ten from 5 + 8 = 13",
+                        "bn": "৫ + ৮ = ১৩-এর হাতের ১ যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "5 + 8 = 13 (write 3, carry 1). Tens: 1 + 8 + 6 = 15 → ₹153.",
+                        "bn": "৫ + ৮ = ১৩ (৩ বসাও, হাতে ১)। দশকে ১ + ৮ + ৬ = ১৫ → ১৫৩ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "85 + 68 = 153",
+                        "bn": "৮৫ + ৬৮ = ১৫৩"
+                      },
+                      "latexBreakdown": "85 + 68 = 153"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "Total spending needs addition",
+                        "bn": "মোট খরচ বের করতে যোগ করতে হয়"
+                      },
+                      "explanation": {
+                        "en": "85 − 68 = 17 is how much more the geometry box costs. To find total spent, add: 85 + 68 = ₹153.",
+                        "bn": "৮৫ − ৬৮ = ১৭ হলো দামের পার্থক্য। মোট খরচ বের করতে যোগ করো: ৮৫ + ৬৮ = ১৫৩ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "Total = 85 + 68",
+                        "bn": "মোট = ৮৫ + ৬৮"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! ₹85 + ₹68 = ₹153.",
+                    "bn": "একদম ঠিক! ৮৫ + ৬৮ = ১৫৩ টাকা।"
+                  },
+                  "latexPrompt": "85 + 68 = 153"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_w1_q2",
+                  "question": {
+                    "en": "Ravi has ₹240. His sister Soma has ₹75 MORE than Ravi. How much money does Soma have?",
+                    "bn": "রবির কাছে ২৪০ টাকা আছে। তার দিদি সোমার কাছে রবির চেয়ে ৭৫ টাকা বেশি আছে। সোমার কাছে কত টাকা আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹315",
+                        "bn": "৩১৫ টাকা"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹165",
+                        "bn": "১৬৫ টাকা"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹215",
+                        "bn": "২১৫ টাকা"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "'More than' means Soma has a larger amount—add!",
+                        "bn": "'বেশি আছে' মানে সোমার টাকা বেশি—যোগ করো!"
+                      },
+                      "explanation": {
+                        "en": "240 − 75 = 165 would mean Soma has LESS than Ravi. Since she has ₹75 more, add: 240 + 75 = ₹315.",
+                        "bn": "২৪০ − ৭৫ = ১৬৫ হলে সোমার টাকা কম হতো। যেহেতু ৭৫ টাকা বেশি আছে, তাই যোগ করো: ২৪০ + ৭৫ = ৩১৫ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "240 + 75 = 315",
+                        "bn": "২৪০ + ৭৫ = ৩১৫"
+                      },
+                      "latexBreakdown": "240 + 75 = 315"
+                    },
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Carry 1 hundred from 4 + 7 = 11 tens",
+                        "bn": "৪ + ৭ = ১১ দশকের হাতের ১ শতকে যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "Ones: 0 + 5 = 5. Tens: 4 + 7 = 11 (write 1, carry 1). Hundreds: 1 + 2 = 3 → ₹315.",
+                        "bn": "এককে ০ + ৫ = ৫। দশকে ৪ + ৭ = ১১ (১ বসাও, হাতে ১)। শতকে ১ + ২ = ৩ → ৩১৫ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "240 + 75 = 315",
+                        "bn": "২৪০ + ৭৫ = ৩১৫"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! ₹240 + ₹75 = ₹315.",
+                    "bn": "খুব ভালো! ২৪০ + ৭৫ = ৩১৫ টাকা।"
+                  },
+                  "latexPrompt": "240 + 75 = 315"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_w1_q3",
+                  "question": {
+                    "en": "Mother bought mangoes for ₹160 and apples for ₹140. She gave the fruit seller a ₹500 note. How much change did she get back?",
+                    "bn": "মা ১৬০ টাকার আম ও ১৪০ টাকার আপেল কিনলেন। তিনি ফলওয়ালাকে ৫০০ টাকার একটি নোট দিলেন। তিনি কত টাকা ফেরত পেলেন?"
+                  },
+                  "expectedValue": 200.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "₹",
+                    "bn": "টাকা"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Add the cost of fruits: 160 + 140 = ₹300.",
+                      "bn": "ধাপ ১: ফলের মোট দাম যোগ করো: ১৬০ + ১৪০ = ৩০০ টাকা।"
+                    },
+                    {
+                      "en": "Step 2: Subtract from ₹500: 500 − 300 = ₹200.",
+                      "bn": "ধাপ ২: ৫০০ থেকে বিয়োগ করো: ৫০০ − ৩০০ = ২০০ টাকা।"
+                    }
+                  ],
+                  "latexPrompt": "500 - (160 + 140) = ?"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_w1_q4",
+                  "question": {
+                    "en": "A school bag costs ₹325 and a tiffin box costs ₹145. How much do both items cost together?",
+                    "bn": "একটি স্কুল ব্যাগের দাম ৩২৫ টাকা ও একটি টিফিন বক্সের দাম ১৪৫ টাকা। দুটোর মোট দাম কত?"
+                  },
+                  "expectedValue": 470.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "₹",
+                    "bn": "টাকা"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Ones: 5 + 5 = 10 (write 0, carry 1).",
+                      "bn": "ধাপ ১: এককে ৫ + ৫ = ১০ (০ বসাও, হাতে ১)।"
+                    },
+                    {
+                      "en": "Step 2: Tens: 1 + 2 + 4 = 7. Hundreds: 3 + 1 = 4 → ₹470.",
+                      "bn": "ধাপ ২: দশকে ১ + ২ + ৪ = ৭। শতকে ৩ + ১ = ৪ → ৪৭০ টাকা।"
+                    }
+                  ],
+                  "latexPrompt": "325 + 145 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p2_wp_2",
+              "moduleId": "mod_p2_word_problems",
+              "title": {
+                "en": "Distance & Length Word Problems (km, m, cm)",
+                "bn": "দূরত্ব ও দৈর্ঘ্যের সমস্যা (কিমি, মি, সেমি)"
+              },
+              "conceptSummary": {
+                "en": "Always check units (km, m, cm) before adding or subtracting lengths. Remember: 1 m = 100 cm and 1 km = 1000 m.",
+                "bn": "দৈর্ঘ্য যোগ বা বিয়োগ করার আগে একক (কিমি, মি, সেমি) মিলিয়ে নাও। মনে রেখো: ১ মিটার = ১০০ সেমি এবং ১ কিমি = ১০০০ মিটার।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p2_w2_s1",
+                  "title": {
+                    "en": "Matching Units Before Calculating",
+                    "bn": "হিসাবের আগে একক মেলানো"
+                  },
+                  "text": {
+                    "en": "A ribbon is 1 m long, and you cut off 35 cm. Convert 1 m to 100 cm first! Now both are in cm: 100 cm − 35 cm = 65 cm left.",
+                    "bn": "১ মিটার লম্বা ফিতে থেকে ৩৫ সেমি কেটে নিলে প্রথমে ১ মিটারকে ১০০ সেমি করে নাও! এবার দুটোই সেমি: ১০০ সেমি − ৩৫ সেমি = ৬৫ সেমি বাকি।"
+                  },
+                  "latexFormula": "1\\text{ m} - 35\\text{ cm} = 100\\text{ cm} - 35\\text{ cm} = 65\\text{ cm}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_w2_q1",
+                  "question": {
+                    "en": "A bus travels 145 km from Bardhaman to Kolkata and then 68 km further. What is the total distance travelled?",
+                    "bn": "একটি বাস বর্ধমান থেকে কলকাতা ১৪৫ কিমি গেল এবং সেখান থেকে আরও ৬৮ কিমি গেল। বাসটি মোট কত কিমি পথ গেল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "213 km",
+                        "bn": "২১৩ কিমি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "203 km",
+                        "bn": "২০৩ কিমি"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "77 km",
+                        "bn": "৭৭ কিমি"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Carry 1 from 5 + 8 = 13 into Tens",
+                        "bn": "৫ + ৮ = ১৩-এর হাতের ১ দশকে যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "5 + 8 = 13 (write 3, carry 1). Tens: 1 + 4 + 6 = 11 (write 1, carry 1). Hundreds: 1 + 1 = 2 → 213 km.",
+                        "bn": "৫ + ৮ = ১৩ (৩ বসাও, হাতে ১)। দশকে ১ + ৪ + ৬ = ১১ (১ বসাও, হাতে ১)। শতকে ১ + ১ = ২ → ২১৩ কিমি।"
+                      },
+                      "visualCue": {
+                        "en": "145 + 68 = 213",
+                        "bn": "১৪৫ + ৬৮ = ২১৩"
+                      },
+                      "latexBreakdown": "145 + 68 = 213"
+                    },
+                    "word_problem_operation_swap": {
+                      "title": {
+                        "en": "Total distance needs addition",
+                        "bn": "মোট দূরত্ব বের করতে যোগ করতে হবে"
+                      },
+                      "explanation": {
+                        "en": "Add both parts of the journey: 145 + 68 = 213 km.",
+                        "bn": "যাত্রার দুটি অংশ যোগ করো: ১৪৫ + ৬৮ = ২১৩ কিমি।"
+                      },
+                      "visualCue": {
+                        "en": "145 + 68 = 213",
+                        "bn": "১৪৫ + ৬৮ = ২১৩"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 145 km + 68 km = 213 km.",
+                    "bn": "খুব ভালো! ১৪৫ কিমি + ৬৮ কিমি = ২১৩ কিমি।"
+                  },
+                  "latexPrompt": "145 + 68 = 213"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p2_w2_q2",
+                  "question": {
+                    "en": "A rope is 1 m long. Sayan cuts off 42 cm to tie a parcel. How much rope is left?",
+                    "bn": "একটি দড়ি ১ মিটার লম্বা। সায়ন একটি পার্সেল বাঁধতে ৪২ সেমি কেটে নিল। আর কত সেমি দড়ি বাকি আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "58 cm",
+                        "bn": "৫৮ সেমি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "41 cm",
+                        "bn": "৪১ সেমি"
+                      },
+                      "misconceptionTag": "unit_mismatch_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "68 cm",
+                        "bn": "৬৮ সেমি"
+                      },
+                      "misconceptionTag": "zero_borrow_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "unit_mismatch_error": {
+                      "title": {
+                        "en": "Convert 1 m to 100 cm before subtracting!",
+                        "bn": "বিয়োগের আগে ১ মিটারকে ১০০ সেমি করে নাও!"
+                      },
+                      "explanation": {
+                        "en": "Do not do 42 − 1 = 41! 1 m equals 100 cm, so subtract: 100 − 42 = 58 cm.",
+                        "bn": "৪২ − ১ = ৪১ করলে ভুল হবে! ১ মিটার মানে ১০০ সেমি, তাই বিয়োগ করো: ১০০ − ৪২ = ৫৮ সেমি।"
+                      },
+                      "visualCue": {
+                        "en": "1 m = 100 cm → 100 − 42 = 58",
+                        "bn": "১ মি = ১০০ সেমি → ১০০ − ৪২ = ৫৮"
+                      },
+                      "latexBreakdown": "100 - 42 = 58"
+                    },
+                    "zero_borrow_error": {
+                      "title": {
+                        "en": "Regroup 100 as 9 tens and 10 ones",
+                        "bn": "১০০-কে ৯ দশক ও ১০ এককে ভাঙো"
+                      },
+                      "explanation": {
+                        "en": "10 − 2 = 8 and 9 − 4 = 5 (not 10 − 4 = 6). So 100 − 42 = 58 cm.",
+                        "bn": "১০ − ২ = ৮ এবং ৯ − ৪ = ৫ (১০ − ৪ = ৬ নয়)। তাই ১০০ − ৪২ = ৫৮ সেমি।"
+                      },
+                      "visualCue": {
+                        "en": "58 + 42 = 100",
+                        "bn": "৫৮ + ৪২ = ১০০"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 100 cm − 42 cm = 58 cm.",
+                    "bn": "একদম ঠিক! ১০০ সেমি − ৪২ সেমি = ৫৮ সেমি।"
+                  },
+                  "latexPrompt": "100 - 42 = 58"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p2_w2_q3",
+                  "question": {
+                    "en": "Riya's house is 850 m from her school. She has already walked 375 m. How many metres more must she walk?",
+                    "bn": "রিয়ার বাড়ি থেকে স্কুলের দূরত্ব ৮৫০ মিটার। সে ইতিমধ্যেই ৩৭৫ মিটার হেঁটেছে। তাকে আর কত মিটার হাঁটতে হবে?"
+                  },
+                  "expectedValue": 475.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "m",
+                    "bn": "মিটার"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Subtract walked distance from total distance: 850 − 375.",
+                      "bn": "ধাপ ১: মোট দূরত্ব থেকে হাঁটা দূরত্ব বিয়োগ করো: ৮৫০ − ৩৭৫।"
+                    },
+                    {
+                      "en": "Step 2: 10 − 5 = 5, 14 − 7 = 7, 7 − 3 = 4 → 475 m.",
+                      "bn": "ধাপ ২: ১০ − ৫ = ৫, ১৪ − ৭ = ৭, ৭ − ৩ = ৪ → ৪৭৫ মিটার।"
+                    }
+                  ],
+                  "latexPrompt": "850 - 375 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p2_w2_m1",
+                  "triggerMisconceptionTag": "word_problem_operation_swap",
+                  "question": {
+                    "en": "Mastery Check: A shopkeeper had 250 kg of rice. He sold 118 kg in a day. How much rice is left?",
+                    "bn": "দক্ষতা যাচাই: একজন দোকানদারের কাছে ২৫০ কেজি চাল ছিল। তিনি একদিনে ১১৮ কেজি বিক্রি করলেন। আর কত কেজি চাল বাকি রইল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "132 kg",
+                        "bn": "১৩২ কেজি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "368 kg",
+                        "bn": "৩৬৮ কেজি"
+                      },
+                      "misconceptionTag": "word_problem_operation_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "142 kg",
+                        "bn": "১৪২ কেজি"
+                      },
+                      "misconceptionTag": "borrow_not_decremented"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "'Left' means subtract: 250 − 118 = 132 kg (check: 132 + 118 = 250).",
+                    "bn": "'বাকি রইল' মানে বিয়োগ: ২৫০ − ১১৮ = ১৩২ কেজি (যাচাই: ১৩২ + ১১৮ = ২৫০)।"
+                  },
+                  "latexPrompt": "250 - 118 = 132"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1976 @@
+{
+  "packId": "ganitsetu_primary_03_multiplication_division_v1",
+  "schemaVersion": 2,
+  "updatedEpochMs": 1765950000000,
+  "courses": [
+    {
+      "id": "course_primary_03_multiplication_division",
+      "title": {
+        "en": "Multiplication & Division Mastery (Classes 1–5)",
+        "bn": "গুণ ও ভাগের দক্ষতা (শ্রেণি ১–৫)"
+      },
+      "subtitle": {
+        "en": "Learn tables (2–12), multi-digit multiplication, equal sharing, and division with remainders using everyday stories.",
+        "bn": "নামতা (২–১২), বহু-অঙ্কের গুণ, সমান ভাগে বণ্টন এবং ভাগশেষসহ ভাগের অঙ্ক দৈনন্দিন গল্পের মাধ্যমে শেখো।"
+      },
+      "tier": "FOUNDATIONAL",
+      "domain": {
+        "en": "Arithmetic",
+        "bn": "পাটিগণিত"
+      },
+      "accentTag": "teal_multiply",
+      "estimatedMinutes": 60,
+      "modules": [
+        {
+          "id": "mod_p3_tables",
+          "courseId": "course_primary_03_multiplication_division",
+          "title": {
+            "en": "Multiplication as Repeated Addition & Tables (2–12)",
+            "bn": "পুনঃপুন যোগ হিসেবে গুণ ও নামতা (২–১২)"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_p3_tbl_1",
+              "moduleId": "mod_p3_tables",
+              "title": {
+                "en": "Equal Groups & The Zero/One Rules",
+                "bn": "সমান দল এবং শূন্য ও একের নিয়ম"
+              },
+              "conceptSummary": {
+                "en": "Multiplication is fast addition of equal groups. Any number times 1 stays itself, and any number times 0 is always 0!",
+                "bn": "গুণ হলো সমান দলের দ্রুত যোগ। যেকোনো সংখ্যাকে ১ দিয়ে গুণ করলে সংখ্যাটি একই থাকে, আর ০ দিয়ে গুণ করলে সবসময় ০ হয়!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_t1_s1",
+                  "title": {
+                    "en": "Groups of Laddoos & Empty Plates",
+                    "bn": "লাড্ডুর প্লেট ও খালি প্লেটের নিয়ম"
+                  },
+                  "text": {
+                    "en": "4 plates with 6 laddoos each means 6 + 6 + 6 + 6 = 4 × 6 = 24 laddoos. What if there are 7 plates with 0 laddoos on each? 0 + 0 + ... + 0 = 7 × 0 = 0! Multiplying by 0 always gives 0.",
+                    "bn": "৪টি প্লেটে ৬টি করে লাড্ডু থাকলে মোট ৬ + ৬ + ৬ + ৬ = ৪ × ৬ = ২৪টি লাড্ডু। আর ৭টি প্লেটে ০টি করে লাড্ডু থাকলে ৭ × ০ = ০! ০ দিয়ে যেকোনো সংখ্যাকে গুণ করলে সবসময় ০ হয়।"
+                  },
+                  "latexFormula": "4 \\times 6 = 24, \\quad 7 \\times 0 = 0, \\quad 7 \\times 1 = 7"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_t1_q1",
+                  "question": {
+                    "en": "What is 8 × 0?",
+                    "bn": "৮ × ০ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "0",
+                        "bn": "০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "8",
+                        "bn": "৮"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "80",
+                        "bn": "৮০"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_property_confusion": {
+                      "title": {
+                        "en": "Any number multiplied by 0 is ALWAYS 0!",
+                        "bn": "যেকোনো সংখ্যাকে ০ দিয়ে গুণ করলে সবসময় ০ হয়!"
+                      },
+                      "explanation": {
+                        "en": "8 + 0 = 8 (addition), and 8 × 10 = 80. Here we have 8 groups of 0, which is 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 = 0!",
+                        "bn": "৮ + ০ = ৮ (যোগ), আর ৮ × ১০ = ৮০। কিন্তু এখানে ৮টি দলে ০টি করে জিনিস আছে, তাই ৮ × ০ = ০!"
+                      },
+                      "visualCue": {
+                        "en": "8 × 0 = 0 (not 8 + 0)",
+                        "bn": "৮ × ০ = ০ (৮ + ০ নয়)"
+                      },
+                      "latexBreakdown": "8 \\times 0 = 0"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 8 groups of nothing is still 0.",
+                    "bn": "একদম ঠিক! ৮টি খালি দলে মোট ০টি জিনিস থাকে।"
+                  },
+                  "latexPrompt": "8 \\times 0 = 0"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_t1_q2",
+                  "question": {
+                    "en": "A notebook costs ₹12. How much do 6 notebooks cost?",
+                    "bn": "একটি খাতার দাম ১২ টাকা। ৬টি খাতার দাম কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹72",
+                        "bn": "৭২ টাকা"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹18",
+                        "bn": "১৮ টাকা"
+                      },
+                      "misconceptionTag": "multiply_instead_of_add"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹60",
+                        "bn": "৬০ টাকা"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "multiply_instead_of_add": {
+                      "title": {
+                        "en": "Multiply 12 by 6 instead of adding 12 + 6",
+                        "bn": "১২ + ৬ যোগ নয়, ১২-কে ৬ দিয়ে গুণ করো"
+                      },
+                      "explanation": {
+                        "en": "12 + 6 = 18 adds the price and the count of notebooks! Since each of the 6 notebooks costs ₹12, multiply: 12 × 6 = ₹72.",
+                        "bn": "১২ + ৬ = ১৮ করলে দাম আর খাতার সংখ্যা যোগ হয়ে যায়! প্রতিটি খাতা ১২ টাকা বলে ৬টি খাতার দাম ১২ × ৬ = ৭২ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "12 + 12 + 12 + 12 + 12 + 12 = 72",
+                        "bn": "৬ বার ১২ যোগ করলে ৭২ হয়"
+                      },
+                      "latexBreakdown": "12 \\times 6 = 72"
+                    },
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "12 × 5 = 60, add one more 12 for 12 × 6",
+                        "bn": "১২ × ৫ = ৬০, এর সাথে আরও একটি ১২ যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "5 notebooks cost ₹60. For 6 notebooks, add ₹12 more: 60 + 12 = ₹72.",
+                        "bn": "৫টি খাতার দাম ৬০ টাকা। ৬টি খাতার জন্য আরও ১২ টাকা যোগ করো: ৬০ + ১২ = ৭২ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "60 + 12 = 72",
+                        "bn": "৬০ + ১২ = ৭২"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 12 × 6 = ₹72.",
+                    "bn": "দারুণ! ১২ × ৬ = ৭২ টাকা।"
+                  },
+                  "latexPrompt": "12 \\times 6 = 72"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_t1_q3",
+                  "question": {
+                    "en": "Mitu has 5 red pencils and 7 blue pencils in her pouch. How many pencils does she have in total?",
+                    "bn": "মিতুর পেন্সিল বক্সে ৫টি লাল পেন্সিল ও ৭টি নীল পেন্সিল আছে। তার কাছে মোট কয়টি পেন্সিল আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "12",
+                        "bn": "১২"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "35",
+                        "bn": "৩৫"
+                      },
+                      "misconceptionTag": "multiply_instead_of_add"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "2",
+                        "bn": "২"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "multiply_instead_of_add": {
+                      "title": {
+                        "en": "These are two different groups, not 5 groups of 7—add them!",
+                        "bn": "এখানে ৫টি দলে ৭টি করে নেই—দুটি আলাদা দল যোগ করতে হবে!"
+                      },
+                      "explanation": {
+                        "en": "5 × 7 = 35 would be for 5 pouches with 7 pencils each. Here Mitu just has 5 red + 7 blue = 12 pencils!",
+                        "bn": "৫টি বক্সে ৭টি করে পেন্সিল থাকলে ৫ × ৭ = ৩৫ হতো। এখানে ৫টি লাল আর ৭টি নীল পেন্সিল আছে, তাই যোগ করো: ৫ + ৭ = ১২টি!"
+                      },
+                      "visualCue": {
+                        "en": "5 + 7 = 12 (Add, don't multiply)",
+                        "bn": "৫ + ৭ = ১২ (যোগ হবে, গুণ নয়)"
+                      },
+                      "latexBreakdown": "5 + 7 = 12"
+                    },
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "Combine both colours by adding",
+                        "bn": "দুই রঙের পেন্সিল একসাথে যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "7 − 5 = 2 is how many more blue pencils she has. Total pencils = 5 + 7 = 12.",
+                        "bn": "৭ − ৫ = ২ হলো পার্থক্য। মোট পেন্সিল = ৫ + ৭ = ১২টি।"
+                      },
+                      "visualCue": {
+                        "en": "5 + 7 = 12",
+                        "bn": "৫ + ৭ = ১২"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Smart catch! Combining 5 red and 7 blue pencils is addition: 5 + 7 = 12.",
+                    "bn": "খুব বুদ্ধিমানের মতো ধরেছ! ৫টি লাল ও ৭টি নীল পেন্সিল মিলে ৫ + ৭ = ১২টি।"
+                  },
+                  "latexPrompt": "5 + 7 = 12"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_t1_q4",
+                  "question": {
+                    "en": "There are 9 rows of mango saplings with 8 saplings in each row. How many saplings are there in total?",
+                    "bn": "বাগানে ৯টি সারিতে প্রতিটি সারিতে ৮টি করে আমের চারা গাছ আছে। মোট কয়টি চারা গাছ আছে?"
+                  },
+                  "expectedValue": 72.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "saplings",
+                    "bn": "টি চারা গাছ"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 9 equal rows of 8 means 9 × 8.",
+                      "bn": "ধাপ ১: ৯টি সমান সারিতে ৮টি করে গাছ মানে ৯ × ৮।"
+                    },
+                    {
+                      "en": "Step 2: 9 × 8 = 72 saplings.",
+                      "bn": "ধাপ ২: ৯ × ৮ = ৭২টি চারা গাছ।"
+                    }
+                  ],
+                  "latexPrompt": "9 \\times 8 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p3_tbl_2",
+              "moduleId": "mod_p3_tables",
+              "title": {
+                "en": "Tricky Tables (7, 8, 9, 11, 12)",
+                "bn": "কঠিন নামতা সহজে মনে রাখা (৭, ৮, ৯, ১১, ১২)"
+              },
+              "conceptSummary": {
+                "en": "Break harder tables into friendly tens and ones: for example, 12 × 7 = (10 × 7) + (2 × 7) = 70 + 14 = 84!",
+                "bn": "বড় নামতা সহজ করতে সংখ্যা ভেঙে নাও: যেমন ১২ × ৭ = (১০ × ৭) + (২ × ৭) = ৭০ + ১৪ = ৮৪!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_t2_s1",
+                  "title": {
+                    "en": "Split & Multiply Trick for 11 and 12",
+                    "bn": "১১ ও ১২-এর নামতা ভেঙে করার কৌশল"
+                  },
+                  "text": {
+                    "en": "Need 12 × 8? Split 12 into 10 + 2: 10 × 8 = 80 and 2 × 8 = 16. Add them: 80 + 16 = 96! You never get stuck on tables again.",
+                    "bn": "১২ × ৮ করতে হবে? ১২-কে ১০ + ২ ভাগে ভাঙো: ১০ × ৮ = ৮০ আর ২ × ৮ = ১৬। যোগ করো: ৮০ + ১৬ = ৯৬! এভাবে যেকোনো নামতা চটপট করা যায়।"
+                  },
+                  "latexFormula": "12 \\times 8 = (10 \\times 8) + (2 \\times 8) = 80 + 16 = 96"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_t2_q1",
+                  "question": {
+                    "en": "What is 7 × 8?",
+                    "bn": "৭ × ৮ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "56",
+                        "bn": "৫৬"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "48",
+                        "bn": "৪৮"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "54",
+                        "bn": "৫৪"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "15",
+                        "bn": "১৫"
+                      },
+                      "misconceptionTag": "multiply_instead_of_add"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "Remember the rhythmic rhyme: 5, 6 = 7 × 8!",
+                        "bn": "মনে রাখার সহজ ছন্দ: ৫, ৬ = ৭ × ৮ (৫৬)!"
+                      },
+                      "explanation": {
+                        "en": "6 × 8 = 48 and 6 × 9 = 54. For 7 × 8, add one more 8 to 48: 48 + 8 = 56!",
+                        "bn": "৬ × ৮ = ৪৮ আর ৬ × ৯ = ৫৪। ৭ × ৮ পেতে ৪৮-এর সাথে আরও একটি ৮ যোগ করো: ৪৮ + ৮ = ৫৬!"
+                      },
+                      "visualCue": {
+                        "en": "48 + 8 = 56",
+                        "bn": "৪৮ + ৮ = ৫৬"
+                      },
+                      "latexBreakdown": "7 \\times 8 = 56"
+                    },
+                    "multiply_instead_of_add": {
+                      "title": {
+                        "en": "Multiply, don't add 7 + 8",
+                        "bn": "৭ + ৮ যোগ নয়, গুণ করো"
+                      },
+                      "explanation": {
+                        "en": "7 + 8 = 15, but 7 × 8 means 7 groups of 8 = 56.",
+                        "bn": "৭ + ৮ = ১৫, কিন্তু ৭ × ৮ মানে ৭টি ৮-এর দল = ৫৬।"
+                      },
+                      "visualCue": {
+                        "en": "7 × 8 = 56",
+                        "bn": "৭ × ৮ = ৫৬"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Right! 7 × 8 = 56.",
+                    "bn": "একদম ঠিক! ৭ × ৮ = ৫৬।"
+                  },
+                  "latexPrompt": "7 \\times 8 = 56"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_t2_q2",
+                  "question": {
+                    "en": "What is 11 × 9?",
+                    "bn": "১১ × ৯ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "99",
+                        "bn": "৯৯"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "20",
+                        "bn": "২০"
+                      },
+                      "misconceptionTag": "multiply_instead_of_add"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "88",
+                        "bn": "৮৮"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "multiply_instead_of_add": {
+                      "title": {
+                        "en": "Multiply 11 by 9 instead of adding",
+                        "bn": "যোগ নয়, ১১-কে ৯ দিয়ে গুণ করো"
+                      },
+                      "explanation": {
+                        "en": "11 + 9 = 20, while 11 × 9 = (10 × 9) + (1 × 9) = 90 + 9 = 99.",
+                        "bn": "১১ + ৯ = ২০, কিন্তু ১১ × ৯ = (১০ × ৯) + (১ × ৯) = ৯০ + ৯ = ৯৯।"
+                      },
+                      "visualCue": {
+                        "en": "90 + 9 = 99",
+                        "bn": "৯০ + ৯ = ৯৯"
+                      },
+                      "latexBreakdown": "11 \\times 9 = 99"
+                    },
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "11 × 8 = 88, so 11 × 9 is 11 more",
+                        "bn": "১১ × ৮ = ৮৮, তাই ১১ × ৯ আরও ১১ বেশি"
+                      },
+                      "explanation": {
+                        "en": "Add 11 to 88: 88 + 11 = 99.",
+                        "bn": "৮৮-এর সাথে ১১ যোগ করো: ৮৮ + ১১ = ৯৯।"
+                      },
+                      "visualCue": {
+                        "en": "88 + 11 = 99",
+                        "bn": "৮৮ + ১১ = ৯৯"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 11 × 9 = 99.",
+                    "bn": "দারুণ! ১১ × ৯ = ৯৯।"
+                  },
+                  "latexPrompt": "11 \\times 9 = 99"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_t2_q3",
+                  "question": {
+                    "en": "Calculate 12 × 9.",
+                    "bn": "গুণ করো: ১২ × ৯।"
+                  },
+                  "expectedValue": 108.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Split 12 into 10 + 2: 10 × 9 = 90 and 2 × 9 = 18.",
+                      "bn": "ধাপ ১: ১২-কে ১০ + ২ ভাগে ভাঙো: ১০ × ৯ = ৯০ এবং ২ × ৯ = ১৮।"
+                    },
+                    {
+                      "en": "Step 2: Add them: 90 + 18 = 108.",
+                      "bn": "ধাপ ২: যোগ করো: ৯০ + ১৮ = ১০৮।"
+                    }
+                  ],
+                  "latexPrompt": "12 \\times 9 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p3_t2_m1",
+                  "triggerMisconceptionTag": "zero_property_confusion",
+                  "question": {
+                    "en": "Mastery Check: What is 15 × 0 + 5?",
+                    "bn": "দক্ষতা যাচাই: (১৫ × ০) + ৫ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "5",
+                        "bn": "৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "20",
+                        "bn": "২০"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "0",
+                        "bn": "০"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "First, 15 × 0 = 0. Then 0 + 5 = 5!",
+                    "bn": "প্রথমে ১৫ × ০ = ০। তারপর ০ + ৫ = ৫!"
+                  },
+                  "latexPrompt": "(15 \\times 0) + 5 = 0 + 5 = 5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p3_multi_digit",
+          "courseId": "course_primary_03_multiplication_division",
+          "title": {
+            "en": "Multi-Digit Multiplication",
+            "bn": "বহু-অঙ্কের গুণ"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_p3_md_1",
+              "moduleId": "mod_p3_multi_digit",
+              "title": {
+                "en": "2-Digit & 3-Digit by 1-Digit Multiplication",
+                "bn": "দুই ও তিন অঙ্কের সংখ্যাকে এক অঙ্ক দিয়ে গুণ"
+              },
+              "conceptSummary": {
+                "en": "Multiply the Ones first, carry the tens, then multiply the Tens BEFORE adding the carried digit!",
+                "bn": "আগে এককের অঙ্ক গুণ করে হাতের সংখ্যা রাখো, তারপর দশকের অঙ্ক গুণ করে শেষে হাতের সংখ্যা যোগ করো!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_m1_s1",
+                  "title": {
+                    "en": "Multiply First, Add Carry Second!",
+                    "bn": "আগে গুণ, তারপর হাতের সংখ্যা যোগ!"
+                  },
+                  "text": {
+                    "en": "For 36 × 4: Ones: 6 × 4 = 24 (write 4, carry 2). Now for Tens, multiply 3 × 4 = 12 FIRST, then add the carry 2: 12 + 2 = 14 → 144! Never add 2 to 3 before multiplying!",
+                    "bn": "৩৬ × ৪ করতে এককে ৬ × ৪ = ২৪ (৪ বসাও, হাতে ২)। এবার দশকে আগে ৩ × ৪ = ১২ গুণ করো, তারপর হাতের ২ যোগ করো: ১২ + ২ = ১৪ → ১৪৪! গুণের আগেই ৩ + ২ করে ফেলো না!"
+                  },
+                  "latexFormula": "36 \\times 4 = (30 \\times 4) + (6 \\times 4) = 120 + 24 = 144"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_m1_q1",
+                  "question": {
+                    "en": "Calculate: 47 × 3 = ?",
+                    "bn": "গুণ করো: ৪৭ × ৩ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "141",
+                        "bn": "১৪১"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "121",
+                        "bn": "১২১"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "181",
+                        "bn": "১৮১"
+                      },
+                      "misconceptionTag": "carry_before_multiply_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Don't forget to add the carried 2!",
+                        "bn": "হাতের ২ যোগ করতে ভুলে গেছ!"
+                      },
+                      "explanation": {
+                        "en": "7 × 3 = 21 (write 1, carry 2). Next, 4 × 3 = 12, plus carry 2 = 14 → 141.",
+                        "bn": "৭ × ৩ = ২১ (১ বসাও, হাতে ২)। এরপর ৪ × ৩ = ১২, তার সাথে হাতের ২ যোগ করলে ১৪ → ১৪১।"
+                      },
+                      "visualCue": {
+                        "en": "12 + 2 = 14 → 141",
+                        "bn": "১২ + ২ = ১৪ → ১৪১"
+                      },
+                      "latexBreakdown": "47 \\times 3 = 141"
+                    },
+                    "carry_before_multiply_error": {
+                      "title": {
+                        "en": "Multiply 4 × 3 BEFORE adding the carry 2!",
+                        "bn": "হাতের ২ যোগ করার আগে ৪ × ৩ গুণ করো!"
+                      },
+                      "explanation": {
+                        "en": "Adding 4 + 2 = 6 and then 6 × 3 = 18 gives 181 (wrong!). Always multiply first: 4 × 3 = 12, then add 2 → 141.",
+                        "bn": "৪ + ২ = ৬ করে ৬ × ৩ = ১৮ করলে ১৮১ হয় (ভুল!)। সবসময় আগে গুণ করো: ৪ × ৩ = ১২, তারপর ২ যোগ করো → ১৪১।"
+                      },
+                      "visualCue": {
+                        "en": "(4 × 3) + 2 = 14",
+                        "bn": "(৪ × ৩) + ২ = ১৪"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 47 × 3 = 141.",
+                    "bn": "খুব ভালো! ৪৭ × ৩ = ১৪১।"
+                  },
+                  "latexPrompt": "47 \\times 3 = 141"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_m1_q2",
+                  "question": {
+                    "en": "Each box holds 105 crayons. How many crayons are in 4 boxes?",
+                    "bn": "একটি বাক্সে ১০৫টি রঙপেন্সিল আছে। ৪টি বাক্সে মোট কয়টি রঙপেন্সিল আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "420",
+                        "bn": "৪২০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "4020",
+                        "bn": "৪০২০"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "400",
+                        "bn": "৪০০"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_property_confusion": {
+                      "title": {
+                        "en": "0 × 4 = 0, then add the carry 2!",
+                        "bn": "০ × ৪ = ০, তারপর হাতের ২ যোগ করে দশকে বসাও!"
+                      },
+                      "explanation": {
+                        "en": "5 × 4 = 20 (write 0, carry 2). Tens: 0 × 4 = 0, plus carry 2 = 2. Hundreds: 1 × 4 = 4 → 420.",
+                        "bn": "৫ × ৪ = ২০ (০ বসাও, হাতে ২)। দশকে ০ × ৪ = ০, তার সাথে হাতের ২ যোগ করলে ২। শতকে ১ × ৪ = ৪ → ৪২০।"
+                      },
+                      "visualCue": {
+                        "en": "400 + 20 = 420",
+                        "bn": "৪০০ + ২০ = ৪২০"
+                      },
+                      "latexBreakdown": "105 \\times 4 = 420"
+                    },
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Include 5 × 4 = 20 in the total",
+                        "bn": "৫ × ৪ = ২০-কে মোট যোগফলে ধরো"
+                      },
+                      "explanation": {
+                        "en": "100 × 4 = 400 and 5 × 4 = 20, so 400 + 20 = 420 crayons.",
+                        "bn": "১০০ × ৪ = ৪০০ এবং ৫ × ৪ = ২০, তাই ৪০০ + ২০ = ৪২০টি রঙপেন্সিল।"
+                      },
+                      "visualCue": {
+                        "en": "400 + 20 = 420",
+                        "bn": "৪০০ + ২০ = ৪২০"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 105 × 4 = 420 crayons.",
+                    "bn": "দারুণ! ১০৫ × ৪ = ৪২০টি রঙপেন্সিল।"
+                  },
+                  "latexPrompt": "105 \\times 4 = 420"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_m1_q3",
+                  "question": {
+                    "en": "Multiply: 64 × 5.",
+                    "bn": "গুণ করো: ৬৪ × ৫।"
+                  },
+                  "expectedValue": 320.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 4 × 5 = 20 (write 0, carry 2).",
+                      "bn": "ধাপ ১: ৪ × ৫ = ২০ (০ বসাও, হাতে ২)।"
+                    },
+                    {
+                      "en": "Step 2: 6 × 5 = 30, plus carry 2 = 32 → 320.",
+                      "bn": "ধাপ ২: ৬ × ৫ = ৩০, তার সাথে হাতের ২ যোগ করলে ৩২ → ৩২০।"
+                    }
+                  ],
+                  "latexPrompt": "64 \\times 5 = ?"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_m1_q4",
+                  "question": {
+                    "en": "Calculate: 58 × 6 = ?",
+                    "bn": "গুণ করো: ৫৮ × ৬ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "348",
+                        "bn": "৩৪৮"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "308",
+                        "bn": "৩০৮"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "548",
+                        "bn": "৫৪৮"
+                      },
+                      "misconceptionTag": "carry_before_multiply_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Add the carried 4 from 8 × 6 = 48",
+                        "bn": "৮ × ৬ = ৪৮-এর হাতের ৪ যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "8 × 6 = 48 (write 8, carry 4). Then 5 × 6 = 30, plus carry 4 = 34 → 348.",
+                        "bn": "৮ × ৬ = ৪৮ (৮ বসাও, হাতে ৪)। এরপর ৫ × ৬ = ৩০, তার সাথে হাতের ৪ যোগ করলে ৩৪ → ৩৪৮।"
+                      },
+                      "visualCue": {
+                        "en": "30 + 4 = 34 → 348",
+                        "bn": "৩০ + ৪ = ৩৪ → ৩৪৮"
+                      },
+                      "latexBreakdown": "58 \\times 6 = 348"
+                    },
+                    "carry_before_multiply_error": {
+                      "title": {
+                        "en": "Multiply 5 × 6 FIRST, then add 4!",
+                        "bn": "আগে ৫ × ৬ গুণ করো, তারপর হাতের ৪ যোগ করো!"
+                      },
+                      "explanation": {
+                        "en": "Adding 5 + 4 = 9 and then 9 × 6 = 54 gives 548 (wrong!). Multiply first: 5 × 6 = 30, then 30 + 4 = 34 → 348.",
+                        "bn": "৫ + ৪ = ৯ করে ৯ × ৬ = ৫৪ করলে ৫৪৮ হয় (ভুল!)। আগে গুণ করো: ৫ × ৬ = ৩০, তারপর ৩০ + ৪ = ৩৪ → ৩৪৮।"
+                      },
+                      "visualCue": {
+                        "en": "(5 × 6) + 4 = 34",
+                        "bn": "(৫ × ৬) + ৪ = ৩৪"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 58 × 6 = 348.",
+                    "bn": "খুব ভালো! ৫৮ × ৬ = ৩৪৮।"
+                  },
+                  "latexPrompt": "58 \\times 6 = 348"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p3_md_2",
+              "moduleId": "mod_p3_multi_digit",
+              "title": {
+                "en": "2-Digit by 2-Digit Multiplication",
+                "bn": "দুই অঙ্কের সাথে দুই অঙ্কের গুণ"
+              },
+              "conceptSummary": {
+                "en": "When multiplying by the Tens digit in the second row, ALWAYS put a placeholder 0 in the Ones place first!",
+                "bn": "দ্বিতীয় সারিতে দশকের অঙ্ক দিয়ে গুণ করার সময় এককের ঘরে আগে একটি ০ (শূন্য) বসাতে কখনো ভুলো না!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_m2_s1",
+                  "title": {
+                    "en": "Why Does the Second Row Need a Zero?",
+                    "bn": "দ্বিতীয় সারিতে শূন্য (০) বসাতে হয় কেন?"
+                  },
+                  "text": {
+                    "en": "In 23 × 14, the '1' in 14 is really 10! So Row 1 is 23 × 4 = 92, and Row 2 is 23 × 10 = 230 (that's why we place 0 in the ones column!). Adding 92 + 230 = 322!",
+                    "bn": "২৩ × ১৪ করার সময় ১৪-এর '১' আসলে ১০! তাই প্রথম সারি ২৩ × ৪ = ৯২, আর দ্বিতীয় সারি ২৩ × ১০ = ২৩০ (এই কারণেই এককের ঘরে ০ বসে!)। যোগ করলে ৯২ + ২৩০ = ৩২২!"
+                  },
+                  "latexFormula": "23 \\times 14 = (23 \\times 4) + (23 \\times 10) = 92 + 230 = 322"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_m2_q1",
+                  "question": {
+                    "en": "Calculate: 24 × 13 = ?",
+                    "bn": "গুণ করো: ২৪ × ১৩ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "312",
+                        "bn": "৩১২"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "96",
+                        "bn": "৯৬"
+                      },
+                      "misconceptionTag": "partial_product_shift_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "292",
+                        "bn": "২৯২"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "partial_product_shift_error": {
+                      "title": {
+                        "en": "Put a placeholder 0 in the second row!",
+                        "bn": "দ্বিতীয় সারির ডান দিকে ০ বসাতে ভুলে গেছ!"
+                      },
+                      "explanation": {
+                        "en": "72 + 24 = 96 forgets that the 1 in 13 means 10! Row 1: 24 × 3 = 72. Row 2: 24 × 10 = 240. Total: 72 + 240 = 312.",
+                        "bn": "৭২ + ২৪ = ৯৬ করলে ১৩-এর ১-কে ১০ না ধরে ১ ধরা হয়ে যায়! প্রথম সারি: ২৪ × ৩ = ৭২। দ্বিতীয় সারি: ২৪ × ১০ = ২৪০। মোট ৭২ + ২৪০ = ৩১২।"
+                      },
+                      "visualCue": {
+                        "en": "72 + 240 = 312",
+                        "bn": "৭২ + ২৪০ = ৩১২"
+                      },
+                      "latexBreakdown": "24 \\times 13 = 72 + 240 = 312"
+                    },
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Check the Tens carry when adding 72 + 240",
+                        "bn": "৭২ + ২৪০ যোগ করার সময় হাতের ১ খেয়াল করো"
+                      },
+                      "explanation": {
+                        "en": "72 + 240: Ones 2+0=2, Tens 7+4=11 (write 1, carry 1), Hundreds 1+2=3 → 312.",
+                        "bn": "৭২ + ২৪০: এককে ২+০=২, দশকে ৭+৪=১১ (১ বসাও, হাতে ১), শতকে ১+২=৩ → ৩১২।"
+                      },
+                      "visualCue": {
+                        "en": "72 + 240 = 312",
+                        "bn": "৭২ + ২৪০ = ৩১২"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Awesome! 72 + 240 = 312.",
+                    "bn": "দুর্দান্ত! ৭২ + ২৪০ = ৩১২।"
+                  },
+                  "latexPrompt": "24 \\times 13 = 312"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_m2_q2",
+                  "question": {
+                    "en": "A school bus carries 32 students per trip. How many students does it carry in 12 trips?",
+                    "bn": "একটি স্কুল বাস প্রতি বারে ৩২ জন ছাত্রছাত্রী নিয়ে যায়। ১২ বারে মোট কতজন ছাত্রছাত্রী নিয়ে যাবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "384",
+                        "bn": "৩৮৪"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "96",
+                        "bn": "৯৬"
+                      },
+                      "misconceptionTag": "partial_product_shift_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "364",
+                        "bn": "৩৬৪"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "partial_product_shift_error": {
+                      "title": {
+                        "en": "Row 2 is 32 × 10 = 320, not 32!",
+                        "bn": "দ্বিতীয় সারি ৩২ × ১০ = ৩২০ হবে, শুধু ৩২ নয়!"
+                      },
+                      "explanation": {
+                        "en": "64 + 32 = 96 forgot the placeholder 0 for multiplying by 10. Correct sum: 64 + 320 = 384.",
+                        "bn": "৬৪ + ৩২ = ৯৬-এ দশকের গুণের শূন্যটি বাদ পড়েছে। সঠিক যোগ: ৬৪ + ৩২০ = ৩৮৪।"
+                      },
+                      "visualCue": {
+                        "en": "64 + 320 = 384",
+                        "bn": "৬৪ + ৩২০ = ৩৮৪"
+                      },
+                      "latexBreakdown": "32 \\times 12 = 64 + 320 = 384"
+                    },
+                    "carry_forgotten": {
+                      "title": {
+                        "en": "Add 64 + 320 carefully",
+                        "bn": "৬৪ + ৩২০ ভালো করে যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "60 + 20 = 80, so 64 + 320 = 384 (not 364).",
+                        "bn": "৬০ + ২০ = ৮০, তাই ৬৪ + ৩২০ = ৩৮৪ (৩৬৪ নয়)।"
+                      },
+                      "visualCue": {
+                        "en": "64 + 320 = 384",
+                        "bn": "৬৪ + ৩২০ = ৩৮৪"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 32 × 12 = 384 students.",
+                    "bn": "একদম ঠিক! ৩২ × ১২ = ৩৮৪ জন ছাত্রছাত্রী।"
+                  },
+                  "latexPrompt": "32 \\times 12 = 384"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_m2_q3",
+                  "question": {
+                    "en": "Multiply: 25 × 14.",
+                    "bn": "গুণ করো: ২৫ × ১৪।"
+                  },
+                  "expectedValue": 350.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 25 × 4 = 100.",
+                      "bn": "ধাপ ১: ২৫ × ৪ = ১০০।"
+                    },
+                    {
+                      "en": "Step 2: 25 × 10 = 250. Add: 100 + 250 = 350.",
+                      "bn": "ধাপ ২: ২৫ × ১০ = ২৫০। যোগ করো: ১০০ + ২৫০ = ৩৫০।"
+                    }
+                  ],
+                  "latexPrompt": "25 \\times 14 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p3_m2_m1",
+                  "triggerMisconceptionTag": "partial_product_shift_error",
+                  "question": {
+                    "en": "Mastery Check: What is 21 × 15?",
+                    "bn": "দক্ষতা যাচাই: ২১ × ১৫ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "315",
+                        "bn": "৩১৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "126",
+                        "bn": "১২৬"
+                      },
+                      "misconceptionTag": "partial_product_shift_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "215",
+                        "bn": "২১৫"
+                      },
+                      "misconceptionTag": "carry_forgotten"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Row 1: 21 × 5 = 105. Row 2: 21 × 10 = 210. Total: 105 + 210 = 315!",
+                    "bn": "প্রথম সারি: ২১ × ৫ = ১০৫। দ্বিতীয় সারি: ২১ × ১০ = ২১০। মোট: ১০৫ + ২১০ = ৩১৫!"
+                  },
+                  "latexPrompt": "21 \\times 15 = 105 + 210 = 315"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p3_division_basics",
+          "courseId": "course_primary_03_multiplication_division",
+          "title": {
+            "en": "Equal Sharing & Basic Division",
+            "bn": "সমান ভাগে বণ্টন ও সাধারণ ভাগ"
+          },
+          "orderIndex": 2,
+          "lessons": [
+            {
+              "id": "lesson_p3_div_1",
+              "moduleId": "mod_p3_division_basics",
+              "title": {
+                "en": "Division as Fair Sharing",
+                "bn": "সমান ভাগ করে দেওয়া হিসেবে ভাগ"
+              },
+              "conceptSummary": {
+                "en": "Division splits a total into equal groups and is the exact opposite of multiplication: if 6 × 4 = 24, then 24 ÷ 4 = 6.",
+                "bn": "ভাগ হলো কোনো মোট জিনিসকে সমান দলে ভাগ করে দেওয়া—এটি গুণের ঠিক বিপরীত: ৬ × ৪ = ২৪ হলে ২৪ ÷ ৪ = ৬।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_d1_s1",
+                  "title": {
+                    "en": "Sharing Mangoes Equally",
+                    "bn": "আমগুলো সমানভাবে ভাগ করা"
+                  },
+                  "text": {
+                    "en": "If 28 mangoes are shared equally among 4 friends, ask: '4 times WHAT equals 28?' Since 4 × 7 = 28, each friend gets 7 mangoes! Check: 7 × 4 = 28.",
+                    "bn": "২৮টি আম ৪ জন বন্ধুর মধ্যে সমান ভাগ করলে ভাবো: '৪-এর সাথে কত গুণ করলে ২৮ হয়?' যেহেতু ৪ × ৭ = ২৮, তাই প্রত্যেকে ৭টি করে আম পাবে!"
+                  },
+                  "latexFormula": "28 \\div 4 = 7 \\iff 4 \\times 7 = 28"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_d1_q1",
+                  "question": {
+                    "en": "36 laddoos are packed equally into 4 boxes. How many laddoos are in each box?",
+                    "bn": "৩৬টি লাড্ডু ৪টি বাক্সে সমানভাবে রাখা হলো। প্রতিটি বাক্সে কয়টি লাড্ডু আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "9",
+                        "bn": "৯"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "144",
+                        "bn": "১৪৪"
+                      },
+                      "misconceptionTag": "multiply_instead_of_add"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "8",
+                        "bn": "৮"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    },
+                    {
+                      "id": "d",
+                      "text": {
+                        "en": "32",
+                        "bn": "৩২"
+                      },
+                      "misconceptionTag": "divisor_dividend_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "multiply_instead_of_add": {
+                      "title": {
+                        "en": "Sharing into boxes means DIVIDE, not multiply!",
+                        "bn": "বাক্সে ভাগ করে রাখা মানে ভাগ (÷), গুণ নয়!"
+                      },
+                      "explanation": {
+                        "en": "36 × 4 = 144 would be for 4 boxes with 36 laddoos EACH. Here 36 is the total, so divide: 36 ÷ 4 = 9.",
+                        "bn": "প্রতিটি বাক্সে ৩৬টি থাকলে ৩৬ × ৪ = ১৪৪ হতো। এখানে মোট ৩৬টি লাড্ডু ৪টি বাক্সে ভাগ হচ্ছে, তাই ৩৬ ÷ ৪ = ৯।"
+                      },
+                      "visualCue": {
+                        "en": "36 ÷ 4 = 9",
+                        "bn": "৩৬ ÷ ৪ = ৯"
+                      },
+                      "latexBreakdown": "36 \\div 4 = 9"
+                    },
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "Check the 4 times table: 4 × 9 = 36",
+                        "bn": "৪-এর নামতা বলো: ৪ × ৯ = ৩৬"
+                      },
+                      "explanation": {
+                        "en": "4 × 8 = 32, which leaves 4 laddoos unused. 4 × 9 = 36 uses all laddoos!",
+                        "bn": "৪ × ৮ = ৩২ হলে ৪টি লাড্ডু বাকি থেকে যায়। ৪ × ৯ = ৩৬ একদম মিলে যায়!"
+                      },
+                      "visualCue": {
+                        "en": "4 × 9 = 36",
+                        "bn": "৪ × ৯ = ৩৬"
+                      }
+                    },
+                    "divisor_dividend_swap": {
+                      "title": {
+                        "en": "Divide 36 by 4, don't subtract 4",
+                        "bn": "৩৬ থেকে ৪ বিয়োগ নয়, ৪ দিয়ে ভাগ করো"
+                      },
+                      "explanation": {
+                        "en": "36 − 4 = 32 only removes 4 laddoos. Splitting into 4 equal boxes gives 36 ÷ 4 = 9.",
+                        "bn": "৩৬ − ৪ = ৩২ করলে মাত্র ৪টি কমে। ৪টি সমান বাক্সে ভাগ করলে ৩৬ ÷ ৪ = ৯।"
+                      },
+                      "visualCue": {
+                        "en": "36 ÷ 4 = 9",
+                        "bn": "৩৬ ÷ ৪ = ৯"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 36 ÷ 4 = 9 laddoos per box.",
+                    "bn": "খুব ভালো! প্রতিটি বাক্সে ৯টি করে লাড্ডু থাকবে।"
+                  },
+                  "latexPrompt": "36 \\div 4 = 9"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_d1_q2",
+                  "question": {
+                    "en": "What is 0 ÷ 7?",
+                    "bn": "০ ÷ ৭ = কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "0",
+                        "bn": "০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "7",
+                        "bn": "৭"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "1",
+                        "bn": "১"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_property_confusion": {
+                      "title": {
+                        "en": "Sharing 0 sweets among 7 kids gives everyone 0!",
+                        "bn": "০টি মিষ্টি ৭ জনের মধ্যে ভাগ করলে সবাই ০টিই পাবে!"
+                      },
+                      "explanation": {
+                        "en": "If there are 0 sweets in the jar, each of the 7 children gets 0 sweets. So 0 ÷ 7 = 0 (and remember: we can NEVER divide by 0!).",
+                        "bn": "বয়ামে ০টি মিষ্টি থাকলে ৭ জন বাচ্চার প্রত্যেকে ০টি মিষ্টি পাবে। তাই ০ ÷ ৭ = ০ (আর মনে রেখো, ০ দিয়ে কখনো ভাগ করা যায় না!)।"
+                      },
+                      "visualCue": {
+                        "en": "0 ÷ 7 = 0 because 7 × 0 = 0",
+                        "bn": "০ ÷ ৭ = ০ কারণ ৭ × ০ = ০"
+                      },
+                      "latexBreakdown": "0 \\div 7 = 0"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 0 divided by any non-zero number is always 0.",
+                    "bn": "একদম ঠিক! ০-কে যেকোনো শূন্য নয় এমন সংখ্যা দিয়ে ভাগ করলে ০ হয়।"
+                  },
+                  "latexPrompt": "0 \\div 7 = 0"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_d1_q3",
+                  "question": {
+                    "en": "63 pencils are divided equally among 9 students. How many pencils does each student get?",
+                    "bn": "৬৩টি পেন্সিল ৯ জন ছাত্রছাত্রীর মধ্যে সমানভাবে ভাগ করে দেওয়া হলো। প্রত্যেকে কয়টি করে পেন্সিল পাবে?"
+                  },
+                  "expectedValue": 7.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "pencils",
+                    "bn": "টি পেন্সিল"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Divide total pencils by number of students: 63 ÷ 9.",
+                      "bn": "ধাপ ১: মোট পেন্সিলকে ছাত্রছাত্রীর সংখ্যা দিয়ে ভাগ করো: ৬৩ ÷ ৯।"
+                    },
+                    {
+                      "en": "Step 2: Since 9 × 7 = 63, each student gets 7 pencils.",
+                      "bn": "ধাপ ২: যেহেতু ৯ × ৭ = ৬৩, তাই প্রত্যেকে ৭টি করে পেন্সিল পাবে।"
+                    }
+                  ],
+                  "latexPrompt": "63 \\div 9 = ?"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_d1_q4",
+                  "question": {
+                    "en": "72 notebooks are tied into bundles of 8 notebooks each. How many bundles are formed?",
+                    "bn": "৭২টি খাতা ৮টি করে বেঁধে বান্ডিল করা হলো। মোট কয়টি বান্ডিল তৈরি হবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "9 bundles",
+                        "bn": "৯টি বান্ডিল"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "8 bundles",
+                        "bn": "৮টি বান্ডিল"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "64 bundles",
+                        "bn": "৬৪টি বান্ডিল"
+                      },
+                      "misconceptionTag": "divisor_dividend_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "Check the 8 times table: 8 × 9 = 72",
+                        "bn": "৮-এর নামতা বলো: ৮ × ৯ = ৭২"
+                      },
+                      "explanation": {
+                        "en": "8 × 8 = 64 leaves 8 notebooks unbundled! 8 × 9 = 72 uses all notebooks.",
+                        "bn": "৮ × ৮ = ৬৪ হলে ৮টি খাতা বাকি থেকে যায়! ৮ × ৯ = ৭২ একদম মিলে যায়।"
+                      },
+                      "visualCue": {
+                        "en": "8 × 9 = 72",
+                        "bn": "৮ × ৯ = ৭২"
+                      },
+                      "latexBreakdown": "72 \\div 8 = 9"
+                    },
+                    "divisor_dividend_swap": {
+                      "title": {
+                        "en": "Divide 72 by 8, don't subtract 8",
+                        "bn": "৭২ থেকে ৮ বিয়োগ নয়, ৮ দিয়ে ভাগ করো"
+                      },
+                      "explanation": {
+                        "en": "72 − 8 = 64 only makes 1 bundle. Making equal bundles of 8 means 72 ÷ 8 = 9 bundles.",
+                        "bn": "৭২ − ৮ = ৬৪ করলে মাত্র ১টি বান্ডিল হয়। সমান ৮টি করে বাঁধতে ৭২ ÷ ৮ = ৯টি বান্ডিল হবে।"
+                      },
+                      "visualCue": {
+                        "en": "72 ÷ 8 = 9",
+                        "bn": "৭২ ÷ ৮ = ৯"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 72 ÷ 8 = 9 bundles.",
+                    "bn": "একদম ঠিক! ৭২ ÷ ৮ = ৯টি বান্ডিল।"
+                  },
+                  "latexPrompt": "72 \\div 8 = 9"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p3_div_2",
+              "moduleId": "mod_p3_division_basics",
+              "title": {
+                "en": "Long Division Without Remainder",
+                "bn": "ভাগশেষ ছাড়া বড় ভাগ"
+              },
+              "conceptSummary": {
+                "en": "In long division, divide from the leftmost place, bring down the next digit, and if the digit is smaller than the divisor, write 0 in the quotient!",
+                "bn": "বড় ভাগের সময় বাম দিক থেকে ভাগ শুরু করো, পরের অঙ্ক নামাও—আর অঙ্কটি ভাজকের চেয়ে ছোট হলে ভাগফলে ০ বসাতে ভুলো না!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_d2_s1",
+                  "title": {
+                    "en": "The Crucial Zero in the Quotient (408 ÷ 4)",
+                    "bn": "ভাগফলে জরুরি শূন্য (৪০৮ ÷ ৪)"
+                  },
+                  "text": {
+                    "en": "Divide 408 by 4: 4 ÷ 4 = 1. Bring down 0: 0 ÷ 4 = 0 (write 0 in the quotient!). Bring down 8: 8 ÷ 4 = 2. Answer: 102, NOT 12! Check: 102 × 4 = 408.",
+                    "bn": "৪০৮ ÷ ৪ করো: ৪ ÷ ৪ = ১। ০ নামালে ০ ÷ ৪ = ০ (ভাগফলে ০ বসাও!)। ৮ নামালে ৮ ÷ ৪ = ২। উত্তর: ১০২, ১২ নয়! যাচাই: ১০২ × ৪ = ৪০৮।"
+                  },
+                  "latexFormula": "408 \\div 4 = 102 \\iff 102 \\times 4 = 408"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_d2_q1",
+                  "question": {
+                    "en": "Divide: 618 ÷ 6 = ?",
+                    "bn": "ভাগ করো: ৬১৮ ÷ ৬ = ?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "103",
+                        "bn": "১০৩"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "13",
+                        "bn": "১৩"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "130",
+                        "bn": "১৩০"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "zero_property_confusion": {
+                      "title": {
+                        "en": "Don't skip the 0 in the Tens place of the quotient!",
+                        "bn": "ভাগফলের দশকের ঘরের ০ বাদ দিও না!"
+                      },
+                      "explanation": {
+                        "en": "6 ÷ 6 = 1. Bring down 1: since 1 < 6, write 0 in the quotient! Then bring down 8 to make 18: 18 ÷ 6 = 3. Answer: 103 (check: 103 × 6 = 618).",
+                        "bn": "৬ ÷ ৬ = ১। ১ নামালে ১ < ৬, তাই ভাগফলে ০ বসাও! তারপর ৮ নামিয়ে ১৮ করো: ১৮ ÷ ৬ = ৩। উত্তর: ১০৩ (যাচাই: ১০৩ × ৬ = ৬১৮)।"
+                      },
+                      "visualCue": {
+                        "en": "103 × 6 = 618 (13 × 6 = 78)",
+                        "bn": "১০৩ × ৬ = ৬১৮ (১৩ × ৬ = মাত্র ৭৮)"
+                      },
+                      "latexBreakdown": "618 \\div 6 = 103"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Brilliant! Always multiply back to check: 103 × 6 = 618.",
+                    "bn": "দুর্দান্ত! গুণ করে যাচাই করো: ১০৩ × ৬ = ৬১৮।"
+                  },
+                  "latexPrompt": "618 \\div 6 = 103"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_d2_q2",
+                  "question": {
+                    "en": "A shopkeeper packs 96 apples equally into 8 baskets. How many apples go into each basket?",
+                    "bn": "একজন দোকানদার ৯৬টি আপেল ৮টি ঝুড়িতে সমানভাবে রাখলেন। প্রতিটি ঝুড়িতে কয়টি আপেল আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "12",
+                        "bn": "১২"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "11",
+                        "bn": "১১"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "14",
+                        "bn": "১৪"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "Divide step by step: 9 ÷ 8 = 1 (rem 1), then 16 ÷ 8 = 2",
+                        "bn": "ধাপে ধাপে ভাগ করো: ৯ ÷ ৮ = ১ (বাকি ১), তারপর ১৬ ÷ ৮ = ২"
+                      },
+                      "explanation": {
+                        "en": "8 × 11 = 88 and 8 × 14 = 112. Check 8 × 12 = 96!",
+                        "bn": "৮ × ১১ = ৮৮ আর ৮ × ১৪ = ১১২। দেখো ৮ × ১২ = ৯৬!"
+                      },
+                      "visualCue": {
+                        "en": "8 × 12 = 96",
+                        "bn": "৮ × ১২ = ৯৬"
+                      },
+                      "latexBreakdown": "96 \\div 8 = 12"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 96 ÷ 8 = 12 apples per basket.",
+                    "bn": "একদম ঠিক! প্রতিটি ঝুড়িতে ১২টি করে আপেল আছে।"
+                  },
+                  "latexPrompt": "96 \\div 8 = 12"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_d2_q3",
+                  "question": {
+                    "en": "Divide: 144 ÷ 6.",
+                    "bn": "ভাগ করো: ১৪৪ ÷ ৬।"
+                  },
+                  "expectedValue": 24.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 14 ÷ 6 = 2 (6 × 2 = 12, remainder 2).",
+                      "bn": "ধাপ ১: ১৪ ÷ ৬ = ২ (৬ × ২ = ১২, বাকি ২)।"
+                    },
+                    {
+                      "en": "Step 2: Bring down 4 to get 24. 24 ÷ 6 = 4 → quotient is 24.",
+                      "bn": "ধাপ ২: ৪ নামালে ২৪ হয়। ২৪ ÷ ৬ = ৪ → ভাগফল ২৪।"
+                    }
+                  ],
+                  "latexPrompt": "144 \\div 6 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p3_d2_m1",
+                  "triggerMisconceptionTag": "multiply_instead_of_add",
+                  "question": {
+                    "en": "Mastery Check: 5 friends share a ₹250 snack bill equally. How much does each friend pay?",
+                    "bn": "দক্ষতা যাচাই: ৫ জন বন্ধু মিলে ২৫০ টাকার খাবারের বিল সমানভাবে ভাগ করে দিল। প্রত্যেকে কত টাকা দিল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹50",
+                        "bn": "৫০ টাকা"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹1250",
+                        "bn": "১২৫০ টাকা"
+                      },
+                      "misconceptionTag": "multiply_instead_of_add"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹5",
+                        "bn": "৫ টাকা"
+                      },
+                      "misconceptionTag": "zero_property_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Sharing a total bill equally means divide: 250 ÷ 5 = ₹50 each.",
+                    "bn": "মোট বিল সমান ভাগ করা মানে ভাগ: ২৫০ ÷ ৫ = ৫০ টাকা করে।"
+                  },
+                  "latexPrompt": "250 \\div 5 = 50"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p3_remainders",
+          "courseId": "course_primary_03_multiplication_division",
+          "title": {
+            "en": "Division with Remainders & Word Problems",
+            "bn": "ভাগশেষসহ ভাগ ও বাস্তব সমস্যা"
+          },
+          "orderIndex": 3,
+          "lessons": [
+            {
+              "id": "lesson_p3_rem_1",
+              "moduleId": "mod_p3_remainders",
+              "title": {
+                "en": "The Golden Rule of Remainders",
+                "bn": "ভাগশেষের আসল নিয়ম"
+              },
+              "conceptSummary": {
+                "en": "The remainder MUST always be strictly smaller than the divisor! Check every division with: Dividend = Divisor × Quotient + Remainder.",
+                "bn": "ভাগশেষ সবসময় ভাজকের চেয়ে ছোট হতে হবে! যাচাইয়ের সূত্র: ভাজ্য = ভাজক × ভাগফল + ভাগশেষ।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_r1_s1",
+                  "title": {
+                    "en": "Remainder Must Be Smaller Than the Divisor!",
+                    "bn": "ভাগশেষ সবসময় ভাজকের চেয়ে ছোট হবে!"
+                  },
+                  "text": {
+                    "en": "Suppose you share 23 toffees among 4 kids and say '4 each, 7 left over'—Wait! If 7 are left over, you can still give 1 more toffee to each of the 4 kids! So the real answer is 5 each, with 3 left over (3 < 4).",
+                    "bn": "ধরো ২৩টি লজেন্স ৪ জনকে ভাগ করে বললে '৪টি করে, বাকি ৭টি'—থামো! ৭টি বাকি থাকলে তো ৪ জনকে আরও ১টি করে দেওয়া যাবে! তাই সঠিক উত্তর ৫টি করে, আর ভাগশেষ ৩টি (৩ < ৪)।"
+                  },
+                  "latexFormula": "23 = 4 \\times 5 + 3 \\quad (\\text{Remainder } 3 < \\text{Divisor } 4)"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_r1_q1",
+                  "question": {
+                    "en": "When dividing 29 by 4, what are the quotient and remainder?",
+                    "bn": "২৯-কে ৪ দিয়ে ভাগ করলে ভাগফল ও ভাগশেষ কত হবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Quotient 7, Remainder 1",
+                        "bn": "ভাগফল ৭, ভাগশেষ ১"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Quotient 6, Remainder 5",
+                        "bn": "ভাগফল ৬, ভাগশেষ ৫"
+                      },
+                      "misconceptionTag": "remainder_greater_than_divisor"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "Quotient 7, Remainder 2",
+                        "bn": "ভাগফল ৭, ভাগশেষ ২"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "remainder_greater_than_divisor": {
+                      "title": {
+                        "en": "Remainder 5 is bigger than divisor 4!",
+                        "bn": "ভাগশেষ ৫, ভাজক ৪-এর চেয়ে বড় হয়ে গেছে!"
+                      },
+                      "explanation": {
+                        "en": "Even though 4 × 6 + 5 = 29, you can fit ONE MORE 4 into 5! So Quotient increases to 7 (4 × 7 = 28) and Remainder = 29 − 28 = 1 (which is < 4).",
+                        "bn": "যদিও ৪ × ৬ + ৫ = ২৯, কিন্তু বাকি থাকা ৫-এর মধ্যে আরও একবার ৪ যায়! তাই ভাগফল হবে ৭ (৪ × ৭ = ২৮) আর ভাগশেষ ২৯ − ২৮ = ১ (যা ৪-এর চেয়ে ছোট)।"
+                      },
+                      "visualCue": {
+                        "en": "Remainder (1) < Divisor (4)",
+                        "bn": "ভাগশেষ (১) < ভাজক (৪)"
+                      },
+                      "latexBreakdown": "29 = 4 \\times 7 + 1"
+                    },
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "Check 4 × 7 = 28, then 29 − 28 = 1",
+                        "bn": "৪ × ৭ = ২৮, তাহলে ২৯ − ২৮ = ১ হবে"
+                      },
+                      "explanation": {
+                        "en": "4 × 7 + 2 = 30, which is more than 29. The exact remainder is 29 − 28 = 1.",
+                        "bn": "৪ × ৭ + ২ = ৩০ হয়ে যায়। সঠিক ভাগশেষ হলো ২৯ − ২৮ = ১।"
+                      },
+                      "visualCue": {
+                        "en": "29 − 28 = 1",
+                        "bn": "২৯ − ২৮ = ১"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 4 × 7 = 28, leaving Remainder 1 (1 < 4).",
+                    "bn": "একদম ঠিক! ৪ × ৭ = ২৮, আর ভাগশেষ ১ (১ < ৪)।"
+                  },
+                  "latexPrompt": "29 = 4 \\times 7 + 1"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_r1_q2",
+                  "question": {
+                    "en": "A student wrote: '38 ÷ 5 = Quotient 6, Remainder 8'. What is wrong with this answer?",
+                    "bn": "একজন ছাত্র লিখল: '৩৮ ÷ ৫ = ভাগফল ৬, ভাগশেষ ৮'। এই উত্তরে কী ভুল আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Remainder 8 is greater than divisor 5; it should be Q = 7, R = 3",
+                        "bn": "ভাগশেষ ৮ ভাজক ৫-এর চেয়ে বড়; সঠিক উত্তর ভাগফল ৭, ভাগশেষ ৩"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Nothing is wrong because 5 × 6 + 8 = 38",
+                        "bn": "কোনো ভুল নেই, কারণ ৫ × ৬ + ৮ = ৩৮"
+                      },
+                      "misconceptionTag": "remainder_greater_than_divisor"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "It should be Q = 8, R = 2",
+                        "bn": "সঠিক উত্তর ভাগফল ৮, ভাগশেষ ২ হওয়া উচিত"
+                      },
+                      "misconceptionTag": "table_off_by_one_group"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "remainder_greater_than_divisor": {
+                      "title": {
+                        "en": "Remainder can NEVER be equal to or larger than the divisor",
+                        "bn": "ভাগশেষ কখনোই ভাজকের সমান বা বড় হতে পারে না"
+                      },
+                      "explanation": {
+                        "en": "8 still has another group of 5 inside it! Taking one more 5 gives Quotient 7 (5 × 7 = 35) and Remainder 3 (3 < 5).",
+                        "bn": "৮-এর মধ্যে আরও একবার ৫ ভাগ যায়! তাই ভাগফল ৭ (৫ × ৭ = ৩৫) আর ভাগশেষ ৩ (৩ < ৫) হবে।"
+                      },
+                      "visualCue": {
+                        "en": "38 = 5 × 7 + 3",
+                        "bn": "৩৮ = ৫ × ৭ + ৩"
+                      },
+                      "latexBreakdown": "38 = 5 \\times 7 + 3"
+                    },
+                    "table_off_by_one_group": {
+                      "title": {
+                        "en": "5 × 8 = 40 is bigger than 38",
+                        "bn": "৫ × ৮ = ৪০ সংখ্যাটি ৩৮-এর চেয়ে বড়"
+                      },
+                      "explanation": {
+                        "en": "Stay at or below 38: 5 × 7 = 35, leaving 38 − 35 = 3.",
+                        "bn": "৩৮-এর নিচে থাকতে হবে: ৫ × ৭ = ৩৫, বাকি ৩৮ − ৩৫ = ৩।"
+                      },
+                      "visualCue": {
+                        "en": "5 × 7 = 35 ≤ 38",
+                        "bn": "৫ × ৭ = ৩৫ ≤ ৩৮"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great eye! Remainder must be less than 5, so Q = 7 and R = 3.",
+                    "bn": "দারুণ ধরেছ! ভাগশেষ ৫-এর ছোট হতে হবে, তাই ভাগফল ৭ ও ভাগশেষ ৩।"
+                  },
+                  "latexPrompt": "38 = 5 \\times 7 + 3"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_r1_q3",
+                  "question": {
+                    "en": "What is the REMAINDER when 47 is divided by 6?",
+                    "bn": "৪৭-কে ৬ দিয়ে ভাগ করলে ভাগশেষ কত থাকবে?"
+                  },
+                  "expectedValue": 5.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Find the largest multiple of 6 not exceeding 47: 6 × 7 = 42.",
+                      "bn": "ধাপ ১: ৪৭-এর নিচে ৬-এর সবচেয়ে বড় গুণিতক বের করো: ৬ × ৭ = ৪২।"
+                    },
+                    {
+                      "en": "Step 2: Subtract: 47 − 42 = 5 (check: 5 < 6).",
+                      "bn": "ধাপ ২: বিয়োগ করো: ৪৭ − ৪২ = ৫ (যাচাই: ৫ < ৬)।"
+                    }
+                  ],
+                  "latexPrompt": "47 = 6 \\times 7 + ?"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_r1_q4",
+                  "question": {
+                    "en": "When 39 is divided by 8, what is the REMAINDER?",
+                    "bn": "৩৯-কে ৮ দিয়ে ভাগ করলে ভাগশেষ কত থাকবে?"
+                  },
+                  "expectedValue": 7.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "",
+                    "bn": ""
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Find the largest multiple of 8 not exceeding 39: 8 × 4 = 32.",
+                      "bn": "ধাপ ১: ৩৯-এর নিচে ৮-এর সবচেয়ে বড় গুণিতক বের করো: ৮ × ৪ = ৩২।"
+                    },
+                    {
+                      "en": "Step 2: Subtract: 39 − 32 = 7 (check: 7 < 8).",
+                      "bn": "ধাপ ২: বিয়োগ করো: ৩৯ − ৩২ = ৭ (যাচাই: ৭ < ৮)।"
+                    }
+                  ],
+                  "latexPrompt": "39 = 8 \\times 4 + ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p3_rem_2",
+              "moduleId": "mod_p3_remainders",
+              "title": {
+                "en": "Interpreting Remainders in Real Life",
+                "bn": "বাস্তব গল্পে ভাগশেষ কীভাবে বুঝবে?"
+              },
+              "conceptSummary": {
+                "en": "Sometimes you need 1 extra boat/van for the leftover people, and sometimes you only count full packs! Always read the story carefully.",
+                "bn": "কখনো বাকি মানুষদের জন্য আরও ১টি গাড়ি লাগে, আবার কখনো শুধু পুরো প্যাকেট গোনা হয়—তাই গল্পটি মন দিয়ে পড়ো!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p3_r2_s1",
+                  "title": {
+                    "en": "When to Round Up vs. Drop the Remainder",
+                    "bn": "কখন ১টি বাড়াতে হয় আর কখন ভাগশেষ বাদ দিতে হয়?"
+                  },
+                  "text": {
+                    "en": "If 26 kids go on a picnic in autos that hold 6 kids each: 26 ÷ 6 = 4 R 2. Can we leave 2 kids behind? NO! So we need 4 + 1 = 5 autos! But if ₹26 buys ₹6 pens, 26 ÷ 6 = 4 R 2 means you can buy ONLY 4 pens.",
+                    "bn": "২৬ জন বাচ্চা পিকনিকে যাবে, প্রতিটি অটোয় ৬ জন ধরে: ২৬ ÷ ৬ = ৪, বাকি ২। ২ জনকে কি ফেলে রাখা যাবে? না! তাই ৪ + ১ = ৫টি অটো লাগবে! কিন্তু ২৬ টাকায় ৬ টাকার পেন কিনলে শুধু ৪টি পেনই কেনা যাবে।"
+                  },
+                  "latexFormula": "26 \\div 6 = 4 \\text{ R } 2"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_r2_q1",
+                  "question": {
+                    "en": "35 students are going on a school trip. Each van holds 8 students. What is the MINIMUM number of vans needed so EVERY student can go?",
+                    "bn": "৩৫ জন ছাত্রছাত্রী স্কুলের ভ্রমণে যাবে। প্রতিটি ভ্যানে ৮ জন করে ধরে। সবাইকে নিয়ে যেতে কমপক্ষে কয়টি ভ্যান লাগবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "5 vans",
+                        "bn": "৫টি ভ্যান"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "4 vans",
+                        "bn": "৪টি ভ্যান"
+                      },
+                      "misconceptionTag": "remainder_ignored_in_context"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "3 vans",
+                        "bn": "৩টি ভ্যান"
+                      },
+                      "misconceptionTag": "remainder_greater_than_divisor"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "remainder_ignored_in_context": {
+                      "title": {
+                        "en": "Don't leave the remaining 3 students behind!",
+                        "bn": "বাকি থাকা ৩ জন ছাত্রছাত্রীকে ফেলে রেখো না!"
+                      },
+                      "explanation": {
+                        "en": "35 ÷ 8 = 4 vans with 3 students left over (4 × 8 = 32). Those 3 students need 1 more van, so 4 + 1 = 5 vans!",
+                        "bn": "৩৫ ÷ ৮ = ৪টি ভ্যান, বাকি ৩ জন (৪ × ৮ = ৩২)। ওই ৩ জনের জন্য আরও ১টি ভ্যান লাগবে, তাই ৪ + ১ = ৫টি ভ্যান!"
+                      },
+                      "visualCue": {
+                        "en": "4 full vans + 1 van for 3 kids = 5",
+                        "bn": "৪টি ভ্যান + বাকি ৩ জনের জন্য ১টি = ৫টি"
+                      },
+                      "latexBreakdown": "35 = 8 \\times 4 + 3 \\implies 5\\text{ vans}"
+                    },
+                    "remainder_greater_than_divisor": {
+                      "title": {
+                        "en": "3 vans hold only 24 students",
+                        "bn": "৩টি ভ্যানে মাত্র ২৪ জন ধরে"
+                      },
+                      "explanation": {
+                        "en": "3 × 8 = 24, leaving 11 students! 4 vans hold 32, and 5 vans hold up to 40—enough for all 35 students.",
+                        "bn": "৩ × ৮ = ২৪, ১১ জন বাকি থেকে যায়! ৪টি ভ্যানে ৩২ জন আর ৫টি ভ্যানে সবাই (৩৫ জন) যেতে পারবে।"
+                      },
+                      "visualCue": {
+                        "en": "5 × 8 = 40 ≥ 35",
+                        "bn": "৫ × ৮ = ৪০ ≥ ৩৫"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Smart thinking! 4 vans hold 32, and the 5th van carries the remaining 3 students.",
+                    "bn": "খুব ভালো ভেবেছ! ৪টি ভ্যানে ৩২ জন যাবে, আর বাকি ৩ জনের জন্য ৫ নম্বর ভ্যান লাগবে।"
+                  },
+                  "latexPrompt": "35 \\div 8 = 4\\text{ R }3 \\implies 5\\text{ vans}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p3_r2_q2",
+                  "question": {
+                    "en": "Rohan has ₹50. Each colouring book costs ₹12. What is the MAXIMUM number of colouring books he can buy?",
+                    "bn": "রোহানের কাছে ৫০ টাকা আছে। প্রতিটি রঙ করার বইয়ের দাম ১২ টাকা। সে সর্বোচ্চ কয়টি বই কিনতে পারবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "4 books (with ₹2 left)",
+                        "bn": "৪টি বই (২ টাকা বাকি থাকবে)"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "5 books",
+                        "bn": "৫টি বই"
+                      },
+                      "misconceptionTag": "remainder_ignored_in_context"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "3 books (with ₹14 left)",
+                        "bn": "৩টি বই (১৪ টাকা বাকি থাকবে)"
+                      },
+                      "misconceptionTag": "remainder_greater_than_divisor"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "remainder_ignored_in_context": {
+                      "title": {
+                        "en": "₹2 is not enough to buy a 5th ₹12 book!",
+                        "bn": "বাকি ২ টাকায় ৫ নম্বর ১২ টাকার বই কেনা যাবে না!"
+                      },
+                      "explanation": {
+                        "en": "5 books would cost 5 × 12 = ₹60, which is more than ₹50! 50 ÷ 12 = 4 R 2, so Rohan can buy at most 4 books.",
+                        "bn": "৫টি বইয়ের দাম ৫ × ১২ = ৬০ টাকা, যা ৫০ টাকার বেশি! ৫০ ÷ ১২ = ৪, বাকি ২ টাকা। তাই সে ৪টি বই কিনতে পারবে।"
+                      },
+                      "visualCue": {
+                        "en": "4 × 12 = ₹48 ≤ ₹50",
+                        "bn": "৪ × ১২ = ৪৮ টাকা ≤ ৫০ টাকা"
+                      },
+                      "latexBreakdown": "50 = 12 \\times 4 + 2"
+                    },
+                    "remainder_greater_than_divisor": {
+                      "title": {
+                        "en": "With ₹14 left, he can buy 1 more ₹12 book!",
+                        "bn": "১৪ টাকা বাকি থাকলে আরও ১টি ১২ টাকার বই কেনা যাবে!"
+                      },
+                      "explanation": {
+                        "en": "Remainder ₹14 is bigger than ₹12! Buying 1 more book makes 4 books (₹48) with ₹2 left.",
+                        "bn": "ভাগশেষ ১৪ টাকা, ১২ টাকার চেয়ে বড়! আরও ১টি বই কিনলে ৪টি বই (৪৮ টাকা) হবে এবং ২ টাকা বাকি থাকবে।"
+                      },
+                      "visualCue": {
+                        "en": "14 ≥ 12 → buy 1 more!",
+                        "bn": "১৪ ≥ ১২ → আরও ১টি কেনা যাবে!"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 4 × ₹12 = ₹48, with ₹2 left over.",
+                    "bn": "একদম ঠিক! ৪ × ১২ = ৪৮ টাকা, আর ২ টাকা বাকি থাকবে।"
+                  },
+                  "latexPrompt": "50 = 12 \\times 4 + 2"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p3_r2_q3",
+                  "question": {
+                    "en": "A farmer has 53 mangoes and packs 10 mangoes per crate. How many FULL crates can he pack?",
+                    "bn": "একজন কৃষকের কাছে ৫৩টি আম আছে। প্রতিটি ক্রেটে ১০টি করে আম রাখলে তিনি কয়টি সম্পূর্ণ ক্রেট ভরতে পারবেন?"
+                  },
+                  "expectedValue": 5.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "crates",
+                    "bn": "টি ক্রেট"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Divide 53 by 10: 53 = 10 × 5 + 3.",
+                      "bn": "ধাপ ১: ৫৩-কে ১০ দিয়ে ভাগ করো: ৫৩ = ১০ × ৫ + ৩।"
+                    },
+                    {
+                      "en": "Step 2: The 3 leftover mangoes don't fill a crate, so he gets 5 full crates.",
+                      "bn": "ধাপ ২: বাকি ৩টি আমে পুরো ক্রেট ভরবে না, তাই ৫টি সম্পূর্ণ ক্রেট হবে।"
+                    }
+                  ],
+                  "latexPrompt": "53 \\div 10 = 5\\text{ R }3"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p3_r2_m1",
+                  "triggerMisconceptionTag": "remainder_greater_than_divisor",
+                  "question": {
+                    "en": "Mastery Check: What is the largest possible remainder when you divide ANY number by 7?",
+                    "bn": "দক্ষতা যাচাই: যেকোনো সংখ্যাকে ৭ দিয়ে ভাগ করলে সবচেয়ে বড় সম্ভাব্য ভাগশেষ কত হতে পারে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "6",
+                        "bn": "৬"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "7",
+                        "bn": "৭"
+                      },
+                      "misconceptionTag": "remainder_greater_than_divisor"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "8",
+                        "bn": "৮"
+                      },
+                      "misconceptionTag": "remainder_greater_than_divisor"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "A remainder must be strictly smaller than the divisor 7, so the largest possible remainder is 6!",
+                    "bn": "ভাগশেষ সবসময় ভাজক ৭-এর চেয়ে ছোট হতে হবে, তাই সবচেয়ে বড় সম্ভাব্য ভাগশেষ হলো ৬!"
+                  },
+                  "latexPrompt": "0 \\le R < 7 \\implies R_{\\max} = 6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

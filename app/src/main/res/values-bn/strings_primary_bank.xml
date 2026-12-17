@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="primary_bank_badge">শ্রেণি ১–৫ · অফলাইন অনুশীলন</string>
+    <string name="primary_bank_title">প্রাথমিক অনুশীলন ভাণ্ডার</string>
+    <string name="primary_bank_subtitle">ধাপে ধাপে ভুল সংশোধনের ব্যাখ্যাসহ নতুন, অ-পুনরাবৃত্ত প্রশ্ন—সম্পূর্ণ অফলাইনে তৈরি।</string>
+    <string name="primary_bank_quick_chip">প্রাথমিক ভাণ্ডার</string>
+    <string name="primary_bank_pick_topic">বিষয় বেছে নাও</string>
+    <string name="primary_bank_mixed_drill">মিশ্র প্রাথমিক অনুশীলন</string>
+    <string name="primary_bank_pick_class">শ্রেণি স্তর</string>
+    <string name="primary_bank_pick_count">প্রশ্ন সংখ্যা</string>
+    <string name="primary_bank_questions_count">%1$sটি প্রশ্ন</string>
+    <string name="primary_bank_start_cta">%1$sটি প্রশ্নের অনুশীলন শুরু করো</string>
+</resources>

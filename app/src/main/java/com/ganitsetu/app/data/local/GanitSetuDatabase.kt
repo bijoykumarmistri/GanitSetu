@@ -21,8 +21,10 @@ import com.ganitsetu.app.data.local.entity.UserProgressEntity
         DailyStreakEntity::class,
         GameLevelProgressEntity::class,
         GameStatsEntity::class,
+        CarGameProgressEntity::class,
+        CarGarageEntity::class,
     ],
-    version = 3,
+    version = 4,
     exportSchema = false,
 )
 abstract class GanitSetuDatabase : RoomDatabase() {
@@ -32,6 +34,7 @@ abstract class GanitSetuDatabase : RoomDatabase() {
     abstract fun misconceptionLogDao(): MisconceptionLogDao
     abstract fun dailyStreakDao(): DailyStreakDao
     abstract fun gameDao(): GameDao
+    abstract fun carGameDao(): CarGameDao
 
     companion object {
         private const val DATABASE_NAME = "ganitsetu.db"
@@ -46,7 +49,7 @@ abstract class GanitSetuDatabase : RoomDatabase() {
                     GanitSetuDatabase::class.java,
                     DATABASE_NAME,
                 )
-                    .addMigrations(MIGRATION_2_3)
+                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4)
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()
                     .also { instance = it }

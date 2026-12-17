@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dual-Arcade Hub (PracticeScreen) -->
+    <string name="arcade_hub_section_title">মেন্টাল ম্যাথ আর্কেড</string>
+    <string name="arcade_sankhya_pop_title">সংখ্যা পপ</string>
+    <string name="arcade_sankhya_pop_tagline">বাবল-শুটার সংখ্যার বন্ধন ও গাণিতিক সমতা</string>
+
+    <!-- GatiGanit Core Branding & Modes -->
+    <string name="gatiganit_title">গতিগণিত</string>
+    <string name="gatiganit_tagline">দ্রুতগতির ২.৫ডি মেন্টাল-ম্যাথ হাইওয়ে রানার</string>
+    <string name="gatiganit_back">ফিরে যাও</string>
+    <string name="gatiganit_play">খেলো</string>
+    <string name="gatiganit_mode_gate_runner">গেট-রানার</string>
+    <string name="gatiganit_mode_route_accumulator">রুট-অ্যাকুমুলেটর</string>
+    <string name="gatiganit_mode_endless">অন্তহীন হাইওয়ে</string>
+    <string name="gatiganit_endless_desc">তোমার নির্ভুলতা বাড়ার সাথে সাথে গতি স্বয়ংক্রিয়ভাবে বাড়বে। ৩টি শিল্ড নিয়ে যতদূর সম্ভব এগিয়ে যাও।</string>
+    <string name="gatiganit_start_endless">অন্তহীন রান শুরু করো</string>
+
+    <!-- Lobby & Garage -->
+    <string name="gatiganit_lobby_stats_subtitle">%1$d ★  •  %2$s কিমি চালানো হয়েছে</string>
+    <string name="gatiganit_garage_title">কার গ্যারেজ</string>
+    <string name="gatiganit_garage_equipped">সজ্জিত</string>
+    <string name="gatiganit_garage_locked">লক করা</string>
+    <string name="gatiganit_garage_tap_equip">বেছে নিতে ট্যাপ করো</string>
+    <string name="gatiganit_garage_unlock_req">%1$d ★ অথবা %2$d কিমি</string>
+    <string name="gatiganit_car_commuter">কমিউটার</string>
+    <string name="gatiganit_car_vector_gt">ভেক্টর জিটি</string>
+    <string name="gatiganit_car_hyperbolic_f1">হাইপারবলিক এফ১</string>
+    <string name="gatiganit_car_quantum_cruiser">কোয়ান্টাম ক্রুজার</string>
+
+    <!-- Tiers -->
+    <string name="gatiganit_tier_foundational">ফাউন্ডেশনাল</string>
+    <string name="gatiganit_tier_high_school">হাই স্কুল</string>
+    <string name="gatiganit_tier_undergrad">আন্ডারগ্র্যাড</string>
+    <string name="gatiganit_tier_phd">পিএইচডি</string>
+
+    <!-- HUD, Focus Brake & Telemetry -->
+    <string name="gatiganit_focus_brake">ফোকাস ব্রেক</string>
+    <string name="gatiganit_focus_short">ফোকাস</string>
+    <string name="gatiganit_nitro_badge">নাইট্রো!</string>
+    <string name="gatiganit_correct_prefix">সঠিক উত্তর:</string>
+    <string name="gatiganit_toll_hud_format">বর্তমান: %1$s → টোল লক্ষ্য: %2$s</string>
+    <string name="gatiganit_stat_best_score">সেরা</string>
+    <string name="gatiganit_stat_distance">দূরত্ব</string>
+    <string name="gatiganit_stat_gates">গেট</string>
+    <string name="gatiganit_best_score_short">সেরা %1$d</string>
+
+    <!-- Pause Sheet & End-of-Round Summary -->
+    <string name="gatiganit_paused_title">খেলা বিরতি</string>
+    <string name="gatiganit_resume">চালিয়ে যাও</string>
+    <string name="gatiganit_restart">আবার শুরু করো</string>
+    <string name="gatiganit_exit_practice">অনুশীলনে ফিরে যাও</string>
+    <string name="gatiganit_round_won">অসাধারণ! রান সম্পূর্ণ</string>
+    <string name="gatiganit_round_lost">শিল্ড শেষ!</string>
+    <string name="gatiganit_play_again">আবার খেলো</string>
+    <string name="gatiganit_car_unlocked_banner">নতুন গাড়ি আনলক হয়েছে: %1$s!</string>
+</resources>

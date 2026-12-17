@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="primary_bank_badge">CLASSES 1–5 · OFFLINE GENERATOR</string>
+    <string name="primary_bank_title">Primary Skill Practice Bank</string>
+    <string name="primary_bank_subtitle">Fresh, non-repeating questions with step-by-step misconception coaching—generated offline on your device.</string>
+    <string name="primary_bank_quick_chip">Primary Bank</string>
+    <string name="primary_bank_pick_topic">Choose Topic</string>
+    <string name="primary_bank_mixed_drill">Mixed Primary Drill</string>
+    <string name="primary_bank_pick_class">Class Level</string>
+    <string name="primary_bank_pick_count">Question Set</string>
+    <string name="primary_bank_questions_count">%1$s Questions</string>
+    <string name="primary_bank_start_cta">Start %1$s-Question Drill</string>
+</resources>

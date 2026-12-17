@@ -24,18 +24,20 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.ganitsetu.app.R
+import com.ganitsetu.app.data.generator.PrimarySkillDomain
 import com.ganitsetu.app.data.local.GameStatsEntity
 import com.ganitsetu.app.data.model.AcademicTier
 import com.ganitsetu.app.data.repository.SankhyaPopSyncRepository
-import com.ganitsetu.app.game.engine.AcademicTier as GameAcademicTier
-import com.ganitsetu.app.game.engine.GameCampaignCatalog
-import com.ganitsetu.app.game.ui.SankhyaPopPracticeCard
-import com.ganitsetu.app.ui.i18n.formatNumberForTier
+import com.ganitsetu.app.game.car.data.CarGameRepository
+import com.ganitsetu.app.game.car.ui.MentalMathArcadeHubSection
 import com.ganitsetu.app.ui.i18n.shortLabelRes
 import com.ganitsetu.app.ui.state.LearningUiState
 import com.ganitsetu.app.ui.theme.LocalAppLanguage
@@ -44,34 +46,42 @@ import com.ganitsetu.app.ui.theme.LocalAppLanguage
 fun PracticeScreen(
     uiState: LearningUiState,
     sankhyaPopSyncRepository: SankhyaPopSyncRepository,
-    useBengaliNumeralsInFoundational: Boolean,
+    carGameRepository: CarGameRepository,
     onSelectTier: (AcademicTier?) -> Unit,
     onLaunchLesson: (courseId: String, lessonId: String) -> Unit,
     onPlaySankhyaPop: () -> Unit,
+    onPlayGatiGanit: () -> Unit,
+    onLaunchPrimaryPracticeBank: (
+        domain: PrimarySkillDomain?,
+        difficulty: Int,
+        questionCount: Int,
+        seed: Long,
+    ) -> Unit = { _, _, _, _ -> },
     modifier: Modifier = Modifier,
 ) {
     val language = LocalAppLanguage.current
     val drillCourse = uiState.filteredCourses.firstOrNull() ?: uiState.courses.firstOrNull()
     val drillLesson = drillCourse?.let { uiState.nextLessonForCourse(it) }
 
+    var forceShowPrimaryBank by rememberSaveable { mutableStateOf(false) }
+    val showPrimaryBank = uiState.selectedTier == AcademicTier.FOUNDATIONAL ||
+        uiState.selectedTier == null ||
+        forceShowPrimaryBank
+
     LaunchedEffect(Unit) {
         sankhyaPopSyncRepository.ensureInitialLevelsSeeded()
     }
-    val allGameProgress by sankhyaPopSyncRepository.observeAllLevelProgress().collectAsState(initial = emptyList())
-    val gameStats by sankhyaPopSyncRepository.observeGameStats().collectAsState(initial = GameStatsEntity())
-    val activeDataTier = uiState.selectedTier ?: uiState.activePathCourse?.tier ?: AcademicTier.FOUNDATIONAL
-    val activeGameTier = when (activeDataTier) {
-        AcademicTier.FOUNDATIONAL -> GameAcademicTier.FOUNDATIONAL
-        AcademicTier.HIGH_SCHOOL -> GameAcademicTier.HIGH_SCHOOL
-        AcademicTier.UNDERGRADUATE -> GameAcademicTier.UNDERGRADUATE
-        AcademicTier.RESEARCH_PHD -> GameAcademicTier.RESEARCH_PHD
-    }
-    val tierProgress = allGameProgress.filter { it.tier == activeGameTier.name }
-    val highestUnlockedNumber = tierProgress
-        .filter { it.unlocked }
-        .mapNotNull { GameCampaignCatalog.findLevel(it.levelId)?.levelNumber }
-        .maxOrNull() ?: 1
-    val tierStarsEarned = tierProgress.sumOf { it.starsEarned }
+    val allSankhyaProgress by sankhyaPopSyncRepository.observeAllLevelProgress()
+        .collectAsState(initial = emptyList())
+    val sankhyaStats by sankhyaPopSyncRepository.observeGameStats()
+        .collectAsState(initial = GameStatsEntity())
+    val sankhyaStars = allSankhyaProgress.sumOf { it.starsEarned }
+    val sankhyaBestScore = allSankhyaProgress.maxOfOrNull { it.highScore } ?: sankhyaStats.currentEloSkill
+
+    val gatiGanitStars by carGameRepository.observeTotalStars()
+        .collectAsState(initial = 0)
+    val gatiGanitBestScore by carGameRepository.observeBestScore()
+        .collectAsState(initial = 0)
 
     LazyColumn(
         modifier = modifier
@@ -95,7 +105,7 @@ fun PracticeScreen(
             }
         }
 
-        // Tier Filter Chips for Adaptive Drill
+        // Tier Filter Chips + Quick Primary Bank Chip
         item {
             LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 item {
@@ -108,33 +118,44 @@ fun PracticeScreen(
                 items(AcademicTier.entries) { tier ->
                     FilterChip(
                         selected = uiState.selectedTier == tier,
-                        onClick = { onSelectTier(tier) },
+                        onClick = {
+                            if (tier == AcademicTier.FOUNDATIONAL) forceShowPrimaryBank = false
+                            onSelectTier(tier)
+                        },
                         label = { Text(text = stringResource(id = tier.shortLabelRes())) },
                     )
+                }
+                if (uiState.selectedTier != null && uiState.selectedTier != AcademicTier.FOUNDATIONAL) {
+                    item {
+                        FilterChip(
+                            selected = forceShowPrimaryBank,
+                            onClick = { forceShowPrimaryBank = !forceShowPrimaryBank },
+                            label = { Text(text = stringResource(R.string.primary_bank_quick_chip)) },
+                        )
+                    }
                 }
             }
         }
 
-        // Featured Sankhya Pop (সংখ্যা পপ) Arcade Entry Card
+        // Dual Mental Math Arcade Hub (Sankhya Pop + GatiGanit)
         item {
-            SankhyaPopPracticeCard(
-                currentLevelNumber = highestUnlockedNumber,
-                starsEarned = tierStarsEarned,
-                totalPossibleStars = GameCampaignCatalog.LEVELS_PER_TIER * 3,
-                currentEloSkill = gameStats.currentEloSkill,
-                tier = activeGameTier,
-                useBengaliNumeralsInFoundational = useBengaliNumeralsInFoundational,
-                formatNumberForTier = { raw, gameTier, useBengali ->
-                    val dataTier = when (gameTier) {
-                        GameAcademicTier.FOUNDATIONAL -> AcademicTier.FOUNDATIONAL
-                        GameAcademicTier.HIGH_SCHOOL -> AcademicTier.HIGH_SCHOOL
-                        GameAcademicTier.UNDERGRADUATE -> AcademicTier.UNDERGRADUATE
-                        GameAcademicTier.RESEARCH_PHD -> AcademicTier.RESEARCH_PHD
-                    }
-                    formatNumberForTier(raw, language, dataTier, useBengali)
-                },
-                onPlayClick = onPlaySankhyaPop,
+            MentalMathArcadeHubSection(
+                sankhyaPopStars = sankhyaStars,
+                sankhyaPopBestScore = sankhyaBestScore,
+                gatiGanitStars = gatiGanitStars,
+                gatiGanitBestScore = gatiGanitBestScore,
+                onPlaySankhyaPop = onPlaySankhyaPop,
+                onPlayGatiGanit = onPlayGatiGanit,
             )
+        }
+
+        // Primary Skill Practice Bank (প্রাথমিক অনুশীলন ভাণ্ডার)
+        if (showPrimaryBank) {
+            item {
+                PrimaryPracticeBankSection(
+                    onLaunchPrimaryPracticeBank = onLaunchPrimaryPracticeBank,
+                )
+            }
         }
 
         // Quick 3-Minute Adaptive Drill Hero Card

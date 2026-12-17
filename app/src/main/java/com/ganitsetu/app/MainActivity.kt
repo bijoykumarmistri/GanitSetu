@@ -91,6 +91,7 @@ class MainActivity : AppCompatActivity() {
                     learningUiState = learningUiState,
                     progressRepository = app.progressRepository,
                     sankhyaPopSyncRepository = app.sankhyaPopSyncRepository,
+                    carGameRepository = app.carGameRepository,
                     onSelectTier = learningViewModel::selectTier,
                     onSelectCourseForPath = learningViewModel::selectCourseForPath,
                     onImportCoursePackJson = learningViewModel::importCoursePackJson,

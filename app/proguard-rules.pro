@@ -43,6 +43,18 @@
 -keep enum com.ganitsetu.app.game.engine.Difficulty { *; }
 -keep enum com.ganitsetu.app.game.engine.PowerUpType { *; }
 
+# Keep GatiGanit Navigation routes & serialized enums
+-keep,includedescriptorclasses class com.ganitsetu.app.game.car.navigation.**$$serializer { *; }
+-keepclassmembers class com.ganitsetu.app.game.car.navigation.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.ganitsetu.app.game.car.navigation.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keep enum com.ganitsetu.app.game.car.engine.CarGameMode { *; }
+-keep enum com.ganitsetu.app.game.car.engine.CarStyle { *; }
+-keep enum com.ganitsetu.app.game.car.engine.CarGamePhase { *; }
+
 # Keep Room Database, generated Impl, Entities & DAOs across migrations
 -keep class * extends androidx.room.RoomDatabase { *; }
 -keep @androidx.room.Entity class * { *; }

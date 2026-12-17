@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dual-Arcade Hub (PracticeScreen) -->
+    <string name="arcade_hub_section_title">Mental Math Arcade</string>
+    <string name="arcade_sankhya_pop_title">Sankhya Pop</string>
+    <string name="arcade_sankhya_pop_tagline">Bubble-shooter number bonds &amp; math equivalences</string>
+
+    <!-- GatiGanit Core Branding & Modes -->
+    <string name="gatiganit_title">GatiGanit</string>
+    <string name="gatiganit_tagline">High-speed 2.5D mental-math highway runner</string>
+    <string name="gatiganit_back">Back</string>
+    <string name="gatiganit_play">Play</string>
+    <string name="gatiganit_mode_gate_runner">Gate-Runner</string>
+    <string name="gatiganit_mode_route_accumulator">Route-Accumulator</string>
+    <string name="gatiganit_mode_endless">Endless Highway</string>
+    <string name="gatiganit_endless_desc">Adaptive cruise control scales speed as your accuracy rises. Survive as far as you can on 3 shields.</string>
+    <string name="gatiganit_start_endless">Start Endless Run</string>
+
+    <!-- Lobby & Garage -->
+    <string name="gatiganit_lobby_stats_subtitle">%1$d ★  •  %2$s km driven</string>
+    <string name="gatiganit_garage_title">Car Garage</string>
+    <string name="gatiganit_garage_equipped">Equipped</string>
+    <string name="gatiganit_garage_locked">Locked</string>
+    <string name="gatiganit_garage_tap_equip">Tap to equip</string>
+    <string name="gatiganit_garage_unlock_req">%1$d ★ or %2$d km</string>
+    <string name="gatiganit_car_commuter">Commuter</string>
+    <string name="gatiganit_car_vector_gt">Vector GT</string>
+    <string name="gatiganit_car_hyperbolic_f1">Hyperbolic F1</string>
+    <string name="gatiganit_car_quantum_cruiser">Quantum Cruiser</string>
+
+    <!-- Tiers -->
+    <string name="gatiganit_tier_foundational">Foundational</string>
+    <string name="gatiganit_tier_high_school">High School</string>
+    <string name="gatiganit_tier_undergrad">Undergrad</string>
+    <string name="gatiganit_tier_phd">PhD</string>
+
+    <!-- HUD, Focus Brake & Telemetry -->
+    <string name="gatiganit_focus_brake">Focus Brake</string>
+    <string name="gatiganit_focus_short">FOCUS</string>
+    <string name="gatiganit_nitro_badge">NITRO!</string>
+    <string name="gatiganit_correct_prefix">Correct:</string>
+    <string name="gatiganit_toll_hud_format">Current: %1$s → Target Toll: %2$s</string>
+    <string name="gatiganit_stat_best_score">Best</string>
+    <string name="gatiganit_stat_distance">Distance</string>
+    <string name="gatiganit_stat_gates">Gates</string>
+    <string name="gatiganit_best_score_short">Best %1$d</string>
+
+    <!-- Pause Sheet & End-of-Round Summary -->
+    <string name="gatiganit_paused_title">Game Paused</string>
+    <string name="gatiganit_resume">Resume</string>
+    <string name="gatiganit_restart">Restart</string>
+    <string name="gatiganit_exit_practice">Exit to Practice</string>
+    <string name="gatiganit_round_won">Run Complete!</string>
+    <string name="gatiganit_round_lost">Shields Depleted</string>
+    <string name="gatiganit_play_again">Play Again</string>
+    <string name="gatiganit_car_unlocked_banner">New car unlocked: %1$s!</string>
+</resources>

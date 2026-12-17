@@ -1,0 +1,1606 @@
+{
+  "packId": "ganitsetu_primary_04_fractions_time_measurement_v1",
+  "schemaVersion": 2,
+  "updatedEpochMs": 1765950000000,
+  "courses": [
+    {
+      "id": "course_primary_04_fractions_time_measurement",
+      "title": {
+        "en": "Fractions, Time, Currency & Perimeter (Classes 1–5)",
+        "bn": "ভগ্নাংশ, সময়, মুদ্রা ও পরিসীমা (শ্রেণি ১–৫)"
+      },
+      "subtitle": {
+        "en": "Build crystal-clear intuition for fractions, clock & elapsed time, Indian ₹ and paise, and shapes & perimeter.",
+        "bn": "ভগ্নাংশের তুলনা, ঘড়ি দেখা ও সময়ের হিসাব, ভারতীয় টাকা-পয়সা এবং জ্যামিতিক আকার ও পরিসীমা সহজে বুঝে নাও।"
+      },
+      "tier": "FOUNDATIONAL",
+      "domain": {
+        "en": "Fractions & Measurement",
+        "bn": "ভগ্নাংশ ও পরিমাপ"
+      },
+      "accentTag": "indigo_measure",
+      "estimatedMinutes": 50,
+      "modules": [
+        {
+          "id": "mod_p4_fractions",
+          "courseId": "course_primary_04_fractions_time_measurement",
+          "title": {
+            "en": "Visual & Basic Fractions",
+            "bn": "ছবির মাধ্যমে ও সাধারণ ভগ্নাংশ"
+          },
+          "orderIndex": 0,
+          "lessons": [
+            {
+              "id": "lesson_p4_frac_1",
+              "moduleId": "mod_p4_fractions",
+              "title": {
+                "en": "Halves, Thirds & Quarters",
+                "bn": "অর্ধেক, এক-তৃতীয়াংশ ও এক-চতুর্থাংশ"
+              },
+              "conceptSummary": {
+                "en": "A fraction has a numerator (top: parts taken) and a denominator (bottom: total equal parts of the whole).",
+                "bn": "ভগ্নাংশের ওপরের সংখ্যাটি লব (কয় ভাগ নেওয়া হলো) এবং নিচের সংখ্যাটি হর (মোট কয়টি সমান ভাগ করা হলো)।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_f1_s1",
+                  "title": {
+                    "en": "Sharing a Paratha Equally",
+                    "bn": "একটি পরোটা সমান ভাগে ভাগ করা"
+                  },
+                  "text": {
+                    "en": "Cut 1 paratha into 4 equal quarters. If Riya eats 1 piece, she ate 1/4 (one-quarter). Here 1 is the numerator (parts eaten) and 4 is the denominator (total equal slices).",
+                    "bn": "১টি পরোটাকে সমান ৪ টুকরো করলে প্রতিটি টুকরো হলো ১/৪ (এক-চতুর্থাংশ বা সিকি)। রিয়া ১ টুকরো খেলে সে ১/৪ অংশ খেল—এখানে ১ হলো লব আর ৪ হলো হর।"
+                  },
+                  "latexFormula": "\\frac{\\text{Numerator (parts taken)}}{\\text{Denominator (total equal parts)}} = \\frac{1}{4}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_f1_q1",
+                  "question": {
+                    "en": "A chocolate bar is broken into 4 equal pieces. Aarav eats 3 pieces. What fraction of the bar did he eat?",
+                    "bn": "একটি চকলেটকে সমান ৪ টুকরো করা হলো। আরভ ৩ টুকরো খেল। সে চকলেটটির কত অংশ খেল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "3/4",
+                        "bn": "৩/৪"
+                      },
+                      "latex": "\\frac{3}{4}"
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "4/3",
+                        "bn": "৪/৩"
+                      },
+                      "latex": "\\frac{4}{3}",
+                      "misconceptionTag": "numerator_denominator_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "1/4",
+                        "bn": "১/৪"
+                      },
+                      "latex": "\\frac{1}{4}",
+                      "misconceptionTag": "numerator_denominator_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "numerator_denominator_swap": {
+                      "title": {
+                        "en": "Parts eaten goes on TOP; total equal parts goes on BOTTOM",
+                        "bn": "যত টুকরো খাওয়া হয়েছে তা ওপরে (লব), আর মোট টুকরো নিচে (হর) বসবে"
+                      },
+                      "explanation": {
+                        "en": "3 pieces eaten out of 4 total pieces is 3/4. Writing 4/3 swaps top and bottom, and 1/4 is the part left uneaten.",
+                        "bn": "মোট ৪ টুকরোর মধ্যে ৩ টুকরো খাওয়া হয়েছে, তাই ভগ্নাংশটি ৩/৪। ৪/৩-এ লব ও হর উল্টে গেছে, আর ১/৪ হলো বাকি থাকা অংশ।"
+                      },
+                      "visualCue": {
+                        "en": "Eaten = 3, Total = 4 → 3/4",
+                        "bn": "খাওয়া হয়েছে = ৩, মোট = ৪ → ৩/৪"
+                      },
+                      "latexBreakdown": "\\frac{3}{4}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 3 out of 4 equal pieces is 3/4.",
+                    "bn": "দারুণ! ৪টি সমান টুকরোর মধ্যে ৩টি মানে ৩/৪।"
+                  },
+                  "latexPrompt": "\\frac{3}{4}"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_f1_q2",
+                  "question": {
+                    "en": "A basket has 12 mangoes. Mitu gives 1/4 (one-quarter) of the mangoes to her neighbour. How many mangoes did she give?",
+                    "bn": "একটি ঝুড়িতে ১২টি আম আছে। মিতু আমগুলোর ১/৪ অংশ প্রতিবেশীকে দিল। সে কয়টি আম দিল?"
+                  },
+                  "expectedValue": 3.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "mangoes",
+                    "bn": "টি আম"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Finding 1/4 means dividing the total into 4 equal parts.",
+                      "bn": "ধাপ ১: ১/৪ অংশ বের করা মানে মোট আমকে সমান ৪ ভাগে ভাগ করা।"
+                    },
+                    {
+                      "en": "Step 2: 12 ÷ 4 = 3 mangoes.",
+                      "bn": "ধাপ ২: ১২ ÷ ৪ = ৩টি আম।"
+                    }
+                  ],
+                  "latexPrompt": "\\frac{1}{4} \\times 12 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p4_frac_2",
+              "moduleId": "mod_p4_fractions",
+              "title": {
+                "en": "Comparing Unit Fractions",
+                "bn": "একক ভগ্নাংশের তুলনা"
+              },
+              "conceptSummary": {
+                "en": "When the same whole is cut into MORE equal pieces, each piece gets SMALLER! So 1/2 > 1/3 > 1/4 > 1/8.",
+                "bn": "একই জিনিসকে যত বেশি সমান ভাগে কাটা হয়, প্রতিটি ভাগ তত ছোট হয়ে যায়! তাই ১/২ > ১/৩ > ১/৪ > ১/৮।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_f2_s1",
+                  "title": {
+                    "en": "Bigger Denominator = Smaller Slice!",
+                    "bn": "হর বড় হলে টুকরো ছোট হয়!"
+                  },
+                  "text": {
+                    "en": "Imagine two identical round rotis. Roti A is shared by 2 friends (each gets 1/2). Roti B is shared by 4 friends (each gets 1/4). Who gets a bigger piece? The one with 1/2! More cuts = smaller pieces.",
+                    "bn": "দুটি সমান রুটির কথা ভাবো। প্রথম রুটি ২ জনে ভাগ করলে প্রত্যেকে পায় ১/২। দ্বিতীয় রুটি ৪ জনে ভাগ করলে প্রত্যেকে পায় ১/৪। কে বড় টুকরো পেল? ১/২! বেশি ভাগে ভাগ করলে টুকরো ছোট হয়।"
+                  },
+                  "latexFormula": "\\frac{1}{2} > \\frac{1}{3} > \\frac{1}{4} > \\frac{1}{6}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_f2_q1",
+                  "question": {
+                    "en": "Which fraction is LARGER: 1/3 or 1/6?",
+                    "bn": "কোন ভগ্নাংশটি বড়: ১/৩ নাকি ১/৬?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "1/3",
+                        "bn": "১/৩"
+                      },
+                      "latex": "\\frac{1}{3}"
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "1/6",
+                        "bn": "১/৬"
+                      },
+                      "latex": "\\frac{1}{6}",
+                      "misconceptionTag": "larger_denominator_means_larger_fraction"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "Both are equal",
+                        "bn": "দুটোই সমান"
+                      },
+                      "misconceptionTag": "larger_denominator_means_larger_fraction"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "larger_denominator_means_larger_fraction": {
+                      "title": {
+                        "en": "A bigger denominator means MORE cuts, so SMALLER pieces!",
+                        "bn": "নিচের সংখ্যা (হর) বড় মানে বেশি টুকরো, তাই প্রতিটি টুকরো ছোট!"
+                      },
+                      "explanation": {
+                        "en": "Even though 6 > 3, sharing 1 cake among 6 people gives smaller slices than sharing it among 3 people! So 1/3 > 1/6.",
+                        "bn": "যদিও ৬ > ৩, কিন্তু ১টি কেক ৬ জনে ভাগ করলে ৩ জনে ভাগ করার চেয়ে ছোট টুকরো পাওয়া যায়! তাই ১/৩ > ১/৬।"
+                      },
+                      "visualCue": {
+                        "en": "3 shares → bigger piece than 6 shares",
+                        "bn": "৩ ভাগের ১ ভাগ > ৬ ভাগের ১ ভাগ"
+                      },
+                      "latexBreakdown": "\\frac{1}{3} > \\frac{1}{6}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! Sharing among 3 gives bigger slices than sharing among 6, so 1/3 > 1/6.",
+                    "bn": "একদম ঠিক! ৩ জনে ভাগ করলে ৬ জনে ভাগ করার চেয়ে বড় টুকরো পাওয়া যায়, তাই ১/৩ > ১/৬।"
+                  },
+                  "latexPrompt": "\\frac{1}{3} > \\frac{1}{6}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_f2_q2",
+                  "question": {
+                    "en": "Diya ate 1/4 of a pizza and Rohan ate 1/8 of an identical pizza. Who ate MORE pizza?",
+                    "bn": "দিয়া একটি পিৎজার ১/৪ অংশ খেল এবং রোহান একই মাপের আরেকটি পিৎজার ১/৮ অংশ খেল। কে বেশি পিৎজা খেল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "Diya (1/4)",
+                        "bn": "দিয়া (১/৪)"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "Rohan (1/8)",
+                        "bn": "রোহান (১/৮)"
+                      },
+                      "misconceptionTag": "larger_denominator_means_larger_fraction"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "Both ate the same",
+                        "bn": "দুজনই সমান খেল"
+                      },
+                      "misconceptionTag": "larger_denominator_means_larger_fraction"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "larger_denominator_means_larger_fraction": {
+                      "title": {
+                        "en": "1/4 is twice as big as 1/8!",
+                        "bn": "১/৪ অংশ হলো ১/৮ অংশের দ্বিগুণ বড়!"
+                      },
+                      "explanation": {
+                        "en": "Cutting into 8 pieces makes tiny slices compared to cutting into 4 pieces. In fact, 1/4 = 2/8 > 1/8, so Diya ate more!",
+                        "bn": "৮ টুকরো করলে ৪ টুকরোর চেয়ে অনেক ছোট টুকরো হয়। আসলে ১/৪ = ২/৮ > ১/৮, তাই দিয়া বেশি খেয়েছে!"
+                      },
+                      "visualCue": {
+                        "en": "1/4 = 2/8 > 1/8",
+                        "bn": "১/৪ = ২/৮ > ১/৮"
+                      },
+                      "latexBreakdown": "\\frac{1}{4} = \\frac{2}{8} > \\frac{1}{8}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 1/4 is bigger than 1/8, so Diya ate more.",
+                    "bn": "ঠিক বলেছ! ১/৪ অংশ ১/৮-এর চেয়ে বড়, তাই দিয়া বেশি পিৎজা খেয়েছে।"
+                  },
+                  "latexPrompt": "\\frac{1}{4} > \\frac{1}{8}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_f2_q3",
+                  "question": {
+                    "en": "How many quarters (1/4) make 1 full roti?",
+                    "bn": "কয়টি এক-চতুর্থাংশ (১/৪) মিলে ১টি সম্পূর্ণ রুটি হয়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "4 quarters",
+                        "bn": "৪টি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "2 quarters",
+                        "bn": "২টি"
+                      },
+                      "misconceptionTag": "numerator_denominator_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "1 quarter",
+                        "bn": "১টি"
+                      },
+                      "misconceptionTag": "numerator_denominator_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "numerator_denominator_swap": {
+                      "title": {
+                        "en": "The denominator 4 tells how many equal parts make 1 whole",
+                        "bn": "হর ৪ বলে দেয় কয়টি সমান টুকরোয় ১টি গোটা জিনিস হয়"
+                      },
+                      "explanation": {
+                        "en": "1/4 + 1/4 + 1/4 + 1/4 = 4/4 = 1 whole roti. Two quarters only make 1/2 (half).",
+                        "bn": "১/৪ + ১/৪ + ১/৪ + ১/৪ = ৪/৪ = ১টি সম্পূর্ণ রুটি। ২টি টুকরোয় মাত্র অর্ধেক (১/২) হয়।"
+                      },
+                      "visualCue": {
+                        "en": "4/4 = 1 whole",
+                        "bn": "৪/৪ = ১ সম্পূর্ণ"
+                      },
+                      "latexBreakdown": "\\frac{4}{4} = 1"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Yes! 4 quarters make 1 whole (4/4 = 1).",
+                    "bn": "একদম ঠিক! ৪টি সিকি বা এক-চতুর্থাংশ মিলে ১টি সম্পূর্ণ রুটি হয়।"
+                  },
+                  "latexPrompt": "\\frac{4}{4} = 1"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_f2_q4",
+                  "question": {
+                    "en": "A ribbon is 18 cm long. Priya cuts 1/3 (one-third) of the ribbon. How many cm did she cut?",
+                    "bn": "একটি ফিতে ১৮ সেমি লম্বা। প্রিয়া ফিতেটির ১/৩ অংশ কেটে নিল। সে কত সেমি কাটল?"
+                  },
+                  "expectedValue": 6.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "cm",
+                    "bn": "সেমি"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: One-third (1/3) means divide by 3.",
+                      "bn": "ধাপ ১: এক-তৃতীয়াংশ (১/৩) মানে ৩ দিয়ে ভাগ করো।"
+                    },
+                    {
+                      "en": "Step 2: 18 ÷ 3 = 6 cm.",
+                      "bn": "ধাপ ২: ১৮ ÷ ৩ = ৬ সেমি।"
+                    }
+                  ],
+                  "latexPrompt": "\\frac{1}{3} \\times 18 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p4_f2_m1",
+                  "triggerMisconceptionTag": "larger_denominator_means_larger_fraction",
+                  "question": {
+                    "en": "Mastery Check: Which is the SMALLEST fraction among 1/2, 1/5, and 1/10?",
+                    "bn": "দক্ষতা যাচাই: ১/২, ১/৫ এবং ১/১০-এর মধ্যে সবচেয়ে ছোট ভগ্নাংশ কোনটি?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "1/10",
+                        "bn": "১/১০"
+                      },
+                      "latex": "\\frac{1}{10}"
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "1/2",
+                        "bn": "১/২"
+                      },
+                      "latex": "\\frac{1}{2}",
+                      "misconceptionTag": "larger_denominator_means_larger_fraction"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "1/5",
+                        "bn": "১/৫"
+                      },
+                      "latex": "\\frac{1}{5}",
+                      "misconceptionTag": "larger_denominator_means_larger_fraction"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Cutting into 10 equal parts gives the smallest pieces, so 1/10 is the smallest!",
+                    "bn": "১০টি সমান ভাগে কাটলে প্রতিটি টুকরো সবচেয়ে ছোট হয়, তাই ১/১০ সবচেয়ে ছোট!"
+                  },
+                  "latexPrompt": "\\frac{1}{10} < \\frac{1}{5} < \\frac{1}{2}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p4_time",
+          "courseId": "course_primary_04_fractions_time_measurement",
+          "title": {
+            "en": "Reading Clock & Elapsed Time",
+            "bn": "ঘড়ি দেখা ও সময়ের হিসাব"
+          },
+          "orderIndex": 1,
+          "lessons": [
+            {
+              "id": "lesson_p4_time_1",
+              "moduleId": "mod_p4_time",
+              "title": {
+                "en": "Reading Analog Clocks (Hours & Minutes)",
+                "bn": "ঘড়ির কাঁটা দেখে সময় পড়া (ঘণ্টা ও মিনিট)"
+              },
+              "conceptSummary": {
+                "en": "The short hand shows hours; the long hand shows minutes (each clock number = 5 minutes). 1 hour = 60 minutes, NOT 100!",
+                "bn": "ছোট কাঁটা ঘণ্টা আর বড় কাঁটা মিনিট দেখায় (ঘড়ির প্রতিটি সংখ্যা = ৫ মিনিট)। ১ ঘণ্টা = ৬০ মিনিট, ১০০ নয়!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_t1_s1",
+                  "title": {
+                    "en": "60 Minutes Make 1 Hour (Base-60 Clock!)",
+                    "bn": "৬০ মিনিটে ১ ঘণ্টা হয় (১০০ মিনিটে নয়!)"
+                  },
+                  "text": {
+                    "en": "On a clock face, skip count by 5s for the minute hand: 1 → 5 min, 3 → 15 min (quarter past), 6 → 30 min (half past), 9 → 45 min (quarter to), 12 → 60 min (next full hour!).",
+                    "bn": "ঘড়িতে মিনিটের কাঁটা প্রতি ঘরে ৫ মিনিট করে গোনে: ১ → ৫ মি, ৩ → ১৫ মি (সোয়া), ৬ → ৩০ মি (সাড়ে), ৯ → ৪৫ মি (পৌনে), আর ১২-তে পৌঁছালে ৬০ মিনিট পূর্ণ হয়ে নতুন ঘণ্টা শুরু হয়!"
+                  },
+                  "latexFormula": "1\\text{ hour} = 60\\text{ minutes}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_t1_q1",
+                  "question": {
+                    "en": "On a wall clock, the short (hour) hand is just past 4 and the long (minute) hand points directly at 6. What time is it?",
+                    "bn": "দেয়াল ঘড়িতে ছোট (ঘণ্টার) কাঁটা ৪ পার হয়েছে আর বড় (মিনিটের) কাঁটা ঠিক ৬-এর ঘরে আছে। এখন কটা বাজে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "4:30",
+                        "bn": "৪:৩০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "4:06",
+                        "bn": "৪:০৬"
+                      },
+                      "misconceptionTag": "clock_hand_swap"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "6:20",
+                        "bn": "৬:২০"
+                      },
+                      "misconceptionTag": "clock_hand_swap"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "clock_hand_swap": {
+                      "title": {
+                        "en": "Short hand = Hours (4); Long hand at 6 = 6 × 5 = 30 minutes!",
+                        "bn": "ছোট কাঁটা ঘণ্টা (৪) আর বড় কাঁটা ৬-এ মানে ৬ × ৫ = ৩০ মিনিট!"
+                      },
+                      "explanation": {
+                        "en": "Multiply the minute hand's number by 5: 6 × 5 = 30 minutes. So it is 4:30 (half past 4), not 4:06 or 6:20.",
+                        "bn": "মিনিটের কাঁটা যে সংখ্যায় থাকে তাকে ৫ দিয়ে গুণ করতে হয়: ৬ × ৫ = ৩০ মিনিট। তাই সময় হলো ৪:৩০ (সাড়ে চারটে)।"
+                      },
+                      "visualCue": {
+                        "en": "6 × 5 = 30 minutes → 4:30",
+                        "bn": "৬ × ৫ = ৩০ মিনিট → ৪:৩০"
+                      },
+                      "latexBreakdown": "6 \\times 5 = 30\\text{ min} \\implies 4:30"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 6 × 5 = 30 minutes, so the time is 4:30.",
+                    "bn": "একদম ঠিক! ৬ × ৫ = ৩০ মিনিট, তাই এখন ৪:৩০ (সাড়ে চারটে) বাজে।"
+                  },
+                  "latexPrompt": "4:30"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_t1_q2",
+                  "question": {
+                    "en": "How many minutes are there in 1 hour and 25 minutes?",
+                    "bn": "১ ঘণ্টা ২৫ মিনিটে মোট কত মিনিট হয়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "85 minutes",
+                        "bn": "৮৫ মিনিট"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "125 minutes",
+                        "bn": "১২৫ মিনিট"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "65 minutes",
+                        "bn": "৬৫ মিনিট"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "time_base_100_error": {
+                      "title": {
+                        "en": "1 hour is 60 minutes, NOT 100 minutes!",
+                        "bn": "১ ঘণ্টা মানে ৬০ মিনিট, ১০০ মিনিট নয়!"
+                      },
+                      "explanation": {
+                        "en": "Using 100 gives 100 + 25 = 125 (wrong!). Always use 60 minutes per hour: 60 + 25 = 85 minutes.",
+                        "bn": "১০০ ধরলে ১০০ + ২৫ = ১২৫ হয়ে যায় (ভুল!)। ১ ঘণ্টা = ৬০ মিনিট, তাই ৬০ + ২৫ = ৮৫ মিনিট।"
+                      },
+                      "visualCue": {
+                        "en": "60 + 25 = 85 min",
+                        "bn": "৬০ + ২৫ = ৮৫ মিনিট"
+                      },
+                      "latexBreakdown": "60 + 25 = 85\\text{ min}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 60 + 25 = 85 minutes.",
+                    "bn": "খুব ভালো! ৬০ + ২৫ = ৮৫ মিনিট।"
+                  },
+                  "latexPrompt": "60 + 25 = 85"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_t1_q3",
+                  "question": {
+                    "en": "How many minutes are in 2 hours?",
+                    "bn": "২ ঘণ্টায় কত মিনিট হয়?"
+                  },
+                  "expectedValue": 120.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "minutes",
+                    "bn": "মিনিট"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 1 hour = 60 minutes.",
+                      "bn": "ধাপ ১: ১ ঘণ্টা = ৬০ মিনিট।"
+                    },
+                    {
+                      "en": "Step 2: 2 hours = 2 × 60 = 120 minutes.",
+                      "bn": "ধাপ ২: ২ ঘণ্টা = ২ × ৬০ = ১২০ মিনিট।"
+                    }
+                  ],
+                  "latexPrompt": "2 \\times 60 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p4_time_2",
+              "moduleId": "mod_p4_time",
+              "title": {
+                "en": "Elapsed Time Across the Hour",
+                "bn": "এক ঘণ্টা পেরিয়ে সময়ের হিসাব"
+              },
+              "conceptSummary": {
+                "en": "To add minutes across an hour, first jump to the next full hour (:00 at 60 minutes), then add the remaining minutes!",
+                "bn": "সময় যোগ করতে গিয়ে ৬০ মিনিট পেরিয়ে গেলে আগে পরের পূর্ণ ঘণ্টায় (:০০) পৌঁছাও, তারপর বাকি মিনিট যোগ করো!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_t2_s1",
+                  "title": {
+                    "en": "Jump to the Next Full Hour!",
+                    "bn": "পরের পূর্ণ ঘণ্টায় লাফ দাও!"
+                  },
+                  "text": {
+                    "en": "Suppose drawing class starts at 3:45 and lasts 30 minutes. First jump 15 minutes from 3:45 to 4:00 (45 + 15 = 60 min!). Then add the leftover 15 minutes → 4:15! Never write 3:75!",
+                    "bn": "ধরো আঁকার ক্লাস ৩:৪৫-এ শুরু হয়ে ৩০ মিনিট চলে। আগে ৩:৪৫ থেকে ১৫ মিনিট এগিয়ে ৪:০০-তে যাও (৪৫ + ১৫ = ৬০ মি!)। তারপর বাকি ১৫ মিনিট যোগ করো → ৪:১৫! ভুলেও ৩:৭৫ লিখো না!"
+                  },
+                  "latexFormula": "3:45 \\xrightarrow{+15\\text{ min}} 4:00 \\xrightarrow{+15\\text{ min}} 4:15"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_t2_q1",
+                  "question": {
+                    "en": "Sayan starts homework at 5:40 PM and finishes 35 minutes later. What time does he finish?",
+                    "bn": "সায়ন বিকেল ৫:৪০-এ হোমওয়ার্ক শুরু করে ৩৫ মিনিট পর শেষ করল। সে কটার সময় শেষ করল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "6:15 PM",
+                        "bn": "৬:১৫ বিকেল"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "5:75 PM",
+                        "bn": "৫:৭৫ বিকেল"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "6:05 PM",
+                        "bn": "৬:০৫ বিকেল"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "time_base_100_error": {
+                      "title": {
+                        "en": "60 minutes roll over into 1 new hour!",
+                        "bn": "৬০ মিনিট হলেই নতুন ঘণ্টা শুরু হয়ে যায়!"
+                      },
+                      "explanation": {
+                        "en": "40 + 35 = 75 minutes. Since 60 minutes = 1 hour, 75 min = 1 hour + 15 min! Add to 5:00 → 6:15 PM.",
+                        "bn": "৪০ + ৩৫ = ৭৫ মিনিট। ৬০ মিনিটে ১ ঘণ্টা হয় বলে ৭৫ মিনিট = ১ ঘণ্টা ১৫ মিনিট! ৫টার সাথে যোগ করলে ৬:১৫ হবে।"
+                      },
+                      "visualCue": {
+                        "en": "5:40 + 20 min = 6:00; + 15 min = 6:15",
+                        "bn": "৫:৪০ + ২০ মি = ৬:০০; + ১৫ মি = ৬:১৫"
+                      },
+                      "latexBreakdown": "5:40 + 35\\text{ min} = 6:15"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Awesome! 5:40 + 20 min = 6:00, plus 15 min = 6:15 PM.",
+                    "bn": "দুর্দান্ত! ৫:৪০ + ২০ মি = ৬:০০, তার সাথে ১৫ মি = ৬:১৫।"
+                  },
+                  "latexPrompt": "5:40 + 35\\text{ min} = 6:15"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_t2_q2",
+                  "question": {
+                    "en": "A train leaves at 9:45 AM and reaches the next station at 10:15 AM. How many minutes did the journey take?",
+                    "bn": "একটি ট্রেন সকাল ৯:৪৫-এ ছেড়ে পরের স্টেশনে ১০:১৫-এ পৌঁছাল। যাত্রায় কত মিনিট সময় লাগল?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "30 minutes",
+                        "bn": "৩০ মিনিট"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "70 minutes",
+                        "bn": "৭০ মিনিট"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "60 minutes",
+                        "bn": "৬০ মিনিট"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "time_base_100_error": {
+                      "title": {
+                        "en": "Do NOT subtract 1015 − 945 as ordinary base-100 numbers!",
+                        "bn": "১০১৫ − ৯৪৫ সাধারণ সংখ্যার মতো বিয়োগ কোরো না!"
+                      },
+                      "explanation": {
+                        "en": "1015 − 945 = 70 treats 1 hour as 100 minutes! Instead count via 10:00: from 9:45 to 10:00 is 15 min, plus 15 min to 10:15 = 30 minutes!",
+                        "bn": "১০১৫ − ৯৪৫ = ৭০ করলে ১ ঘণ্টাকে ১০০ মিনিট ধরা হয়ে যায়! বরং ১০:০০ ধরে গোনো: ৯:৪৫ থেকে ১০:০০ হলো ১৫ মি, আর ১০:১৫ পর্যন্ত আরও ১৫ মি = মোট ৩০ মিনিট!"
+                      },
+                      "visualCue": {
+                        "en": "15 min + 15 min = 30 min",
+                        "bn": "১৫ মিনিট + ১৫ মিনিট = ৩০ মিনিট"
+                      },
+                      "latexBreakdown": "15 + 15 = 30\\text{ min}"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Brilliant! 15 minutes to 10:00 + 15 minutes after 10:00 = 30 minutes.",
+                    "bn": "খুব ভালো! ১০:০০ পর্যন্ত ১৫ মিনিট + পরে ১৫ মিনিট = ৩০ মিনিট।"
+                  },
+                  "latexPrompt": "15 + 15 = 30\\text{ min}"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_t2_q3",
+                  "question": {
+                    "en": "A cartoon show runs from 4:50 PM to 5:25 PM. How many minutes long is the show?",
+                    "bn": "একটি কার্টুন শো বিকেল ৪:৫০ থেকে ৫:২৫ পর্যন্ত চলে। শো-টি কত মিনিটের?"
+                  },
+                  "expectedValue": 35.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "minutes",
+                    "bn": "মিনিট"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: From 4:50 to 5:00 is 10 minutes.",
+                      "bn": "ধাপ ১: ৪:৫০ থেকে ৫:০০ পর্যন্ত ১০ মিনিট।"
+                    },
+                    {
+                      "en": "Step 2: From 5:00 to 5:25 is 25 minutes. Total: 10 + 25 = 35 minutes.",
+                      "bn": "ধাপ ২: ৫:০০ থেকে ৫:২৫ পর্যন্ত ২৫ মিনিট। মোট: ১০ + ২৫ = ৩৫ মিনিট।"
+                    }
+                  ],
+                  "latexPrompt": "10 + 25 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p4_t2_m1",
+                  "triggerMisconceptionTag": "time_base_100_error",
+                  "question": {
+                    "en": "Mastery Check: School starts at 10:30 AM and lunch break is at 1:15 PM. How long after 10:30 AM is 11:15 AM?",
+                    "bn": "দক্ষতা যাচাই: সকাল ১০:৩০ থেকে ১১:১৫ পর্যন্ত কত মিনিট সময়?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "45 minutes",
+                        "bn": "৪৫ মিনিট"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "85 minutes",
+                        "bn": "৮৫ মিনিট"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "55 minutes",
+                        "bn": "৫৫ মিনিট"
+                      },
+                      "misconceptionTag": "time_base_100_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "From 10:30 to 11:00 is 30 minutes, plus 15 minutes to 11:15 = 45 minutes!",
+                    "bn": "১০:৩০ থেকে ১১:০০ হলো ৩০ মিনিট, আর ১১:১৫ পর্যন্ত আরও ১৫ মিনিট = মোট ৪৫ মিনিট!"
+                  },
+                  "latexPrompt": "30 + 15 = 45\\text{ min}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p4_currency",
+          "courseId": "course_primary_04_fractions_time_measurement",
+          "title": {
+            "en": "Indian Currency (₹ & Paise)",
+            "bn": "ভারতীয় মুদ্রা (টাকা ও পয়সা)"
+          },
+          "orderIndex": 2,
+          "lessons": [
+            {
+              "id": "lesson_p4_cur_1",
+              "moduleId": "mod_p4_currency",
+              "title": {
+                "en": "Converting Rupees (₹) and Paise",
+                "bn": "টাকা ও পয়সার রূপান্তর"
+              },
+              "conceptSummary": {
+                "en": "1 Rupee (₹1) = 100 paise. Always write paise with TWO digits after the dot: ₹5 and 5 paise is ₹5.05, not ₹5.5!",
+                "bn": "১ টাকা = ১০০ পয়সা। দশমিকের পর পয়সা সবসময় দুই অঙ্কে লিখতে হয়: ৫ টাকা ৫ পয়সা হলো ₹5.05, ₹5.5 নয়!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_c1_s1",
+                  "title": {
+                    "en": "₹1 = 100 Paise (Two Digits After the Dot!)",
+                    "bn": "১ টাকা = ১০০ পয়সা (দশমিকের পরে ২ অঙ্ক!)"
+                  },
+                  "text": {
+                    "en": "To convert rupees to paise, multiply by 100: ₹4 = 400 paise, and ₹3.50 = 350 paise. Watch out: ₹6.05 means 6 rupees and 5 paise, while ₹6.50 means 6 rupees and 50 paise!",
+                    "bn": "টাকাকে পয়সা করতে ১০০ দিয়ে গুণ করো: ৪ টাকা = ৪০০ পয়সা, আর ₹3.50 = ৩৫০ পয়সা। খেয়াল রেখো: ₹6.05 মানে ৬ টাকা ৫ পয়সা, আর ₹6.50 মানে ৬ টাকা ৫০ পয়সা!"
+                  },
+                  "latexFormula": "\\text{₹}1 = 100\\text{ paise}, \\quad \\text{₹}6.05 = 605\\text{ paise}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_c1_q1",
+                  "question": {
+                    "en": "How do you write '7 rupees and 5 paise' in decimal rupee notation?",
+                    "bn": "'৭ টাকা ৫ পয়সা'-কে দশমিক টাকায় কীভাবে লিখবে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹7.05",
+                        "bn": "₹৭.০৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹7.5",
+                        "bn": "₹৭.৫"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹70.5",
+                        "bn": "₹৭০.৫"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "rupee_paise_conversion_error": {
+                      "title": {
+                        "en": "Paise always take TWO places after the dot!",
+                        "bn": "দশমিকের পর পয়সার জন্য সবসময় ২টি ঘর থাকে!"
+                      },
+                      "explanation": {
+                        "en": "₹7.5 equals ₹7.50 (7 rupees 50 paise!). For 5 paise, put a 0 in the tenths place: ₹7.05.",
+                        "bn": "₹৭.৫ মানে হলো ₹৭.৫০ (৭ টাকা ৫০ পয়সা!)। ৫ পয়সা লিখতে দশমিকের পর একটি ০ দিয়ে ₹৭.০৫ লিখতে হবে।"
+                      },
+                      "visualCue": {
+                        "en": "5 paise = .05 → ₹7.05",
+                        "bn": "৫ পয়সা = .০৫ → ₹৭.০৫"
+                      },
+                      "latexBreakdown": "\\text{₹}7 + 5\\text{ p} = \\text{₹}7.05"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! 7 rupees and 5 paise is ₹7.05.",
+                    "bn": "একদম ঠিক! ৭ টাকা ৫ পয়সা হলো ₹৭.০৫।"
+                  },
+                  "latexPrompt": "\\text{₹}7.05"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_c1_q2",
+                  "question": {
+                    "en": "Convert 450 paise into rupees.",
+                    "bn": "৪৫০ পয়সা মানে কত টাকা?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹4.50",
+                        "bn": "₹৪.৫০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹45.00",
+                        "bn": "₹৪৫.০০"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹4.05",
+                        "bn": "₹৪.০৫"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "rupee_paise_conversion_error": {
+                      "title": {
+                        "en": "Divide paise by 100 (move dot 2 places left)",
+                        "bn": "পয়সাকে ১০০ দিয়ে ভাগ করো (ডান থেকে ২ ঘর আগে দশমিক)"
+                      },
+                      "explanation": {
+                        "en": "400 paise = ₹4, and 50 paise = ₹0.50. Together: 450 paise = ₹4.50.",
+                        "bn": "৪০০ পয়সা = ৪ টাকা, আর ৫০ পয়সা = ৫০ পয়সা। একসাথে ৪৫০ পয়সা = ₹৪.৫০।"
+                      },
+                      "visualCue": {
+                        "en": "450 p = 400 p + 50 p = ₹4.50",
+                        "bn": "৪৫০ প = ৪০০ প + ৫০ প = ₹৪.৫০"
+                      },
+                      "latexBreakdown": "450\\text{ p} = \\text{₹}4.50"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! 450 paise = ₹4.50.",
+                    "bn": "দারুণ! ৪৫০ পয়সা = ₹৪.৫০।"
+                  },
+                  "latexPrompt": "450\\text{ p} = \\text{₹}4.50"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_c1_q3",
+                  "question": {
+                    "en": "How many 50-paise coins make ₹4?",
+                    "bn": "কয়টি ৫০ পয়সার কয়েন মিলে ৪ টাকা হয়?"
+                  },
+                  "expectedValue": 8.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "coins",
+                    "bn": "টি কয়েন"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Two 50-paise coins make ₹1 (50 + 50 = 100 paise).",
+                      "bn": "ধাপ ১: ২টি ৫০ পয়সার কয়েনে ১ টাকা হয় (৫০ + ৫০ = ১০০ পয়সা)।"
+                    },
+                    {
+                      "en": "Step 2: For ₹4, multiply 4 × 2 = 8 coins.",
+                      "bn": "ধাপ ২: ৪ টাকার জন্য ৪ × ২ = ৮টি কয়েন লাগবে।"
+                    }
+                  ],
+                  "latexPrompt": "4 \\times 2 = ?"
+                }
+              ]
+            },
+            {
+              "id": "lesson_p4_cur_2",
+              "moduleId": "mod_p4_currency",
+              "title": {
+                "en": "Making Bills & Counting Change",
+                "bn": "দোকানের বিল ও ভাংতি গোনা"
+              },
+              "conceptSummary": {
+                "en": "Add rupees with rupees and paise with paise—whenever paise reach 100, trade 100 paise for ₹1!",
+                "bn": "টাকার সাথে টাকা আর পয়সার সাথে পয়সা যোগ করো—পয়সা ১০০ হলেই তা ১ টাকা হয়ে টাকার ঘরে যোগ হবে!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_c2_s1",
+                  "title": {
+                    "en": "Trading 100 Paise for ₹1",
+                    "bn": "১০০ পয়সা জমিয়ে ১ টাকা বানানো"
+                  },
+                  "text": {
+                    "en": "An eraser costs ₹4.50 and a sharpener costs ₹7.50. Add paise: 50 p + 50 p = 100 p = ₹1! Add rupees: ₹4 + ₹7 + ₹1 = ₹12.00.",
+                    "bn": "একটি রাবার ₹৪.৫০ আর একটি শার্পনার ₹৭.৫০। পয়সা যোগ করো: ৫০ প + ৫০ প = ১০০ প = ১ টাকা! টাকা যোগ করো: ৪ + ৭ + ১ = ১২ টাকা।"
+                  },
+                  "latexFormula": "\\text{₹}4.50 + \\text{₹}7.50 = \\text{₹}12.00"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_c2_q1",
+                  "question": {
+                    "en": "Ananya buys a pen for ₹12.50 and a ruler for ₹8.50. What is her total bill?",
+                    "bn": "অনন্যা ₹১২.৫০ দিয়ে একটি পেন ও ₹৮.৫০ দিয়ে একটি স্কেল কিনল। তার মোট বিল কত হলো?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹21.00",
+                        "bn": "₹২১.০০"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹20.10",
+                        "bn": "₹২০.১০"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹20.00",
+                        "bn": "₹২০.০০"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "rupee_paise_conversion_error": {
+                      "title": {
+                        "en": "50 paise + 50 paise = 100 paise = ₹1!",
+                        "bn": "৫০ পয়সা + ৫০ পয়সা = ১০০ পয়সা = ১ টাকা!"
+                      },
+                      "explanation": {
+                        "en": "₹12 + ₹8 = ₹20, and 50 p + 50 p = ₹1. Total = ₹20 + ₹1 = ₹21.00!",
+                        "bn": "১২ টাকা + ৮ টাকা = ২০ টাকা, আর ৫০ প + ৫০ প = ১ টাকা। মোট = ২০ + ১ = ২১ টাকা!"
+                      },
+                      "visualCue": {
+                        "en": "₹20 + ₹1 = ₹21.00",
+                        "bn": "২০ টাকা + ১ টাকা = ২১ টাকা"
+                      },
+                      "latexBreakdown": "12.50 + 8.50 = 21.00"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Spot on! ₹12.50 + ₹8.50 = ₹21.00.",
+                    "bn": "একদম ঠিক! ₹১২.৫০ + ₹৮.৫০ = ₹২১.০০।"
+                  },
+                  "latexPrompt": "\\text{₹}12.50 + \\text{₹}8.50 = \\text{₹}21.00"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_c2_q2",
+                  "question": {
+                    "en": "Ravi has one ₹100 note, two ₹20 notes, and three ₹5 coins. How much money does he have in total?",
+                    "bn": "রবির কাছে ১টি ১০০ টাকার নোট, ২টি ২০ টাকার নোট ও ৩টি ৫ টাকার কয়েন আছে। তার কাছে মোট কত টাকা আছে?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹155",
+                        "bn": "১৫৫ টাকা"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹125",
+                        "bn": "১২৫ টাকা"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹145",
+                        "bn": "১৪৫ টাকা"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "rupee_paise_conversion_error": {
+                      "title": {
+                        "en": "Count every note and coin carefully!",
+                        "bn": "প্রতিটি নোট ও কয়েন আলাদা করে গোনো!"
+                      },
+                      "explanation": {
+                        "en": "1 × ₹100 = ₹100; 2 × ₹20 = ₹40; 3 × ₹5 = ₹15. Add them: 100 + 40 + 15 = ₹155.",
+                        "bn": "১ × ১০০ = ১০০ টাকা; ২ × ২০ = ৪০ টাকা; ৩ × ৫ = ১৫ টাকা। মোট ১০০ + ৪০ + ১৫ = ১৫৫ টাকা।"
+                      },
+                      "visualCue": {
+                        "en": "100 + 40 + 15 = 155",
+                        "bn": "১০০ + ৪০ + ১৫ = ১৫৫"
+                      },
+                      "latexBreakdown": "100 + 40 + 15 = 155"
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Great! ₹100 + ₹40 + ₹15 = ₹155.",
+                    "bn": "খুব ভালো! ১০০ + ৪০ + ১৫ = ১৫৫ টাকা।"
+                  },
+                  "latexPrompt": "100 + 40 + 15 = 155"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_c2_q3",
+                  "question": {
+                    "en": "A packet of biscuits costs ₹22.50. Kabita gives a ₹50 note. How many rupees (in decimals, e.g. 27.5) does she get back?",
+                    "bn": "এক প্যাকেট বিস্কুটের দাম ₹২২.৫০। কবিতা ৫০ টাকার নোট দিল। সে কত টাকা ফেরত পাবে?"
+                  },
+                  "expectedValue": 27.5,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "₹",
+                    "bn": "টাকা"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: From ₹22.50 to ₹23.00 is ₹0.50.",
+                      "bn": "ধাপ ১: ₹২২.৫০ থেকে ₹২৩.০০ পর্যন্ত ০.৫০ টাকা।"
+                    },
+                    {
+                      "en": "Step 2: From ₹23 to ₹50 is ₹27. Together: ₹27.50 (enter 27.5).",
+                      "bn": "ধাপ ২: ২৩ থেকে ৫০ হলো ২৭ টাকা। মোট ₹২৭.৫০ (27.5 লেখো)।"
+                    }
+                  ],
+                  "latexPrompt": "50.00 - 22.50 = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p4_c2_m1",
+                  "triggerMisconceptionTag": "rupee_paise_conversion_error",
+                  "question": {
+                    "en": "Mastery Check: Write 905 paise in rupees.",
+                    "bn": "দক্ষতা যাচাই: ৯০৫ পয়সাকে টাকায় লেখো।"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "₹9.05",
+                        "bn": "₹৯.০৫"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "₹9.50",
+                        "bn": "₹৯.৫০"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "₹90.50",
+                        "bn": "₹৯০.৫০"
+                      },
+                      "misconceptionTag": "rupee_paise_conversion_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "900 paise = ₹9 and 5 paise = ₹0.05, so 905 paise = ₹9.05!",
+                    "bn": "৯০০ পয়সা = ৯ টাকা আর ৫ পয়সা = ০.০৫ টাকা, তাই ৯০৫ পয়সা = ₹৯.০৫!"
+                  },
+                  "latexPrompt": "905\\text{ p} = \\text{₹}9.05"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mod_p4_shapes_perimeter",
+          "courseId": "course_primary_04_fractions_time_measurement",
+          "title": {
+            "en": "Basic Shapes & Perimeter",
+            "bn": "জ্যামিতিক আকার ও পরিসীমা"
+          },
+          "orderIndex": 3,
+          "lessons": [
+            {
+              "id": "lesson_p4_shp_1",
+              "moduleId": "mod_p4_shapes_perimeter",
+              "title": {
+                "en": "Sides, Corners & What Perimeter Means",
+                "bn": "বাহু, কোণ এবং পরিসীমা কাকে বলে"
+              },
+              "conceptSummary": {
+                "en": "Perimeter is the total boundary length ALL THE WAY AROUND a shape (like building a fence). Area is the space inside!",
+                "bn": "পরিসীমা হলো কোনো আকারের চারপাশের মোট দৈর্ঘ্য (যেন বাগানের চারদিকে বেড়া দেওয়া)। আর ক্ষেত্রফল হলো ভেতরের জায়গা!"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_s1_s1",
+                  "title": {
+                    "en": "Perimeter = Fence Around the Garden!",
+                    "bn": "পরিসীমা = বাগানের চারদিকের বেড়া!"
+                  },
+                  "text": {
+                    "en": "Walk all the way around a triangle with sides 5 cm, 6 cm, and 7 cm: Perimeter = 5 + 6 + 7 = 18 cm. Never multiply the sides when finding perimeter—ADD all boundary sides!",
+                    "bn": "৫ সেমি, ৬ সেমি ও ৭ সেমি বাহুর একটি ত্রিভুজের চারপাশ ঘুরে এসো: পরিসীমা = ৫ + ৬ + ৭ = ১৮ সেমি। পরিসীমা বের করতে কখনো বাহু গুণ কোরো না—সব বাহু যোগ করো!"
+                  },
+                  "latexFormula": "\\text{Perimeter} = \\text{Sum of all outer sides}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_s1_q1",
+                  "question": {
+                    "en": "A square handkerchief has each side equal to 6 cm. What is its PERIMETER?",
+                    "bn": "একটি বর্গাকার রুমালের প্রতিটি বাহুর দৈর্ঘ্য ৬ সেমি। রুমালটির পরিসীমা কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "24 cm",
+                        "bn": "২৪ সেমি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "36 cm",
+                        "bn": "৩৬ সেমি"
+                      },
+                      "misconceptionTag": "perimeter_area_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "12 cm",
+                        "bn": "১২ সেমি"
+                      },
+                      "misconceptionTag": "perimeter_missing_side_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "perimeter_area_confusion": {
+                      "title": {
+                        "en": "6 × 6 = 36 is the AREA inside, not the perimeter!",
+                        "bn": "৬ × ৬ = ৩৬ হলো ভেতরের ক্ষেত্রফল, পরিসীমা নয়!"
+                      },
+                      "explanation": {
+                        "en": "Perimeter is the boundary around all 4 equal sides: 6 + 6 + 6 + 6 = 4 × 6 = 24 cm.",
+                        "bn": "পরিসীমা মানে ৪টি বাহুর যোগফল: ৬ + ৬ + ৬ + ৬ = ৪ × ৬ = ২৪ সেমি।"
+                      },
+                      "visualCue": {
+                        "en": "Square Perimeter = 4 × side",
+                        "bn": "বর্গক্ষেত্রের পরিসীমা = ৪ × বাহু"
+                      },
+                      "latexBreakdown": "P = 4 \\times 6 = 24\\text{ cm}"
+                    },
+                    "perimeter_missing_side_error": {
+                      "title": {
+                        "en": "A square has 4 sides, not 2!",
+                        "bn": "বর্গক্ষেত্রের ৪টি বাহু আছে, ২টি নয়!"
+                      },
+                      "explanation": {
+                        "en": "6 + 6 = 12 only counts 2 sides. Add all 4 sides: 6 + 6 + 6 + 6 = 24 cm.",
+                        "bn": "৬ + ৬ = ১২ হলে মাত্র ২টি বাহু গোনা হলো। ৪টি বাহু যোগ করো: ৬ + ৬ + ৬ + ৬ = ২৪ সেমি।"
+                      },
+                      "visualCue": {
+                        "en": "6 + 6 + 6 + 6 = 24",
+                        "bn": "৬ + ৬ + ৬ + ৬ = ২৪"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 4 × 6 cm = 24 cm.",
+                    "bn": "একদম ঠিক! ৪ × ৬ সেমি = ২৪ সেমি।"
+                  },
+                  "latexPrompt": "P = 4 \\times 6 = 24\\text{ cm}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_s1_q2",
+                  "question": {
+                    "en": "A triangle has sides of 8 m, 9 m, and 10 m. What is its perimeter?",
+                    "bn": "একটি ত্রিভুজের তিনটি বাহু ৮ মিটার, ৯ মিটার ও ১০ মিটার। এর পরিসীমা কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "27 m",
+                        "bn": "২৭ মিটার"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "17 m",
+                        "bn": "১৭ মিটার"
+                      },
+                      "misconceptionTag": "perimeter_missing_side_error"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "72 m",
+                        "bn": "৭২ মিটার"
+                      },
+                      "misconceptionTag": "perimeter_area_confusion"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "perimeter_missing_side_error": {
+                      "title": {
+                        "en": "Add ALL THREE sides of the triangle",
+                        "bn": "ত্রিভুজের তিনটি বাহুই যোগ করো"
+                      },
+                      "explanation": {
+                        "en": "8 + 9 = 17 forgets the 10 m side! Add all three: 8 + 9 + 10 = 27 m.",
+                        "bn": "৮ + ৯ = ১৭ করলে ১০ মিটার বাহুটি বাদ পড়ে যায়! তিনটিই যোগ করো: ৮ + ৯ + ১০ = ২৭ মিটার।"
+                      },
+                      "visualCue": {
+                        "en": "8 + 9 + 10 = 27",
+                        "bn": "৮ + ৯ + ১০ = ২৭"
+                      },
+                      "latexBreakdown": "P = 8 + 9 + 10 = 27\\text{ m}"
+                    },
+                    "perimeter_area_confusion": {
+                      "title": {
+                        "en": "Add the sides—do not multiply them",
+                        "bn": "বাহুগুলো গুণ নয়, যোগ করতে হবে"
+                      },
+                      "explanation": {
+                        "en": "8 × 9 = 72 multiplies two sides. Perimeter always adds the outer sides: 8 + 9 + 10 = 27 m.",
+                        "bn": "৮ × ৯ = ৭২ হলো গুণফল। পরিসীমা বের করতে সব বাহু যোগ করো: ৮ + ৯ + ১০ = ২৭ মিটার।"
+                      },
+                      "visualCue": {
+                        "en": "8 + 9 + 10 = 27",
+                        "bn": "৮ + ৯ + ১০ = ২৭"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Well done! 8 + 9 + 10 = 27 m.",
+                    "bn": "খুব ভালো! ৮ + ৯ + ১০ = ২৭ মিটার।"
+                  },
+                  "latexPrompt": "P = 8 + 9 + 10 = 27\\text{ m}"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_s1_q3",
+                  "question": {
+                    "en": "How many sides does a pentagon have?",
+                    "bn": "একটি পঞ্চভুজের (Pentagon) কয়টি বাহু থাকে?"
+                  },
+                  "expectedValue": 5.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "sides",
+                    "bn": "টি বাহু"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: 'Penta' means five (like 5 fingers on a hand).",
+                      "bn": "ধাপ ১: 'পঞ্চ' মানে পাঁচ।"
+                    },
+                    {
+                      "en": "Step 2: A pentagon has 5 straight sides.",
+                      "bn": "ধাপ ২: তাই পঞ্চভুজের ৫টি বাহু থাকে।"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lesson_p4_shp_2",
+              "moduleId": "mod_p4_shapes_perimeter",
+              "title": {
+                "en": "Perimeter of Rectangles & Real-Life Fencing",
+                "bn": "আয়তক্ষেত্রের পরিসীমা ও বেড়া দেওয়ার হিসাব"
+              },
+              "conceptSummary": {
+                "en": "A rectangle has 2 equal lengths and 2 equal breadths, so Perimeter = Length + Breadth + Length + Breadth = 2 × (L + B).",
+                "bn": "আয়তক্ষেত্রের ২টি সমান দৈর্ঘ্য ও ২টি সমান প্রস্থ থাকে, তাই পরিসীমা = দৈর্ঘ্য + প্রস্থ + দৈর্ঘ্য + প্রস্থ = ২ × (দৈর্ঘ্য + প্রস্থ)।"
+              },
+              "steps": [
+                {
+                  "type": "concept_card",
+                  "id": "p4_s2_s1",
+                  "title": {
+                    "en": "Don't Stop Halfway Around a Rectangle!",
+                    "bn": "আয়তক্ষেত্রের অর্ধেক ঘুরে থেমে যেও না!"
+                  },
+                  "text": {
+                    "en": "A rectangular garden is 10 m long and 4 m wide. Adding 10 + 4 = 14 m only fences TWO sides! You must go all the way around all FOUR sides: 10 + 4 + 10 + 4 = 28 m!",
+                    "bn": "একটি আয়তাকার বাগানের দৈর্ঘ্য ১০ মি এবং প্রস্থ ৪ মি। শুধু ১০ + ৪ = ১৪ মি করলে মাত্র ২টি দিক ঘেরা হবে! চারদিক ঘিরতে ৪টি বাহুই যোগ করো: ১০ + ৪ + ১০ + ৪ = ২৮ মি!"
+                  },
+                  "latexFormula": "P = 2 \\times (L + B) = 2 \\times (10 + 4) = 28\\text{ m}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_s2_q1",
+                  "question": {
+                    "en": "A rectangular playground is 8 m long and 5 m wide. What is its PERIMETER?",
+                    "bn": "একটি আয়তাকার খেলার মাঠের দৈর্ঘ্য ৮ মিটার ও প্রস্থ ৫ মিটার। মাঠটির পরিসীমা কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "26 m",
+                        "bn": "২৬ মিটার"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "40 m",
+                        "bn": "৪০ মিটার"
+                      },
+                      "misconceptionTag": "perimeter_area_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "13 m",
+                        "bn": "১৩ মিটার"
+                      },
+                      "misconceptionTag": "perimeter_missing_side_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "perimeter_area_confusion": {
+                      "title": {
+                        "en": "8 × 5 = 40 is the AREA, not the perimeter!",
+                        "bn": "৮ × ৫ = ৪০ হলো ক্ষেত্রফল, পরিসীমা নয়!"
+                      },
+                      "explanation": {
+                        "en": "Area multiplies length × breadth. Perimeter adds all 4 sides: 8 + 5 + 8 + 5 = 26 m.",
+                        "bn": "ক্ষেত্রফলে দৈর্ঘ্য × প্রস্থ গুণ হয়। পরিসীমায় ৪টি বাহু যোগ করতে হয়: ৮ + ৫ + ৮ + ৫ = ২৬ মিটার।"
+                      },
+                      "visualCue": {
+                        "en": "P = 2 × (8 + 5) = 26 m",
+                        "bn": "পরিসীমা = ২ × (৮ + ৫) = ২৬ মি"
+                      },
+                      "latexBreakdown": "P = 8 + 5 + 8 + 5 = 26\\text{ m}"
+                    },
+                    "perimeter_missing_side_error": {
+                      "title": {
+                        "en": "8 + 5 = 13 only adds 2 sides—double it for all 4 sides!",
+                        "bn": "৮ + ৫ = ১৩ মাত্র ২টি বাহুর যোগফল—৪টি বাহুর জন্য দ্বিগুণ করো!"
+                      },
+                      "explanation": {
+                        "en": "A rectangle has two 8 m sides and two 5 m sides: 2 × (8 + 5) = 2 × 13 = 26 m.",
+                        "bn": "আয়তক্ষেত্রে ২টি ৮ মি ও ২টি ৫ মি বাহু আছে: ২ × (৮ + ৫) = ২ × ১৩ = ২৬ মিটার।"
+                      },
+                      "visualCue": {
+                        "en": "2 × 13 = 26 m",
+                        "bn": "২ × ১৩ = ২৬ মিটার"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Awesome! 8 + 5 + 8 + 5 = 26 m.",
+                    "bn": "দুর্দান্ত! ৮ + ৫ + ৮ + ৫ = ২৬ মিটার।"
+                  },
+                  "latexPrompt": "P = 2 \\times (8 + 5) = 26\\text{ m}"
+                },
+                {
+                  "type": "multiple_choice",
+                  "id": "p4_s2_q2",
+                  "question": {
+                    "en": "A square photo frame has a perimeter of 32 cm. What is the length of ONE side?",
+                    "bn": "একটি বর্গাকার ছবির ফ্রেমের পরিসীমা ৩২ সেমি। ফ্রেমটির একটি বাহুর দৈর্ঘ্য কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "8 cm",
+                        "bn": "৮ সেমি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "128 cm",
+                        "bn": "১২৮ সেমি"
+                      },
+                      "misconceptionTag": "perimeter_area_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "16 cm",
+                        "bn": "১৬ সেমি"
+                      },
+                      "misconceptionTag": "perimeter_missing_side_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "misconceptionExplanations": {
+                    "perimeter_area_confusion": {
+                      "title": {
+                        "en": "Divide perimeter by 4 to find 1 side, don't multiply!",
+                        "bn": "একটি বাহু বের করতে পরিসীমাকে ৪ দিয়ে ভাগ করো, গুণ নয়!"
+                      },
+                      "explanation": {
+                        "en": "Since 4 equal sides add up to 32 cm, one side = 32 ÷ 4 = 8 cm.",
+                        "bn": "৪টি সমান বাহু মিলে ৩২ সেমি হলে ১টি বাহু = ৩২ ÷ ৪ = ৮ সেমি।"
+                      },
+                      "visualCue": {
+                        "en": "32 ÷ 4 = 8 cm",
+                        "bn": "৩২ ÷ ৪ = ৮ সেমি"
+                      },
+                      "latexBreakdown": "\\text{Side} = 32 \\div 4 = 8\\text{ cm}"
+                    },
+                    "perimeter_missing_side_error": {
+                      "title": {
+                        "en": "Divide by 4 sides, not 2!",
+                        "bn": "২ নয়, ৪টি বাহু দিয়ে ভাগ করো!"
+                      },
+                      "explanation": {
+                        "en": "32 ÷ 2 = 16 gives two sides together. One side of the square is 32 ÷ 4 = 8 cm.",
+                        "bn": "৩২ ÷ ২ = ১৬ হলো দুটি বাহু মিলে। একটি বাহু হবে ৩২ ÷ ৪ = ৮ সেমি।"
+                      },
+                      "visualCue": {
+                        "en": "32 ÷ 4 = 8 cm",
+                        "bn": "৩২ ÷ ৪ = ৮ সেমি"
+                      }
+                    }
+                  },
+                  "correctExplanation": {
+                    "en": "Correct! 32 ÷ 4 = 8 cm per side.",
+                    "bn": "একদম ঠিক! প্রতিটি বাহুর দৈর্ঘ্য ৮ সেমি।"
+                  },
+                  "latexPrompt": "32 \\div 4 = 8\\text{ cm}"
+                },
+                {
+                  "type": "numeric_input",
+                  "id": "p4_s2_q3",
+                  "question": {
+                    "en": "A rectangular garden is 12 m long and 7 m wide. How many metres of wire are needed to fence all 4 sides once?",
+                    "bn": "একটি আয়তাকার বাগানের দৈর্ঘ্য ১২ মি ও প্রস্থ ৭ মি। বাগানটির চারদিকে এক পাক তারের বেড়া দিতে কত মিটার তার লাগবে?"
+                  },
+                  "expectedValue": 38.0,
+                  "tolerance": 0.01,
+                  "unit": {
+                    "en": "m",
+                    "bn": "মিটার"
+                  },
+                  "stepByStepHints": [
+                    {
+                      "en": "Step 1: Add length + breadth: 12 + 7 = 19 m.",
+                      "bn": "ধাপ ১: দৈর্ঘ্য + প্রস্থ = ১২ + ৭ = ১৯ মিটার।"
+                    },
+                    {
+                      "en": "Step 2: Multiply by 2 for all 4 sides: 2 × 19 = 38 m.",
+                      "bn": "ধাপ ২: ৪টি বাহুর জন্য ২ দিয়ে গুণ করো: ২ × ১৯ = ৩৮ মিটার।"
+                    }
+                  ],
+                  "latexPrompt": "2 \\times (12 + 7) = ?"
+                },
+                {
+                  "type": "mastery_check",
+                  "id": "p4_s2_m1",
+                  "triggerMisconceptionTag": "perimeter_area_confusion",
+                  "question": {
+                    "en": "Mastery Check: A notebook cover is 9 cm long and 4 cm wide. What is its PERIMETER?",
+                    "bn": "দক্ষতা যাচাই: একটি খাতার মলাটের দৈর্ঘ্য ৯ সেমি ও প্রস্থ ৪ সেমি। এর পরিসীমা কত?"
+                  },
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": {
+                        "en": "26 cm",
+                        "bn": "২৬ সেমি"
+                      }
+                    },
+                    {
+                      "id": "b",
+                      "text": {
+                        "en": "36 cm",
+                        "bn": "৩৬ সেমি"
+                      },
+                      "misconceptionTag": "perimeter_area_confusion"
+                    },
+                    {
+                      "id": "c",
+                      "text": {
+                        "en": "13 cm",
+                        "bn": "১৩ সেমি"
+                      },
+                      "misconceptionTag": "perimeter_missing_side_error"
+                    }
+                  ],
+                  "correctOptionId": "a",
+                  "explanation": {
+                    "en": "Perimeter adds all 4 sides: 9 + 4 + 9 + 4 = 26 cm (36 sq cm is the area!).",
+                    "bn": "পরিসীমায় ৪টি বাহু যোগ করতে হয়: ৯ + ৪ + ৯ + ৪ = ২৬ সেমি (৩৬ হলো ক্ষেত্রফল!)।"
+                  },
+                  "latexPrompt": "P = 2 \\times (9 + 4) = 26\\text{ cm}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
